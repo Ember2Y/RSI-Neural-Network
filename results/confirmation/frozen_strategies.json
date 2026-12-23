@@ -1,0 +1,40 @@
+{
+  "status": "frozen_before_evaluation",
+  "groups": {
+    "Baseline": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "Random Search": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "GEPA-RSI": {
+      "learning_rate": 0.0009,
+      "hidden_dim": 256,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    }
+  },
+  "epochs": 20,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "split_id": "c9a744d1a895832c202664fddfec0f06bd5d32cf98040a7a4bd52b9aa90a46bc",
+  "test_data_used": false,
+  "historical_overlap_status": "all 60000 official training samples were used by V1/V2/V3 decision-related training or validation, so this cannot be called an independent confirmation set"
+}

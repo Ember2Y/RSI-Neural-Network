@@ -1,0 +1,28 @@
+{
+  "rule": "highest validation accuracy, ties by smaller search seed",
+  "chosen_search_seed": 2027,
+  "validation_accuracy": 0.8965833333333333,
+  "candidate": {
+    "learning_rate": 0.001,
+    "hidden_dim": 128,
+    "dropout": 0.15,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "searches": [
+    {
+      "seed": 2026,
+      "accuracy": 0.8954166666666666
+    },
+    {
+      "seed": 2027,
+      "accuracy": 0.8965833333333333
+    },
+    {
+      "seed": 2028,
+      "accuracy": 0.8959166666666667
+    }
+  ],
+  "test_data_used_for_selection": false
+}

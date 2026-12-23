@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+rsi_gepa/
+.venv/
+__pycache__/
+.pytest_cache/
+.idea/
+data/
+work/
+*.pyc
+*.lock
+# Results and model checkpoints are submission evidence and remain eligible for versioning.
+# Retain historical archives. Never include the local .env in a release archive.
+
+.idea/
+

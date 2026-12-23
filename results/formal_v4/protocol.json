@@ -1,0 +1,504 @@
+{
+  "version": "4.0",
+  "date_asia_shanghai": "2026-12-18",
+  "status": "frozen_pending_user_approval",
+  "formal_training_started": false,
+  "preflight_started": false,
+  "network_requests_made": 0,
+  "research_questions": [
+    "How do the three frozen strategies converge over 50 epochs?",
+    "How do search and final train budgets interact in paired test accuracy?",
+    "Does Full GEPA outperform global and local random search under the same evaluation budget?",
+    "How do diagnostic feedback, parent choice and deployment choice contribute?"
+  ],
+  "data": {
+    "dataset": "Fashion-MNIST",
+    "manifest_path": "results/formal_v2/summary/split.json",
+    "split_id": "c843aaa531b1b20441b936fb975dd3fb9786967a392b8a8393ecca3f2be3921c",
+    "n_search_train": 48000,
+    "n_search_validation": 12000,
+    "n_final_train": 60000,
+    "n_official_test": 10000,
+    "official_test_access": "Phase 5 after freezing every strategy and evaluation job.",
+    "official_test_historical_use": "Previously used in V1/V2/V3 and the random-search control. Extension of historical evaluation.",
+    "new_independent_confirmation_set": false,
+    "train_raw_sha256": {
+      "data/VerifiedFashionMNIST/raw/train-images-idx3-ubyte": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888",
+      "data/VerifiedFashionMNIST/raw/train-labels-idx1-ubyte": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9"
+    }
+  },
+  "software": {
+    "python": "3.12.7",
+    "packages": {
+      "gepa": "0.1.4",
+      "torch": "2.6.0+cu124",
+      "torchvision": "0.21.0+cu124",
+      "openai": "3.72.0"
+    },
+    "project_source_sha256_at_audit": {
+      "api_client.py": "5de9020c0d2dcc433907a3ecbf58538096eded1d6de98f192341922df88bb9ff",
+      "common.py": "39fb4562f04331261742ab6a3a92053bcacc7b1ef745f622b0bd308876f7302c",
+      "model.py": "52d9bd44f2189f041d7954be0fc584f76ff957d89683379c841d74021fe945e0",
+      "data.py": "03ad35a153901f485a0b18ea97f298a278cb2e858623d1ea5b7bb43ff1803627",
+      "evaluator.py": "9571113adc3edeb66328c7d9ed8d4f1330b4fc2932d0661ba45f43fbaec649b2",
+      "feedback.py": "532734821502ad682daa7f68bd7f683521f83aa71282a0cc48514574b8f4e2d2",
+      "run_rsi.py": "694edf94fb861b68ca889310f23e62c8a5629f6c06a74157880ba09f38c9ee90",
+      "experiments/formal_core.py": "73e5826bca18e361e6ae133e0768901b1671ef3f835d9c39338d8fa1900fea23",
+      "experiments/run_formal_v3.py": "ed9f153fd873fd987e4c25e08102661c6b5d49c6f98b0bd018de65b3657518d1",
+      "experiments/run_formal_final.py": "9b2da62a8f5b432887270deca4544000e9103ecffaee622b364aa286a38bc9cf",
+      "experiments/run_random_search.py": "d2661adee33605e392557d3abe669c31d28bc29159d62971d970ef2c52d73318",
+      "experiments/ablation.py": "8501cadf86543c45b84fbb7bf8749ad6aaf2e388d610fd16e97fc5bb9fbb737d",
+      "configs/search_space.json": "f3c5ca843cb8432ecd483764473b368e77c1145d64839ee80b7e71c7f441bbc5",
+      "requirements-lock.txt": "2958fc1bda07d11b13a3525ab88c225a01270b46e240d88f26de20c5d78b0727"
+    },
+    "gepa_package_source_sha256": {
+      "optimize_anything.py": "bd021ab277c44d5f988cf19a186127b9087b88d59656f560bb07e654524a7f26",
+      "api.py": "228c4f80c782dc36afc19492bbb023eba12f257aaa22b947009efc473c4572f9",
+      "core/engine.py": "ba361b477de74c20eb813b277b0fb85b6898ca534e09c8e878604fb1c8980c53",
+      "core/state.py": "9ad128c981c7344ba0e89d053c2fe33e98a2d74d830679d620cb7cd0d7b1820c",
+      "proposer/reflective_mutation/base.py": "f183a12536999004eca9e0d889b53f82bea7e159b4f1c013a3e762251fe3afc1",
+      "proposer/reflective_mutation/reflective_mutation.py": "73eac4a18249fdf84e4cd048bf9527cf9084a565424887a470e004ba047a6a87",
+      "proposer/reflective_mutation/reflection_lm.py": "a7357585f90b9cae52c9930805c8020d982119489e4aaee853c3366df67bff85"
+    },
+    "gateway_model": "gpt-6.2-sol",
+    "gateway_endpoint_sha256": "1470d6258905376a680f95a8a0184abe4879b12e9a08766d64903d80b6fd486a",
+    "gateway_reference": ".env or its existing environment overrides",
+    "gateway_provider_sampling": "Existing model and gateway defaults, with no guaranteed provider-side seed or immutable model snapshot.",
+    "gateway_max_output_tokens": 1600
+  },
+  "training": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_vram_nominal_mib": 4096,
+    "precision": "FP32",
+    "serial": true,
+    "data_on_gpu": "one batch at a time",
+    "val_batch_size": 256,
+    "data_loader_workers": 0,
+    "model": "existing one-hidden-layer MLP",
+    "optimizer_implementation": "existing Adam or plain SGD",
+    "learning_rate_schedule": "constant",
+    "total_epochs_affects_training_schedule": false,
+    "checkpoint": "existing model/optimizer/CPU, CUDA and DataLoader RNG state; V4 extends metadata and per-epoch counters only",
+    "epoch_peak_memory": "reset PyTorch max_memory_allocated immediately before each epoch; log bytes after synchronized train and evaluation; separately track run max",
+    "generalization_gap": "online training accuracy with dropout minus eval-mode validation accuracy",
+    "completed_run_reuse_keys": [
+      "training_phase",
+      "canonical_candidate",
+      "split_and_partition",
+      "epochs",
+      "train_seed",
+      "trainer_fingerprint",
+      "runtime_fingerprint"
+    ],
+    "seeds": {
+      "search": [
+        2026,
+        2027,
+        2028
+      ],
+      "candidate_training": 42,
+      "review": [
+        42,
+        43
+      ],
+      "convergence": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "final": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    }
+  },
+  "strategies": {
+    "search_start": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "search_start_source": "results/formal_v3/search_20/candidate_001.json",
+    "phase1_frozen": {
+      "Baseline": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "Random Search": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "GEPA-RSI": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    "phase1_sources": [
+      "results/random_search/final_comparison/frozen_protocol.json",
+      "results/formal_v3/review/20epoch/selection.json"
+    ]
+  },
+  "search_space": {
+    "learning_rate": {
+      "min": 0.0001,
+      "max": 0.01
+    },
+    "hidden_dim": [
+      128,
+      256,
+      512
+    ],
+    "dropout": {
+      "min": 0,
+      "max": 0.5
+    },
+    "weight_decay": {
+      "min": 0,
+      "max": 0.001
+    },
+    "batch_size": [
+      64,
+      128,
+      256
+    ],
+    "optimizer": [
+      "Adam",
+      "SGD"
+    ]
+  },
+  "phase1": {
+    "planned_runs": 15,
+    "epochs": 50,
+    "report_epochs": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "epoch_metrics": [
+      "train_loss",
+      "train_accuracy",
+      "val_loss",
+      "val_accuracy",
+      "learning_rate",
+      "generalization_gap",
+      "epoch_time",
+      "gpu_peak_bytes"
+    ],
+    "best_epoch_tie": "earliest",
+    "curve_dispersion": "across-seed sample SD",
+    "historical_epoch_curves": "context only; no per-epoch GPU measurement in JSON",
+    "extended_budget_epochs": 40,
+    "extended_budget_basis": "Pre-specified for V4. No global optimality claim."
+  },
+  "phase2": {
+    "method": "Full GEPA",
+    "epochs": 40,
+    "runs": 3,
+    "candidate_training_attempts": 36
+  },
+  "phase3": {
+    "cells": {
+      "A": [
+        20,
+        20
+      ],
+      "B": [
+        20,
+        40
+      ],
+      "C": [
+        40,
+        20
+      ],
+      "D": [
+        40,
+        40
+      ]
+    },
+    "search_order_in_cell": [
+      "search_epochs",
+      "final_epochs"
+    ],
+    "searches_per_budget": 3,
+    "new_20_searches": 3,
+    "reuse_40_from_phase2": true,
+    "fixed_baseline_at_each_final_epoch": true,
+    "paired_final_training_slots": 70
+  },
+  "search": {
+    "epochs": [
+      20,
+      40
+    ],
+    "training_attempts_per_search": 12,
+    "initial_counts_as_attempt": true,
+    "score": "validation correct count / 12000 at the last prescribed epoch",
+    "history_best": "highest successful validation accuracy; ties by earliest training attempt",
+    "native_engine": {
+      "entrypoint": "gepa.optimize_anything.optimize_anything",
+      "parallel": false,
+      "max_workers": 1,
+      "cache_evaluation": true,
+      "candidate_selection_strategy": "current_best",
+      "acceptance_criterion": "strict_improvement",
+      "reflection_minibatch_size": 1,
+      "merge": false,
+      "refiner": false,
+      "use_cloudpickle": false
+    },
+    "max_proposals_per_search": 24,
+    "duplicate_and_invalid": "Canonical fingerprints normalize numeric representation; preserve every proposal, reject duplicates and invalid strategies without starting training or spending a training slot.",
+    "failed_training": "An entered training attempt counts including ordinary failures. Preserve the reason and exclude it from best/review; failed proposed scores may be represented as zero to the engine only. Abort if the initial candidate fails or if fewer than 12 attempts can be completed before the proposal cap.",
+    "improvement_rate": "post-initial attempts strictly above initial endpoint accuracy / 11; failures count as no improvement; success-only rate reported as sensitivity.",
+    "replay": "Persist proposal, completed/cached score, progress, selected parent, native acceptance and strict historical record separately. On restart resume pending checkpoint or replay durable completed work, log interruptions and new API attempts; no silent search restart.",
+    "llm_prompt_parity": "Reuse V3 objective/background with fixed epoch sentence and historical-list suffix; per-candidate history summary in the suffix contains config plus validation accuracy/loss. API search seed is local, not provider determinism."
+  },
+  "phase4": {
+    "epochs": 40,
+    "searches_per_method": 3,
+    "actual_searches": 15,
+    "candidate_attempts_total": 180,
+    "phase2_included": 36,
+    "arms": {
+      "Full GEPA": {
+        "method": "Official GEPA with LLM, full feedback and current_best parent"
+      },
+      "Global Random Search": {
+        "method": "Independent pre-generated random search",
+        "llm_calls": 0,
+        "sampling": {
+          "learning_rate": "10 ** U(-4,-2)",
+          "dropout": "U(0,0.5)",
+          "weight_decay": "U(0,0.001)",
+          "categorical": "uniform on each full allowed list",
+          "rng": "private random.Random(search_seed)",
+          "candidate_order": "fixed before any validation, common start first; resample duplicates up to the proposal cap"
+        }
+      },
+      "Local Random Search": {
+        "method": "Official GEPA with ReflectionConfig.custom_candidate_proposer replacing only candidate generation",
+        "llm_calls": 0,
+        "sampling": {
+          "rng": "private random.Random(search_seed)",
+          "field_count": 1,
+          "field_probability_each": "1/6",
+          "learning_rate": "reflect log10(lr)+U(-0.25,0.25) into [-4,-2], then 10**x",
+          "dropout": "reflect dropout+U(-0.05,0.05) into [0,0.5]",
+          "weight_decay": "reflect weight_decay+U(-0.0001,0.0001) into [0,0.001]",
+          "hidden_dim_and_batch_size": "uniform among available immediately neighboring values on the ordered list",
+          "optimizer": "toggle",
+          "boundary": "mirror overshoot at the bound and repeat if needed",
+          "duplicate_handling": "log and retry with same parent while proposal budget remains"
+        }
+      },
+      "No Diagnostic Feedback": {
+        "method": "Official GEPA with same reflection and parent/deployment. Whitelist the evaluator side info validation_accuracy and validation_loss, use nulls for failed attempts. Configuration context is shared with Full GEPA; no diagnostic fields or errors are sent."
+      },
+      "No Parent Selection": {
+        "method": "External mechanism comparison using latest successfully evaluated distinct candidate as next parent, including candidates that degraded; keep the same official StatelessReflectionLM, prompt, data, scoring and historical best deployment. The official selector cannot return a rejected candidate outside its pool."
+      },
+      "Last Candidate Deployment": {
+        "method": "Offline log projection of Full GEPA to its last successful candidate; only deployment changes, no new search."
+      }
+    }
+  },
+  "review_and_final": {
+    "review_epochs": "same as each search",
+    "review_candidates": [
+      "initial",
+      "historical_best"
+    ],
+    "review_seed_match": "fresh study fit for each of seed 42 and 43; no search observations substitute",
+    "same_initial_and_best": "initial and best keep separate planned reviews, identify that strategy equality creates no independent strategy contrast",
+    "last_candidate_review": "same seeds and budget, reuse corresponding review if config matches initial or best within the same search",
+    "review_role": "Evaluate stability and ranking reversals using both fixed seeds; report mean, raw paired changes and seed 43 separately. Do not replace the historical best when review ranking reverses; the last-candidate arm deploys the last successful candidate.",
+    "final_training_once_if_identical": "Cache identical V4 final jobs only, preserving every logical method/search/epoch/seed row and original search lineage. Max-count already excludes built-in cross-phase overlap.",
+    "phase5_gate": "Persist immutable strategy and final job manifests from validation-only inputs before loading the official test partition.",
+    "final_evaluation": "end-of-budget checkpoint on fixed official test set; log accuracy and cross-entropy; test metrics never feed search or freeze decisions"
+  },
+  "statistics": {
+    "primary_endpoint": "test accuracy difference, expressed in percentage points",
+    "independent_search_blocks": [
+      2026,
+      2027,
+      2028
+    ],
+    "final_seed_pairs": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "primary_contrasts": [
+      "Full GEPA minus Global Random Search at 40->40",
+      "Full GEPA minus Local Random Search at 40->40",
+      "Interaction (D-C)-(B-A) on strategy-minus-matched-Baseline accuracy"
+    ],
+    "auxiliary_contrasts": [
+      "factorial search and final training main effects",
+      "Full GEPA minus No Diagnostic Feedback",
+      "Full GEPA minus No Parent Selection",
+      "Full GEPA historical best minus last successful deployment"
+    ],
+    "search_level_inference": "For each contrast use matched search-seed blocks, average within block over the same five final seeds, report mean, sample SD, paired t 95% CI (df=2) and Cohen dz when SD>0. Inference is conditional on the five fixed seeds and data; n=3 search units.",
+    "strategy_level_inference": "Within each fixed strategy comparison, five matched final training seeds, SD and paired t 95% CI (df=4); no inflation to 15 independent searches. Report raw paired diffs, mean loss, and between-search plus within-search dispersion separately.",
+    "multiplicity": "Holm adjustment for the three pre-specified primary two-sided paired t p-values and separately for the five auxiliary contrasts; label 95% CIs unadjusted. Incomplete pairing is explicit; no substitution or pooled significance claim.",
+    "practical_absolute_accuracy_threshold_pp": 0.5,
+    "selection_bias_note": "Validation is reused for search/review. Best-so-far is optimistic; test uses an historically reused partition. More epochs can improve fitting without improving test accuracy.",
+    "factorial_estimands": "S=((C+D)-(A+B))/2, F=((B+D)-(A+C))/2, interaction=(D-C)-(B-A); A-D are deviations from baseline at the respective final budget.",
+    "trajectory_and_cost": "English plots declare n and SD or CI. Show slotwise best-so-far; mark failed slots, incomplete runs, and n. Log time, peak alloc, failure counts, API attempts and accumulated wall-clock; no priced cost without invoice."
+  },
+  "budget": {
+    "by_unique_stage_upper_bound": [
+      {
+        "work": "Convergence",
+        "runs": 15,
+        "epochs_per_run": 50
+      },
+      {
+        "work": "40-epoch search, all methods",
+        "runs": 180,
+        "epochs_per_run": 40
+      },
+      {
+        "work": "20-epoch search, Full GEPA",
+        "runs": 36,
+        "epochs_per_run": 20
+      },
+      {
+        "work": "40-epoch reviews, historical best and initial",
+        "runs": 60,
+        "epochs_per_run": 40
+      },
+      {
+        "work": "20-epoch reviews, historical best and initial",
+        "runs": 12,
+        "epochs_per_run": 20
+      },
+      {
+        "work": "40-epoch reviews, last-candidate deployment",
+        "runs": 6,
+        "epochs_per_run": 40
+      },
+      {
+        "work": "2x2 final training, including baseline at each budget",
+        "runs": 35,
+        "epochs_per_run": 20
+      },
+      {
+        "work": "2x2 final training, including baseline at each budget",
+        "runs": 35,
+        "epochs_per_run": 40
+      },
+      {
+        "work": "Additional control/deployment final training",
+        "runs": 75,
+        "epochs_per_run": 40
+      }
+    ],
+    "max_formal_training_runs": 454,
+    "max_formal_epoch_slots": 16650,
+    "search_training_breakdown": {
+      "20_epochs": 36,
+      "40_epochs": 180,
+      "total": 216
+    },
+    "max_review_runs": 78,
+    "max_final_runs": 145,
+    "historical_runs_counted_as_formal_reuse": 0,
+    "new_llm_searches": 12,
+    "new_zero_llm_searches": 6,
+    "api_expected": {
+      "search_chat_calls": 132,
+      "preflight_chat_calls": 1,
+      "preflight_model_list_calls": 1,
+      "total_chat_calls": 133,
+      "total_http_requests_without_retries": 134
+    },
+    "api_stop": {
+      "max_logical_chat_calls_per_search": 24,
+      "max_total_chat_calls_including_preflight": 289,
+      "max_model_list_calls": 1,
+      "sdk_max_retries_per_call": 2,
+      "max_http_requests_including_retries": 870
+    },
+    "serial_wall_clock_hours_estimate": [
+      9,
+      18
+    ],
+    "timing_estimate_basis": "16650 epochs x 1.8-3.5 s, plus typical API delay/checkpoint overhead; outlier runs can exceed estimate. Re-estimate at pilot before launching later stages.",
+    "cost": "No verified pricing; request counts only."
+  },
+  "preflight_after_approval": {
+    "real_runs_excluded_from_formal": 2,
+    "epochs_each": 10,
+    "candidate_seed": 42,
+    "use_fixed_training_validation_only": true,
+    "configs": [
+      {
+        "learning_rate": 0.001,
+        "hidden_dim": 512,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "optimizer": "Adam"
+      },
+      {
+        "learning_rate": 0.001,
+        "hidden_dim": 512,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    ],
+    "checks": [
+      "real finite losses and accuracy",
+      "actual CUDA memory under device limit",
+      "resume identity and atomic logs",
+      "mechanism parity tests",
+      "test partition inaccessible before freeze",
+      "single shared model-list and chat check"
+    ],
+    "stop_conditions": [
+      "CUDA OOM",
+      "unrecoverable API fault",
+      "budget violation",
+      "protocol/data/source drift",
+      "missing or incompatible checkpoint journal",
+      "no successful initial strategy"
+    ]
+  },
+  "status_and_protection": "New code and output paths only except later tracked V4-course report update. Retain successful, failed and partial work. Any scientific change needs a versioned amendment before more runs.",
+  "implementation_plan": [
+    "V4 dispatcher, freeze bundle and historical integrity/deployment gates",
+    "V4-only trainer telemetry and per-epoch checkpoint compatibility tests",
+    "Official GEPA callbacks, local proposal hook, minimal external parent control, and global sampler",
+    "Persistent evaluator ledger with proposal IDs, pending checkpoints, replay, and HTTP counters",
+    "Review and final train job manifests, test gate, final checkpoint evaluation and deduplication",
+    "Read-only statistics, figures, per-stage summaries, and report generation"
+  ]
+}

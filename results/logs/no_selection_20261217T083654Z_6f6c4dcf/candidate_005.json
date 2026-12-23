@@ -1,0 +1,139 @@
+{
+  "iteration": 5,
+  "new_version": "V4",
+  "parent_version": "V3",
+  "seed": 42,
+  "timestamp_utc": "2026-12-17T08:37:26.569758+00:00",
+  "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7",
+  "candidate": {
+    "learning_rate": 0.005,
+    "hidden_dim": 512,
+    "dropout": 0.15,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "validation_accuracy": 0.8295,
+  "validation_loss": 0.4441327896118164,
+  "training_time": 0.5607072000857443,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7755558676719666,
+      "train_accuracy": 0.7321666666666666
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4807772634824117,
+      "train_accuracy": 0.8256666666666667
+    }
+  ],
+  "accepted": true,
+  "is_historical_best": false,
+  "parameter_changes": {
+    "dropout": {
+      "before": 0.2,
+      "after": 0.15
+    },
+    "learning_rate": {
+      "before": 0.004,
+      "after": 0.005
+    }
+  },
+  "reflection_feedback": {
+    "source": "project_sequential_last_candidate",
+    "raw_lm_output": "{\"learning_rate\":0.005,\"hidden_dim\":512,\"dropout\":0.15,\"weight_decay\":0.0001,\"batch_size\":128,\"optimizer\":\"Adam\"}",
+    "feedback": {
+      "validation_accuracy": 0.8165,
+      "validation_loss": 0.47979916381835935,
+      "current_strategy": {
+        "learning_rate": 0.004,
+        "hidden_dim": 512,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "parameter_config": {
+        "learning_rate": 0.004,
+        "hidden_dim": 512,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "training_loss_change": [
+        0.7450091541608175,
+        0.4739154783884684
+      ],
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7450091541608175,
+          "train_accuracy": 0.7375
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4739154783884684,
+          "train_accuracy": 0.8286666666666667
+        }
+      ],
+      "training_time": 0.484072599792853,
+      "train_validation_accuracy_gap": 0.012166666666666659,
+      "error": null,
+      "next_direction": [
+        "Both training and validation accuracy are limited. Consider hidden_dim or learning_rate."
+      ]
+    }
+  },
+  "trained": true,
+  "error": null,
+  "training_evaluation": 5,
+  "device": "cuda",
+  "epochs": 2,
+  "feedback": {
+    "validation_accuracy": 0.8295,
+    "validation_loss": 0.4441327896118164,
+    "current_strategy": {
+      "learning_rate": 0.005,
+      "hidden_dim": 512,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "parameter_config": {
+      "learning_rate": 0.005,
+      "hidden_dim": 512,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "training_loss_change": [
+      0.7755558676719666,
+      0.4807772634824117
+    ],
+    "training_history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.7755558676719666,
+        "train_accuracy": 0.7321666666666666
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.4807772634824117,
+        "train_accuracy": 0.8256666666666667
+      }
+    ],
+    "training_time": 0.5607072000857443,
+    "train_validation_accuracy_gap": -0.0038333333333333552,
+    "error": null,
+    "next_direction": [
+      "Both training and validation accuracy are limited. Consider hidden_dim or learning_rate."
+    ]
+  },
+  "score": 0.8295,
+  "selected_for_final": false,
+  "search_policy": "no_selection"
+}

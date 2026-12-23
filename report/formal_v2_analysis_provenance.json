@@ -1,0 +1,30 @@
+{
+  "sources_sha256": {
+    "results/metrics/delivery_manifest.json": "26fb516e2edf3fbb02cbc27a08f7f5ca913e5b170b88dd82583aaa60ef407a83",
+    "results/metrics/final_test_latest.json": "e9c8cbd983ed02bddc8c9182a3fb1c7e9c09d4a90a768b7502306a4b8dfe0927",
+    "results/metrics/gepa_rsi_latest.json": "9cc9387c0bebc6e598413c4a38e74d1ddcdc17fcf994ad7f8a5e31734475efb9",
+    "results/formal_v2/summary/split.json": "fc6d679e8b488675fc843193335eaa8708c3e552521b86d9e991706a6a1c8988",
+    "results/formal_v2/summary/selected_strategy.json": "9bab220c3a254e2010a445d3b9608ac7ad6419ad473d6608c0985bab47eded79",
+    "results/formal_v2/final_comparison/summary.json": "bae6aa4db0366bd2114351d777d60707794bed05a268a61f12c46a6b4d4c639c",
+    "results/formal_v2/search_2026/evaluations.json": "bb6fe73285ab25244677f85ae18fb1de071377c0bd541861342e1f96727f1483",
+    "results/formal_v2/search_2026/summary.json": "cb7c38e873c299cc68bd87f7bb4dfb931af496b0f4f25dc25c5b9ab8a8edf5f3",
+    "results/formal_v2/search_2027/evaluations.json": "544d3c481a8b90f6690d3f0b6d08988363c5eaee82a48910b4ba9085805c7ec1",
+    "results/formal_v2/search_2027/summary.json": "7586576b519da06891502cc9ae599d176383841989f20567e0eed3f8912a2960",
+    "results/formal_v2/search_2028/evaluations.json": "f9334fa0ef125f080f419cd9c3220b3d069282fd9aa8b027d25144fbe9c6ce67",
+    "results/formal_v2/search_2028/summary.json": "db1fcc93181b48278c129fc563421bfd5003c300acf8b1cb982ec6e417b7c286"
+  },
+  "mean_pp": -0.043999999999999595,
+  "sample_sd_pp": 0.30369392486515107,
+  "paired_t_95_ci_pp": [
+    -0.4210858129782573,
+    0.3330858129782581
+  ],
+  "t_critical_df4": 2.7764451051977987,
+  "outputs": [
+    "report/formal_v2_analysis.md",
+    "report/defense_summary.md",
+    "results/formal_v2/figures/analysis_search_stability.png",
+    "results/formal_v2/figures/analysis_paired_differences.png"
+  ],
+  "note": "Analysis of existing logs only. No training or search."
+}

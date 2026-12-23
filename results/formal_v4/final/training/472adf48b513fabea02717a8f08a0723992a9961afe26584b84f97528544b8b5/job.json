@@ -1,0 +1,19 @@
+{
+  "candidate": {
+    "learning_rate": 0.0007,
+    "hidden_dim": 256,
+    "dropout": 0.25,
+    "weight_decay": 0.0002,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "seed": 45,
+  "epochs": 40,
+  "final": true,
+  "scope": "final",
+  "dataset": "official_train",
+  "search_split_id": null,
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+  "trainer_sha256": "15f11f213507b1b34327670b2c8dea0487cc0116e9c6f9877db125a2a487b6c6",
+  "runtime_sha256": "ddec5fe71260e7dfcec6992c0ae01eb6d502d6631e254bdee96b37560d27f739"
+}

@@ -1,0 +1,33 @@
+{
+  "experiment": "Baseline",
+  "candidate": {
+    "learning_rate": 0.001,
+    "hidden_dim": 128,
+    "dropout": 0.2,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "train_size": 60000,
+  "test_size": 10000,
+  "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+  "training_time": 4.537166699999943,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5163443539619446,
+      "train_accuracy": 0.8141166666666667
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3919414235115051,
+      "train_accuracy": 0.85815
+    }
+  ],
+  "device": "cuda",
+  "epochs": 2,
+  "seed": 43,
+  "error": null,
+  "test_accuracy": 0.8547,
+  "test_loss": 0.39451660976409914
+}

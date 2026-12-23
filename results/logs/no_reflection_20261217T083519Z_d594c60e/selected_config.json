@@ -1,0 +1,8 @@
+{
+  "learning_rate": 0.001427921361121902,
+  "hidden_dim": 512,
+  "dropout": 0.03477757441187046,
+  "weight_decay": 0.0006612633185677101,
+  "batch_size": 128,
+  "optimizer": "Adam"
+}

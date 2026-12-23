@@ -1,0 +1,40 @@
+{
+  "groups": {
+    "Baseline": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "Random Search": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "GEPA-RSI": {
+      "learning_rate": 0.0009,
+      "hidden_dim": 256,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    }
+  },
+  "epochs": 20,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "random_search_summary": "D:\\python code\\RSI-Neural-Network\\results\\random_search\\formal_20epoch_seed_424242\\summary.json",
+  "gepa_selection_summary": "D:\\python code\\RSI-Neural-Network\\results\\formal_v3\\review\\20epoch\\selection.json",
+  "test_data_used_for_selection": false,
+  "selection_frozen_before_test": true
+}

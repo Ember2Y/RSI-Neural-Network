@@ -1,0 +1,87 @@
+{
+  "iteration": 5,
+  "new_version": "V4",
+  "parent_version": null,
+  "seed": 42,
+  "timestamp_utc": "2026-12-17T08:35:22.986445+00:00",
+  "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7",
+  "candidate": {
+    "learning_rate": 0.00027598230915285764,
+    "hidden_dim": 512,
+    "dropout": 0.13909535411533136,
+    "weight_decay": 0.0008693003207929339,
+    "batch_size": 64,
+    "optimizer": "SGD"
+  },
+  "validation_accuracy": 0.367,
+  "validation_loss": 2.1005229797363283,
+  "training_time": 0.6315042998176068,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.2592031834920245,
+      "train_accuracy": 0.19533333333333333
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.152315366744995,
+      "train_accuracy": 0.3006666666666667
+    }
+  ],
+  "accepted": false,
+  "is_historical_best": false,
+  "parameter_changes": {},
+  "reflection_feedback": {
+    "source": "independent_seeded_random_search"
+  },
+  "trained": true,
+  "error": null,
+  "training_evaluation": 5,
+  "device": "cuda",
+  "epochs": 2,
+  "feedback": {
+    "validation_accuracy": 0.367,
+    "validation_loss": 2.1005229797363283,
+    "current_strategy": {
+      "learning_rate": 0.00027598230915285764,
+      "hidden_dim": 512,
+      "dropout": 0.13909535411533136,
+      "weight_decay": 0.0008693003207929339,
+      "batch_size": 64,
+      "optimizer": "SGD"
+    },
+    "parameter_config": {
+      "learning_rate": 0.00027598230915285764,
+      "hidden_dim": 512,
+      "dropout": 0.13909535411533136,
+      "weight_decay": 0.0008693003207929339,
+      "batch_size": 64,
+      "optimizer": "SGD"
+    },
+    "training_loss_change": [
+      2.2592031834920245,
+      2.152315366744995
+    ],
+    "training_history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.2592031834920245,
+        "train_accuracy": 0.19533333333333333
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.152315366744995,
+        "train_accuracy": 0.3006666666666667
+      }
+    ],
+    "training_time": 0.6315042998176068,
+    "train_validation_accuracy_gap": -0.0663333333333333,
+    "error": null,
+    "next_direction": [
+      "Both training and validation accuracy are limited. Consider hidden_dim or learning_rate."
+    ]
+  },
+  "score": 0.367,
+  "selected_for_final": false,
+  "search_policy": "no_reflection"
+}

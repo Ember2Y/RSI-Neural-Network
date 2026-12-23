@@ -1,0 +1,84 @@
+{
+  "epochs": 10,
+  "rows": [
+    {
+      "label": "initial",
+      "seed": 42,
+      "validation_accuracy": 0.8965833333333333,
+      "validation_loss": 0.2889364993174871,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "training_time": 109.4696264998056,
+      "peak_gpu_bytes": 70744064
+    },
+    {
+      "label": "initial",
+      "seed": 43,
+      "validation_accuracy": 0.8885,
+      "validation_loss": 0.29971750696500143,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "training_time": 138.17932960018516,
+      "peak_gpu_bytes": 70744064
+    },
+    {
+      "label": "search_best",
+      "seed": 42,
+      "validation_accuracy": 0.8965833333333333,
+      "validation_loss": 0.2889364993174871,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "training_time": 134.23699019989,
+      "peak_gpu_bytes": 70744064
+    },
+    {
+      "label": "search_best",
+      "seed": 43,
+      "validation_accuracy": 0.8885,
+      "validation_loss": 0.29971750696500143,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "training_time": 129.80811059987172,
+      "peak_gpu_bytes": 70744064
+    }
+  ],
+  "mean_validation_accuracy": {
+    "initial": 0.8925416666666666,
+    "search_best": 0.8925416666666666
+  },
+  "chosen": "initial",
+  "candidate": {
+    "learning_rate": 0.001,
+    "hidden_dim": 128,
+    "dropout": 0.15,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "rule": "highest mean validation accuracy over seeds 42 and 43, tie initial",
+  "test_data_used": false
+}

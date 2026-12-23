@@ -1,0 +1,135 @@
+Iteration 0: Base program full valset score: 0.809 over 1 / 1 examples
+Iteration 1: Selected program 0 score: 0.809
+Iteration 1: Proposed new text for current_candidate: {"learning_rate":0.002,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 1: Accepted candidate (subsample score 0.809 -> 0.8355); running full eval.
+Iteration 1: Found a better program on the valset with score 0.8355.
+Iteration 1: Valset score for new program: 0.8355 (coverage 1 / 1)
+Iteration 1: Val aggregate for new program: 0.8355
+Iteration 1: Individual valset scores for new program: {0: 0.8355}
+Iteration 1: New valset pareto front scores: {0: 0.8355}
+Iteration 1: Valset pareto front aggregate score: 0.8355
+Iteration 1: Updated valset pareto front programs: {0: {1}}
+Iteration 1: Best valset aggregate score so far: 0.8355
+Iteration 1: Best program as per aggregate score on valset: 1
+Iteration 1: Best score on valset: 0.8355
+Iteration 1: Linear pareto front program index: 1
+Iteration 1: New program candidate index: 1
+Iteration 2: Selected program 1 score: 0.8355
+Iteration 2: Proposed new text for current_candidate: {"learning_rate":0.003,"hidden_dim":512,"dropout":0.05,"weight_decay":0.00005,"batch_size":128,"optimizer":"Adam"}
+Iteration 2: New subsample score 0.831 is not better than old score 0.8355, skipping
+Iteration 3: Selected program 1 score: 0.8355
+Iteration 3: Proposed new text for current_candidate: {"learning_rate":0.002,"hidden_dim":512,"dropout":0.05,"weight_decay":0.00005,"batch_size":64,"optimizer":"Adam"}
+Iteration 3: New subsample score 0.8265 is not better than old score 0.8355, skipping
+Iteration 4: Selected program 1 score: 0.8355
+Iteration 4: Proposed new text for current_candidate: {"learning_rate":0.0025,"hidden_dim":256,"dropout":0.05,"weight_decay":0.00005,"batch_size":128,"optimizer":"Adam"}
+Iteration 4: New subsample score 0.8265 is not better than old score 0.8355, skipping
+Iteration 5: Selected program 1 score: 0.8355
+Iteration 5: Proposed new text for current_candidate: {"learning_rate":0.0015,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 5: Accepted candidate (subsample score 0.8355 -> 0.837); running full eval.
+Iteration 5: Found a better program on the valset with score 0.837.
+Iteration 5: Valset score for new program: 0.837 (coverage 1 / 1)
+Iteration 5: Val aggregate for new program: 0.837
+Iteration 5: Individual valset scores for new program: {0: 0.837}
+Iteration 5: New valset pareto front scores: {0: 0.837}
+Iteration 5: Valset pareto front aggregate score: 0.837
+Iteration 5: Updated valset pareto front programs: {0: {2}}
+Iteration 5: Best valset aggregate score so far: 0.837
+Iteration 5: Best program as per aggregate score on valset: 2
+Iteration 5: Best score on valset: 0.837
+Iteration 5: Linear pareto front program index: 2
+Iteration 5: New program candidate index: 2
+Iteration 6: Selected program 2 score: 0.837
+Iteration 6: Proposed new text for current_candidate: {"learning_rate":0.0015,"hidden_dim":256,"dropout":0.05,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 6: New subsample score 0.8345 is not better than old score 0.837, skipping
+Iteration 7: Selected program 2 score: 0.837
+Iteration 7: Proposed new text for current_candidate: {"learning_rate":0.0013,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 7: New subsample score 0.837 is not better than old score 0.837, skipping
+Iteration 8: Selected program 2 score: 0.837
+Iteration 8: Proposed new text for current_candidate: {"learning_rate":0.0014,"hidden_dim":256,"dropout":0.1,"weight_decay":0.00005,"batch_size":128,"optimizer":"Adam"}
+Iteration 8: Accepted candidate (subsample score 0.837 -> 0.8385); running full eval.
+Iteration 8: Found a better program on the valset with score 0.8385.
+Iteration 8: Valset score for new program: 0.8385 (coverage 1 / 1)
+Iteration 8: Val aggregate for new program: 0.8385
+Iteration 8: Individual valset scores for new program: {0: 0.8385}
+Iteration 8: New valset pareto front scores: {0: 0.8385}
+Iteration 8: Valset pareto front aggregate score: 0.8385
+Iteration 8: Updated valset pareto front programs: {0: {3}}
+Iteration 8: Best valset aggregate score so far: 0.8385
+Iteration 8: Best program as per aggregate score on valset: 3
+Iteration 8: Best score on valset: 0.8385
+Iteration 8: Linear pareto front program index: 3
+Iteration 8: New program candidate index: 3
+Iteration 9: Selected program 3 score: 0.8385
+Iteration 9: Proposed new text for current_candidate: {"learning_rate":0.0014,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0,"batch_size":128,"optimizer":"Adam"}
+Iteration 9: New subsample score 0.8365 is not better than old score 0.8385, skipping
+Iteration 10: Selected program 3 score: 0.8385
+Iteration 10: Proposed new text for current_candidate: {"learning_rate":0.0014,"hidden_dim":256,"dropout":0.1,"weight_decay":0.000075,"batch_size":128,"optimizer":"Adam"}
+Iteration 10: New subsample score 0.837 is not better than old score 0.8385, skipping
+Iteration 11: Selected program 3 score: 0.8385
+Iteration 11: Proposed new text for current_candidate: {"learning_rate":0.0014,"hidden_dim":256,"dropout":0.1,"weight_decay":0.00004,"batch_size":128,"optimizer":"Adam"}
+Iteration 11: New subsample score 0.836 is not better than old score 0.8385, skipping
+{
+  "kind": "gepa_rsi",
+  "status": "completed",
+  "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+  "protected_source_sha256": {
+    "common.py": "39fb4562f04331261742ab6a3a92053bcacc7b1ef745f622b0bd308876f7302c",
+    "model.py": "52d9bd44f2189f041d7954be0fc584f76ff957d89683379c841d74021fe945e0",
+    "data.py": "03ad35a153901f485a0b18ea97f298a278cb2e858623d1ea5b7bb43ff1803627",
+    "evaluator.py": "9571113adc3edeb66328c7d9ed8d4f1330b4fc2932d0661ba45f43fbaec649b2",
+    "feedback.py": "532734821502ad682daa7f68bd7f683521f83aa71282a0cc48514574b8f4e2d2"
+  },
+  "gepa_version": "0.1.4",
+  "model": "gpt-6.2-sol",
+  "base_url": "https://api.zhangsan.shop/v1",
+  "requested_budget": 12,
+  "budget_enforcement": "real-training counter and official stop_callbacks",
+  "real_training_evaluations": 12,
+  "successful_training_evaluations": 12,
+  "candidate_attempts": 12,
+  "canonical_cache_hits": 0,
+  "gepa_total_metric_calls": 23,
+  "gepa_accepted_candidate_count": 4,
+  "gepa_parents": [
+    [
+      null
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "gepa_validation_scores": [
+    0.809,
+    0.8355,
+    0.837,
+    0.8385
+  ],
+  "gepa_best_idx": 3,
+  "gepa_best_candidate": "{\"learning_rate\":0.0014,\"hidden_dim\":256,\"dropout\":0.1,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}",
+  "reflection_proposals": 11,
+  "closed_loop_verified": true,
+  "preflight_request_counts": {
+    "http_requests": 3,
+    "model_list_requests": 2,
+    "chat_requests": 1,
+    "chat_calls": 1
+  },
+  "search_request_counts": {
+    "http_requests": 11,
+    "model_list_requests": 0,
+    "chat_requests": 11,
+    "chat_calls": 11
+  },
+  "epochs": 2,
+  "seed": 42,
+  "train_size": 6000,
+  "validation_size": 2000,
+  "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7",
+  "accuracy_improvement": 0.02949999999999997
+}

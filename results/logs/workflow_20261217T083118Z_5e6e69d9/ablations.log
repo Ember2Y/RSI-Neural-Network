@@ -1,0 +1,92 @@
+Iteration 0: Base program full valset score: 0.809 over 1 / 1 examples
+Iteration 1: Selected program 0 score: 0.809
+Iteration 1: Proposed new text for current_candidate: {"learning_rate":0.002,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 1: Accepted candidate (subsample score 0.809 -> 0.8355); running full eval.
+Iteration 1: Found a better program on the valset with score 0.8355.
+Iteration 1: Valset score for new program: 0.8355 (coverage 1 / 1)
+Iteration 1: Val aggregate for new program: 0.8355
+Iteration 1: Individual valset scores for new program: {0: 0.8355}
+Iteration 1: New valset pareto front scores: {0: 0.8355}
+Iteration 1: Valset pareto front aggregate score: 0.8355
+Iteration 1: Updated valset pareto front programs: {0: {1}}
+Iteration 1: Best valset aggregate score so far: 0.8355
+Iteration 1: Best program as per aggregate score on valset: 1
+Iteration 1: Best score on valset: 0.8355
+Iteration 1: Linear pareto front program index: 1
+Iteration 1: New program candidate index: 1
+Iteration 2: Selected program 1 score: 0.8355
+Iteration 2: Proposed new text for current_candidate: {"learning_rate":0.003,"hidden_dim":512,"dropout":0.1,"weight_decay":0.0001,"batch_size":64,"optimizer":"Adam"}
+Iteration 2: New subsample score 0.826 is not better than old score 0.8355, skipping
+Iteration 3: Selected program 1 score: 0.8355
+Iteration 3: Proposed new text for current_candidate: {"learning_rate":0.002,"hidden_dim":512,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 3: New subsample score 0.8235 is not better than old score 0.8355, skipping
+Iteration 4: Selected program 1 score: 0.8355
+Iteration 4: Proposed new text for current_candidate: {"learning_rate":0.0025,"hidden_dim":256,"dropout":0.05,"weight_decay":0.00005,"batch_size":128,"optimizer":"Adam"}
+Iteration 4: New subsample score 0.8265 is not better than old score 0.8355, skipping
+Iteration 5: Selected program 1 score: 0.8355
+Iteration 5: Proposed new text for current_candidate: {"learning_rate":0.002,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":64,"optimizer":"Adam"}
+Iteration 5: New subsample score 0.8235 is not better than old score 0.8355, skipping
+Iteration 6: Selected program 1 score: 0.8355
+Iteration 6: Proposed new text for current_candidate: {"learning_rate":0.0018,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 6: Accepted candidate (subsample score 0.8355 -> 0.8395); running full eval.
+Iteration 6: Found a better program on the valset with score 0.8395.
+Iteration 6: Valset score for new program: 0.8395 (coverage 1 / 1)
+Iteration 6: Val aggregate for new program: 0.8395
+Iteration 6: Individual valset scores for new program: {0: 0.8395}
+Iteration 6: New valset pareto front scores: {0: 0.8395}
+Iteration 6: Valset pareto front aggregate score: 0.8395
+Iteration 6: Updated valset pareto front programs: {0: {2}}
+Iteration 6: Best valset aggregate score so far: 0.8395
+Iteration 6: Best program as per aggregate score on valset: 2
+Iteration 6: Best score on valset: 0.8395
+Iteration 6: Linear pareto front program index: 2
+Iteration 6: New program candidate index: 2
+Iteration 7: Selected program 2 score: 0.8395
+Iteration 7: Proposed new text for current_candidate: {"learning_rate":0.0016,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 7: New subsample score 0.839 is not better than old score 0.8395, skipping
+Iteration 8: Selected program 2 score: 0.8395
+Iteration 8: Proposed new text for current_candidate: {"learning_rate":0.00175,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 8: New subsample score 0.834 is not better than old score 0.8395, skipping
+Iteration 9: Selected program 2 score: 0.8395
+Iteration 9: Proposed new text for current_candidate: {"learning_rate":0.00185,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 9: New subsample score 0.8365 is not better than old score 0.8395, skipping
+Iteration 10: Selected program 2 score: 0.8395
+Iteration 10: Proposed new text for current_candidate: {"learning_rate":0.0018,"hidden_dim":256,"dropout":0.05,"weight_decay":0.00005,"batch_size":128,"optimizer":"Adam"}
+Iteration 10: New subsample score 0.834 is not better than old score 0.8395, skipping
+Iteration 11: Selected program 2 score: 0.8395
+Iteration 11: Proposed new text for current_candidate: {"learning_rate":0.00165,"hidden_dim":256,"dropout":0.1,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 11: New subsample score 0.837 is not better than old score 0.8395, skipping
+[
+  {
+    "experiment": "GEPA-RSI",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+    "validation_accuracy": 0.8385,
+    "validation_loss": 0.4405694465637207,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  },
+  {
+    "experiment": "no_reflection",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\no_reflection_20261217T083519Z_d594c60e",
+    "validation_accuracy": 0.8315,
+    "validation_loss": 0.4505449638366699,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  },
+  {
+    "experiment": "no_diagnostic",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\no_diagnostic_20261217T083528Z_3208d6fc",
+    "validation_accuracy": 0.8395,
+    "validation_loss": 0.43951393508911135,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  },
+  {
+    "experiment": "no_selection",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\no_selection_20261217T083654Z_6f6c4dcf",
+    "validation_accuracy": 0.8385,
+    "validation_loss": 0.4347168846130371,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  }
+]

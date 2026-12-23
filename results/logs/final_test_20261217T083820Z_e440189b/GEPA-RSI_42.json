@@ -1,0 +1,33 @@
+{
+  "experiment": "GEPA-RSI",
+  "candidate": {
+    "learning_rate": 0.0014,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "weight_decay": 5e-05,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "train_size": 60000,
+  "test_size": 10000,
+  "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+  "training_time": 4.629715000046417,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.47412675658861797,
+      "train_accuracy": 0.827
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.35972871985435484,
+      "train_accuracy": 0.8696833333333334
+    }
+  ],
+  "device": "cuda",
+  "epochs": 2,
+  "seed": 42,
+  "error": null,
+  "test_accuracy": 0.8588,
+  "test_loss": 0.3890941561460495
+}

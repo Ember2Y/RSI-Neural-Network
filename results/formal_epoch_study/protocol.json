@@ -1,0 +1,32 @@
+{
+  "groups": {
+    "Baseline": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "RSI": {
+      "learning_rate": 0.0009,
+      "hidden_dim": 256,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    }
+  },
+  "epochs": [
+    20,
+    30,
+    40,
+    50
+  ],
+  "seed": 42,
+  "split_id": "c843aaa531b1b20441b936fb975dd3fb9786967a392b8a8393ecca3f2be3921c",
+  "train_size": 48000,
+  "validation_size": 12000,
+  "test_data_used": false,
+  "fresh_training_per_epoch": true
+}

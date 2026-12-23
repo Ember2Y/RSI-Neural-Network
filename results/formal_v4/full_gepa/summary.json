@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "searches": 3,
+  "training_attempts": 36,
+  "runs": [
+    {
+      "method": "Full GEPA",
+      "epochs": 40,
+      "search_seed": 2026,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.7272727272727273,
+      "search_wall_time": 913.4069856000133
+    },
+    {
+      "method": "Full GEPA",
+      "epochs": 40,
+      "search_seed": 2027,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.0,
+      "search_wall_time": 995.696602600161
+    },
+    {
+      "method": "Full GEPA",
+      "epochs": 40,
+      "search_seed": 2028,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.7272727272727273,
+      "search_wall_time": 932.984934899956
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "experiment": "GEPA-RSI",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+    "validation_accuracy": 0.8385,
+    "validation_loss": 0.4405694465637207,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  },
+  {
+    "experiment": "no_reflection",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\no_reflection_20261217T083519Z_d594c60e",
+    "validation_accuracy": 0.8315,
+    "validation_loss": 0.4505449638366699,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  },
+  {
+    "experiment": "no_diagnostic",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\no_diagnostic_20261217T083528Z_3208d6fc",
+    "validation_accuracy": 0.8395,
+    "validation_loss": 0.43951393508911135,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  },
+  {
+    "experiment": "no_selection",
+    "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\no_selection_20261217T083654Z_6f6c4dcf",
+    "validation_accuracy": 0.8385,
+    "validation_loss": 0.4347168846130371,
+    "real_training_evaluations": 12,
+    "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7"
+  }
+]

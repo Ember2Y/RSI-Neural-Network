@@ -1,0 +1,19 @@
+{
+  "candidate": {
+    "learning_rate": 0.0011908905266824654,
+    "hidden_dim": 512,
+    "dropout": 0.31346893355625677,
+    "weight_decay": 0.0006100274930129533,
+    "batch_size": 128,
+    "optimizer": "SGD"
+  },
+  "seed": 42,
+  "epochs": 40,
+  "final": false,
+  "scope": "global_random-40-2027",
+  "dataset": "search",
+  "search_split_id": "c843aaa531b1b20441b936fb975dd3fb9786967a392b8a8393ecca3f2be3921c",
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+  "trainer_sha256": "15f11f213507b1b34327670b2c8dea0487cc0116e9c6f9877db125a2a487b6c6",
+  "runtime_sha256": "ddec5fe71260e7dfcec6992c0ae01eb6d502d6631e254bdee96b37560d27f739"
+}

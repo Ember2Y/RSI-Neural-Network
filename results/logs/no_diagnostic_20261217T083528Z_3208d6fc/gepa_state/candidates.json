@@ -1,0 +1,11 @@
+[
+  {
+    "current_candidate": "{\"batch_size\": 128, \"dropout\": 0.2, \"hidden_dim\": 128, \"learning_rate\": 0.001, \"optimizer\": \"Adam\", \"weight_decay\": 0.0001}"
+  },
+  {
+    "current_candidate": "{\"learning_rate\":0.002,\"hidden_dim\":256,\"dropout\":0.1,\"weight_decay\":0.0001,\"batch_size\":128,\"optimizer\":\"Adam\"}"
+  },
+  {
+    "current_candidate": "{\"learning_rate\":0.0018,\"hidden_dim\":256,\"dropout\":0.1,\"weight_decay\":0.0001,\"batch_size\":128,\"optimizer\":\"Adam\"}"
+  }
+]

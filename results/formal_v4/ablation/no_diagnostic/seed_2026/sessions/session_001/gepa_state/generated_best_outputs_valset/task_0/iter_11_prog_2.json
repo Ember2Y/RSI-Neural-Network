@@ -1,0 +1,10 @@
+[
+    0.9013333333333333,
+    {
+        "current_candidate": "{\"learning_rate\":0.0009,\"hidden_dim\":256,\"dropout\":0.12,\"weight_decay\":0.0001,\"batch_size\":128,\"optimizer\":\"Adam\"}"
+    },
+    {
+        "validation_accuracy": 0.9013333333333333,
+        "validation_loss": 0.3177348110079765
+    }
+]

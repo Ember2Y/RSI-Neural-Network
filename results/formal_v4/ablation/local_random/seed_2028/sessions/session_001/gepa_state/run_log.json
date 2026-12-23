@@ -1,0 +1,422 @@
+[
+  {
+    "i": 0,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8941666666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8941666666666667
+    ]
+  },
+  {
+    "i": 1,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8394166666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8394166666666667
+    ]
+  },
+  {
+    "i": 2,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.89525
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.89525
+    ]
+  },
+  {
+    "i": 3,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8974166666666666
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8974166666666666
+    ]
+  },
+  {
+    "i": 4,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8394166666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8394166666666667
+    ]
+  },
+  {
+    "i": 5,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.89775
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.89775
+    ]
+  },
+  {
+    "i": 6,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.89575
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.89575
+    ]
+  },
+  {
+    "i": 7,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8959166666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8959166666666667
+    ]
+  },
+  {
+    "i": 8,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8959166666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8959166666666667
+    ]
+  },
+  {
+    "i": 9,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8959166666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8959166666666667
+    ]
+  },
+  {
+    "i": 10,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8974166666666666
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8974166666666666
+    ]
+  },
+  {
+    "i": 11,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8951666666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8951666666666667
+    ]
+  },
+  {
+    "i": 12,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8935833333333333
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8935833333333333
+    ]
+  },
+  {
+    "i": 13,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8394166666666667
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8394166666666667
+    ]
+  },
+  {
+    "i": 14,
+    "selected_program_candidate": 0,
+    "subsample_ids": [
+      0
+    ],
+    "n_tasks": 1,
+    "tasks": [
+      {
+        "parent_idx": 0,
+        "subsample_ids": [
+          0
+        ],
+        "subsample_scores": [
+          0.8988333333333334
+        ],
+        "new_subsample_scores": [
+          0.8960833333333333
+        ]
+      }
+    ],
+    "subsample_scores": [
+      0.8988333333333334
+    ],
+    "new_subsample_scores": [
+      0.8960833333333333
+    ]
+  }
+]

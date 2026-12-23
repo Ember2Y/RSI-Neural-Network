@@ -1,0 +1,20 @@
+{
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+  "python": "3.12.7",
+  "versions": {
+    "gepa": "0.1.4",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "openai": "3.72.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_total_bytes": 4294443008,
+  "v4_code": {
+    "v4_common.py": "d647fb5f8b6ddf1351a6c023c2ed3ebd641baf1c0c9c572126e2e6363906df3e",
+    "v4_training.py": "15f11f213507b1b34327670b2c8dea0487cc0116e9c6f9877db125a2a487b6c6",
+    "run_v4.py": "857d94045047b7aea4a04635f1dc109f3dee3ebd0342ae22358c76ecc2d3b747",
+    "v4_search.py": "32093de76de7f2361942a8340776a3e1000a615bb7de1a7e7ac5be852c365ec4",
+    "v4_api.py": "fa0fa6bd2b3b16c11c5651b1609b67e99e0cb10069376cf7f2b351c93ced23b1",
+    "v4_preflight.py": "d50958221aa3b4e2a2740c672da6f902c7e64a7d42a116b10809c8e06b91dec8"
+  }
+}

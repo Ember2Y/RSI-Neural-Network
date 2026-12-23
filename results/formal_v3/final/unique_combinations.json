@@ -1,0 +1,91 @@
+{
+  "10_ca92ee36be61d067": {
+    "epochs": 10,
+    "candidate": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "uses": [
+      [
+        "A",
+        "Baseline"
+      ]
+    ]
+  },
+  "10_c6480af7ef3bcdd9": {
+    "epochs": 10,
+    "candidate": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "uses": [
+      [
+        "A",
+        "RSI"
+      ]
+    ]
+  },
+  "20_ca92ee36be61d067": {
+    "epochs": 20,
+    "candidate": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "uses": [
+      [
+        "B",
+        "Baseline"
+      ],
+      [
+        "C",
+        "Baseline"
+      ]
+    ]
+  },
+  "20_0bb28945686b7eb3": {
+    "epochs": 20,
+    "candidate": {
+      "learning_rate": 0.0009,
+      "hidden_dim": 256,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "uses": [
+      [
+        "B",
+        "RSI"
+      ]
+    ]
+  },
+  "20_c6480af7ef3bcdd9": {
+    "epochs": 20,
+    "candidate": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "uses": [
+      [
+        "C",
+        "RSI"
+      ]
+    ]
+  }
+}

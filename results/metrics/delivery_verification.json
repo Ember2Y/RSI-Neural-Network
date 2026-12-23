@@ -1,0 +1,48 @@
+{
+  "timestamp_utc": "2026-12-17T08:40:24.968976+00:00",
+  "status": "passed",
+  "minimum_real_trainings": 2,
+  "full_real_trainings": 12,
+  "ablation_groups": 4,
+  "evaluations_per_ablation": 12,
+  "final_checkpoints_re_evaluated": 6,
+  "source_hashes_unchanged": true,
+  "checkpoint_checks": [
+    {
+      "file": "D:\\python code\\RSI-Neural-Network\\results\\logs\\final_test_20261217T083820Z_e440189b\\Baseline_42.pt",
+      "test_accuracy": 0.8569,
+      "test_loss": 0.3905277755260467,
+      "matches_saved_record": true
+    },
+    {
+      "file": "D:\\python code\\RSI-Neural-Network\\results\\logs\\final_test_20261217T083820Z_e440189b\\GEPA-RSI_42.pt",
+      "test_accuracy": 0.8588,
+      "test_loss": 0.3890941561460495,
+      "matches_saved_record": true
+    },
+    {
+      "file": "D:\\python code\\RSI-Neural-Network\\results\\logs\\final_test_20261217T083820Z_e440189b\\Baseline_43.pt",
+      "test_accuracy": 0.8547,
+      "test_loss": 0.39451660976409914,
+      "matches_saved_record": true
+    },
+    {
+      "file": "D:\\python code\\RSI-Neural-Network\\results\\logs\\final_test_20261217T083820Z_e440189b\\GEPA-RSI_43.pt",
+      "test_accuracy": 0.8681,
+      "test_loss": 0.3580157750368118,
+      "matches_saved_record": true
+    },
+    {
+      "file": "D:\\python code\\RSI-Neural-Network\\results\\logs\\final_test_20261217T083820Z_e440189b\\Baseline_44.pt",
+      "test_accuracy": 0.8603,
+      "test_loss": 0.3819717471837997,
+      "matches_saved_record": true
+    },
+    {
+      "file": "D:\\python code\\RSI-Neural-Network\\results\\logs\\final_test_20261217T083820Z_e440189b\\GEPA-RSI_44.pt",
+      "test_accuracy": 0.8702,
+      "test_loss": 0.36194480912685395,
+      "matches_saved_record": true
+    }
+  ]
+}

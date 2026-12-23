@@ -1,0 +1,16 @@
+{
+  "phase": 0,
+  "status": "completed_waiting_for_user_confirmation",
+  "formal_runs": 0,
+  "preflight_runs": 0,
+  "api_requests": 0,
+  "artifacts": {
+    "protocol": "results/formal_v4/protocol.json",
+    "audit": "results/formal_v4/phase0_audit.json",
+    "report": "report/v4_experimental_protocol.md"
+  },
+  "max_formal_training_runs": 454,
+  "max_formal_epoch_slots": 16650,
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+  "approval_required_before": "preflight or any V4 training or new API request"
+}

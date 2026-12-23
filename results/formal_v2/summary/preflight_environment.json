@@ -1,0 +1,24 @@
+{
+  "historical_files_sha256": {
+    "results\\metrics\\delivery_manifest.json": "26fb516e2edf3fbb02cbc27a08f7f5ca913e5b170b88dd82583aaa60ef407a83",
+    "results\\metrics\\gepa_rsi_latest.json": "9cc9387c0bebc6e598413c4a38e74d1ddcdc17fcf994ad7f8a5e31734475efb9",
+    "results\\metrics\\final_test_latest.json": "e9c8cbd983ed02bddc8c9182a3fb1c7e9c09d4a90a768b7502306a4b8dfe0927",
+    "results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500\\evaluations.json": "03582136895bc7b1798347e9da1c265ed666e2c63000e3c5a63feec19a0657a0",
+    "results\\logs\\gepa_rsi_20261217T083259Z_d31a5b79\\evaluations.json": "9d8c8d19855f435ff03c076e2d7e2db38093f338ae6f8682f7b20594e5af5617"
+  },
+  "free_disk_bytes": 131533377536,
+  "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "total_gpu_bytes": 4294443008,
+  "free_gpu_bytes_at_check": 3463865959,
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "gepa": "0.1.4",
+    "openai": "3.72.0"
+  },
+  "pilot": "D:\\python code\\RSI-Neural-Network\\results\\formal_v2\\pilot\\result.json",
+  "legacy_test_result": "43 passed, 1 opt-in live API test skipped",
+  "split_test_result": "3 passed"
+}

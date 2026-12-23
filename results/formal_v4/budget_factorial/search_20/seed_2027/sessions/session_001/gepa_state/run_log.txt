@@ -1,0 +1,310 @@
+attempt_01 epoch 1 train_loss 0.5424 val_accuracy 0.8579166666666667 gpu_peak_mb 67.5
+attempt_01 epoch 2 train_loss 0.3976 val_accuracy 0.8643333333333333 gpu_peak_mb 67.5
+attempt_01 epoch 3 train_loss 0.3601 val_accuracy 0.86925 gpu_peak_mb 67.5
+attempt_01 epoch 4 train_loss 0.3403 val_accuracy 0.8791666666666667 gpu_peak_mb 67.5
+attempt_01 epoch 5 train_loss 0.3179 val_accuracy 0.8863333333333333 gpu_peak_mb 67.5
+attempt_01 epoch 6 train_loss 0.3062 val_accuracy 0.8854166666666666 gpu_peak_mb 67.5
+attempt_01 epoch 7 train_loss 0.2979 val_accuracy 0.8903333333333333 gpu_peak_mb 67.5
+attempt_01 epoch 8 train_loss 0.2846 val_accuracy 0.8914166666666666 gpu_peak_mb 67.5
+attempt_01 epoch 9 train_loss 0.2765 val_accuracy 0.8940833333333333 gpu_peak_mb 67.5
+attempt_01 epoch 10 train_loss 0.2659 val_accuracy 0.8965833333333333 gpu_peak_mb 67.5
+attempt_01 epoch 11 train_loss 0.2598 val_accuracy 0.8946666666666667 gpu_peak_mb 67.5
+attempt_01 epoch 12 train_loss 0.2519 val_accuracy 0.8935833333333333 gpu_peak_mb 67.5
+attempt_01 epoch 13 train_loss 0.2479 val_accuracy 0.8925 gpu_peak_mb 67.5
+attempt_01 epoch 14 train_loss 0.2412 val_accuracy 0.8955833333333333 gpu_peak_mb 67.5
+attempt_01 epoch 15 train_loss 0.2357 val_accuracy 0.8919166666666667 gpu_peak_mb 67.5
+attempt_01 epoch 16 train_loss 0.2318 val_accuracy 0.89575 gpu_peak_mb 67.5
+attempt_01 epoch 17 train_loss 0.2261 val_accuracy 0.89825 gpu_peak_mb 67.5
+attempt_01 epoch 18 train_loss 0.2182 val_accuracy 0.897 gpu_peak_mb 67.5
+attempt_01 epoch 19 train_loss 0.2162 val_accuracy 0.8986666666666666 gpu_peak_mb 67.5
+attempt_01 epoch 20 train_loss 0.2113 val_accuracy 0.8951666666666667 gpu_peak_mb 67.5
+Iteration 0: Base program full valset score: 0.8951666666666667 over 1 / 1 examples
+Iteration 1: Selected program 0 score: 0.8951666666666667
+Iteration 1: Proposed new text for current_candidate: {"batch_size":128,"dropout":0.25,"hidden_dim":256,"learning_rate":0.001,"optimizer":"Adam","weight_decay":0.0002}
+attempt_02 epoch 1 train_loss 0.5271 val_accuracy 0.8568333333333333 gpu_peak_mb 69.1
+attempt_02 epoch 2 train_loss 0.3956 val_accuracy 0.8618333333333333 gpu_peak_mb 69.1
+attempt_02 epoch 3 train_loss 0.3596 val_accuracy 0.8694166666666666 gpu_peak_mb 69.1
+attempt_02 epoch 4 train_loss 0.34 val_accuracy 0.88125 gpu_peak_mb 69.1
+attempt_02 epoch 5 train_loss 0.3246 val_accuracy 0.8879166666666667 gpu_peak_mb 69.1
+attempt_02 epoch 6 train_loss 0.3116 val_accuracy 0.8825 gpu_peak_mb 69.1
+attempt_02 epoch 7 train_loss 0.3062 val_accuracy 0.8895833333333333 gpu_peak_mb 69.1
+attempt_02 epoch 8 train_loss 0.2916 val_accuracy 0.887 gpu_peak_mb 69.1
+attempt_02 epoch 9 train_loss 0.286 val_accuracy 0.8888333333333334 gpu_peak_mb 69.1
+attempt_02 epoch 10 train_loss 0.2805 val_accuracy 0.8894166666666666 gpu_peak_mb 69.1
+attempt_02 epoch 11 train_loss 0.2724 val_accuracy 0.8924166666666666 gpu_peak_mb 69.1
+attempt_02 epoch 12 train_loss 0.2663 val_accuracy 0.8931666666666667 gpu_peak_mb 69.1
+attempt_02 epoch 13 train_loss 0.265 val_accuracy 0.8958333333333334 gpu_peak_mb 69.1
+attempt_02 epoch 14 train_loss 0.2562 val_accuracy 0.8959166666666667 gpu_peak_mb 69.1
+attempt_02 epoch 15 train_loss 0.255 val_accuracy 0.89175 gpu_peak_mb 69.1
+attempt_02 epoch 16 train_loss 0.2516 val_accuracy 0.89325 gpu_peak_mb 69.1
+attempt_02 epoch 17 train_loss 0.247 val_accuracy 0.8975 gpu_peak_mb 69.1
+attempt_02 epoch 18 train_loss 0.244 val_accuracy 0.8894166666666666 gpu_peak_mb 69.1
+attempt_02 epoch 19 train_loss 0.2404 val_accuracy 0.89875 gpu_peak_mb 69.1
+attempt_02 epoch 20 train_loss 0.235 val_accuracy 0.8925 gpu_peak_mb 69.1
+Iteration 1: New subsample score 0.8925 is not better than old score 0.8951666666666667, skipping
+Iteration 2: Selected program 0 score: 0.8951666666666667
+Iteration 2: Proposed new text for current_candidate: {"learning_rate":0.001,"hidden_dim":256,"dropout":0.15,"weight_decay":0.0001,"batch_size":64,"optimizer":"Adam"}
+attempt_03 epoch 1 train_loss 0.4955 val_accuracy 0.8474166666666667 gpu_peak_mb 69.1
+attempt_03 epoch 2 train_loss 0.382 val_accuracy 0.8751666666666666 gpu_peak_mb 69.1
+attempt_03 epoch 3 train_loss 0.3443 val_accuracy 0.8726666666666667 gpu_peak_mb 69.1
+attempt_03 epoch 4 train_loss 0.3248 val_accuracy 0.8835833333333334 gpu_peak_mb 69.1
+attempt_03 epoch 5 train_loss 0.309 val_accuracy 0.8881666666666667 gpu_peak_mb 69.1
+attempt_03 epoch 6 train_loss 0.2931 val_accuracy 0.8843333333333333 gpu_peak_mb 69.1
+attempt_03 epoch 7 train_loss 0.2881 val_accuracy 0.8931666666666667 gpu_peak_mb 69.1
+attempt_03 epoch 8 train_loss 0.2729 val_accuracy 0.8886666666666667 gpu_peak_mb 69.1
+attempt_03 epoch 9 train_loss 0.2646 val_accuracy 0.8903333333333333 gpu_peak_mb 69.1
+attempt_03 epoch 10 train_loss 0.2621 val_accuracy 0.8935 gpu_peak_mb 69.1
+attempt_03 epoch 11 train_loss 0.2543 val_accuracy 0.8931666666666667 gpu_peak_mb 69.1
+attempt_03 epoch 12 train_loss 0.244 val_accuracy 0.8898333333333334 gpu_peak_mb 69.1
+attempt_03 epoch 13 train_loss 0.2446 val_accuracy 0.8956666666666667 gpu_peak_mb 69.1
+attempt_03 epoch 14 train_loss 0.2339 val_accuracy 0.8943333333333333 gpu_peak_mb 69.1
+attempt_03 epoch 15 train_loss 0.2318 val_accuracy 0.8930833333333333 gpu_peak_mb 69.1
+attempt_03 epoch 16 train_loss 0.2255 val_accuracy 0.8945833333333333 gpu_peak_mb 69.1
+attempt_03 epoch 17 train_loss 0.2222 val_accuracy 0.8965833333333333 gpu_peak_mb 69.1
+attempt_03 epoch 18 train_loss 0.2166 val_accuracy 0.8926666666666667 gpu_peak_mb 69.1
+attempt_03 epoch 19 train_loss 0.2157 val_accuracy 0.8933333333333333 gpu_peak_mb 69.1
+attempt_03 epoch 20 train_loss 0.2128 val_accuracy 0.89325 gpu_peak_mb 69.1
+Iteration 2: New subsample score 0.89325 is not better than old score 0.8951666666666667, skipping
+Iteration 3: Selected program 0 score: 0.8951666666666667
+Iteration 3: Proposed new text for current_candidate: {"learning_rate":0.001,"hidden_dim":128,"dropout":0.15,"weight_decay":0.0003,"batch_size":128,"optimizer":"Adam"}
+attempt_04 epoch 1 train_loss 0.5424 val_accuracy 0.8565 gpu_peak_mb 67.5
+attempt_04 epoch 2 train_loss 0.4001 val_accuracy 0.8619166666666667 gpu_peak_mb 67.5
+attempt_04 epoch 3 train_loss 0.3634 val_accuracy 0.8626666666666667 gpu_peak_mb 67.5
+attempt_04 epoch 4 train_loss 0.3444 val_accuracy 0.8806666666666667 gpu_peak_mb 67.5
+attempt_04 epoch 5 train_loss 0.3228 val_accuracy 0.8850833333333333 gpu_peak_mb 67.5
+attempt_04 epoch 6 train_loss 0.3129 val_accuracy 0.8835833333333334 gpu_peak_mb 67.5
+attempt_04 epoch 7 train_loss 0.3066 val_accuracy 0.88925 gpu_peak_mb 67.5
+attempt_04 epoch 8 train_loss 0.295 val_accuracy 0.8871666666666667 gpu_peak_mb 67.5
+attempt_04 epoch 9 train_loss 0.2878 val_accuracy 0.8890833333333333 gpu_peak_mb 67.5
+attempt_04 epoch 10 train_loss 0.278 val_accuracy 0.89425 gpu_peak_mb 67.5
+attempt_04 epoch 11 train_loss 0.2725 val_accuracy 0.8945 gpu_peak_mb 67.5
+attempt_04 epoch 12 train_loss 0.2662 val_accuracy 0.8911666666666667 gpu_peak_mb 67.5
+attempt_04 epoch 13 train_loss 0.2625 val_accuracy 0.89075 gpu_peak_mb 67.5
+attempt_04 epoch 14 train_loss 0.258 val_accuracy 0.8933333333333333 gpu_peak_mb 67.5
+attempt_04 epoch 15 train_loss 0.2529 val_accuracy 0.8860833333333333 gpu_peak_mb 67.5
+attempt_04 epoch 16 train_loss 0.2486 val_accuracy 0.8921666666666667 gpu_peak_mb 67.5
+attempt_04 epoch 17 train_loss 0.2457 val_accuracy 0.89375 gpu_peak_mb 67.5
+attempt_04 epoch 18 train_loss 0.2399 val_accuracy 0.8954166666666666 gpu_peak_mb 67.5
+attempt_04 epoch 19 train_loss 0.2391 val_accuracy 0.8923333333333333 gpu_peak_mb 67.5
+attempt_04 epoch 20 train_loss 0.2348 val_accuracy 0.892 gpu_peak_mb 67.5
+Iteration 3: New subsample score 0.892 is not better than old score 0.8951666666666667, skipping
+Iteration 4: Selected program 0 score: 0.8951666666666667
+Iteration 4: Proposed new text for current_candidate: {"learning_rate":0.0007,"hidden_dim":128,"dropout":0.15,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+attempt_05 epoch 1 train_loss 0.5665 val_accuracy 0.8553333333333333 gpu_peak_mb 67.5
+attempt_05 epoch 2 train_loss 0.409 val_accuracy 0.8690833333333333 gpu_peak_mb 67.5
+attempt_05 epoch 3 train_loss 0.3703 val_accuracy 0.8695 gpu_peak_mb 67.5
+attempt_05 epoch 4 train_loss 0.3479 val_accuracy 0.8788333333333334 gpu_peak_mb 67.5
+attempt_05 epoch 5 train_loss 0.3253 val_accuracy 0.8875833333333333 gpu_peak_mb 67.5
+attempt_05 epoch 6 train_loss 0.3136 val_accuracy 0.8853333333333333 gpu_peak_mb 67.5
+attempt_05 epoch 7 train_loss 0.3039 val_accuracy 0.892 gpu_peak_mb 67.5
+attempt_05 epoch 8 train_loss 0.2917 val_accuracy 0.891 gpu_peak_mb 67.5
+attempt_05 epoch 9 train_loss 0.2819 val_accuracy 0.8948333333333334 gpu_peak_mb 67.5
+attempt_05 epoch 10 train_loss 0.2721 val_accuracy 0.8948333333333334 gpu_peak_mb 67.5
+attempt_05 epoch 11 train_loss 0.263 val_accuracy 0.8945 gpu_peak_mb 67.5
+attempt_05 epoch 12 train_loss 0.2563 val_accuracy 0.8976666666666666 gpu_peak_mb 67.5
+attempt_05 epoch 13 train_loss 0.2515 val_accuracy 0.8916666666666667 gpu_peak_mb 67.5
+attempt_05 epoch 14 train_loss 0.2435 val_accuracy 0.8983333333333333 gpu_peak_mb 67.5
+attempt_05 epoch 15 train_loss 0.2373 val_accuracy 0.8934166666666666 gpu_peak_mb 67.5
+attempt_05 epoch 16 train_loss 0.2329 val_accuracy 0.89775 gpu_peak_mb 67.5
+attempt_05 epoch 17 train_loss 0.2286 val_accuracy 0.8976666666666666 gpu_peak_mb 67.5
+attempt_05 epoch 18 train_loss 0.2204 val_accuracy 0.898 gpu_peak_mb 67.5
+attempt_05 epoch 19 train_loss 0.2183 val_accuracy 0.8975833333333333 gpu_peak_mb 67.5
+attempt_05 epoch 20 train_loss 0.2125 val_accuracy 0.8964166666666666 gpu_peak_mb 67.5
+Iteration 4: Accepted candidate (subsample score 0.8951666666666667 -> 0.8964166666666666); running full eval.
+Iteration 4: Found a better program on the valset with score 0.8964166666666666.
+Iteration 4: Valset score for new program: 0.8964166666666666 (coverage 1 / 1)
+Iteration 4: Val aggregate for new program: 0.8964166666666666
+Iteration 4: Individual valset scores for new program: {0: 0.8964166666666666}
+Iteration 4: New valset pareto front scores: {0: 0.8964166666666666}
+Iteration 4: Valset pareto front aggregate score: 0.8964166666666666
+Iteration 4: Updated valset pareto front programs: {0: {1}}
+Iteration 4: Best valset aggregate score so far: 0.8964166666666666
+Iteration 4: Best program as per aggregate score on valset: 1
+Iteration 4: Best score on valset: 0.8964166666666666
+Iteration 4: Linear pareto front program index: 1
+Iteration 4: New program candidate index: 1
+Iteration 5: Selected program 1 score: 0.8964166666666666
+Iteration 5: Proposed new text for current_candidate: {"learning_rate":0.0005,"hidden_dim":128,"dropout":0.2,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+attempt_06 epoch 1 train_loss 0.6052 val_accuracy 0.8499166666666667 gpu_peak_mb 67.5
+attempt_06 epoch 2 train_loss 0.4314 val_accuracy 0.8670833333333333 gpu_peak_mb 67.5
+attempt_06 epoch 3 train_loss 0.391 val_accuracy 0.8728333333333333 gpu_peak_mb 67.5
+attempt_06 epoch 4 train_loss 0.3676 val_accuracy 0.8768333333333334 gpu_peak_mb 67.5
+attempt_06 epoch 5 train_loss 0.3453 val_accuracy 0.879 gpu_peak_mb 67.5
+attempt_06 epoch 6 train_loss 0.3329 val_accuracy 0.8828333333333334 gpu_peak_mb 67.5
+attempt_06 epoch 7 train_loss 0.3233 val_accuracy 0.88725 gpu_peak_mb 67.5
+attempt_06 epoch 8 train_loss 0.3113 val_accuracy 0.8890833333333333 gpu_peak_mb 67.5
+attempt_06 epoch 9 train_loss 0.3003 val_accuracy 0.8894166666666666 gpu_peak_mb 67.5
+attempt_06 epoch 10 train_loss 0.2917 val_accuracy 0.8928333333333334 gpu_peak_mb 67.5
+attempt_06 epoch 11 train_loss 0.2815 val_accuracy 0.8914166666666666 gpu_peak_mb 67.5
+attempt_06 epoch 12 train_loss 0.2758 val_accuracy 0.8953333333333333 gpu_peak_mb 67.5
+attempt_06 epoch 13 train_loss 0.2682 val_accuracy 0.8923333333333333 gpu_peak_mb 67.5
+attempt_06 epoch 14 train_loss 0.2633 val_accuracy 0.8955 gpu_peak_mb 67.5
+attempt_06 epoch 15 train_loss 0.2568 val_accuracy 0.8946666666666667 gpu_peak_mb 67.5
+attempt_06 epoch 16 train_loss 0.2503 val_accuracy 0.89675 gpu_peak_mb 67.5
+attempt_06 epoch 17 train_loss 0.2465 val_accuracy 0.8964166666666666 gpu_peak_mb 67.5
+attempt_06 epoch 18 train_loss 0.2397 val_accuracy 0.8996666666666666 gpu_peak_mb 67.5
+attempt_06 epoch 19 train_loss 0.2375 val_accuracy 0.9000833333333333 gpu_peak_mb 67.5
+attempt_06 epoch 20 train_loss 0.2305 val_accuracy 0.8983333333333333 gpu_peak_mb 67.5
+Iteration 5: Accepted candidate (subsample score 0.8964166666666666 -> 0.8983333333333333); running full eval.
+Iteration 5: Found a better program on the valset with score 0.8983333333333333.
+Iteration 5: Valset score for new program: 0.8983333333333333 (coverage 1 / 1)
+Iteration 5: Val aggregate for new program: 0.8983333333333333
+Iteration 5: Individual valset scores for new program: {0: 0.8983333333333333}
+Iteration 5: New valset pareto front scores: {0: 0.8983333333333333}
+Iteration 5: Valset pareto front aggregate score: 0.8983333333333333
+Iteration 5: Updated valset pareto front programs: {0: {2}}
+Iteration 5: Best valset aggregate score so far: 0.8983333333333333
+Iteration 5: Best program as per aggregate score on valset: 2
+Iteration 5: Best score on valset: 0.8983333333333333
+Iteration 5: Linear pareto front program index: 2
+Iteration 5: New program candidate index: 2
+Iteration 6: Selected program 2 score: 0.8983333333333333
+Iteration 6: Proposed new text for current_candidate: {"learning_rate":0.0005,"hidden_dim":128,"dropout":0.25,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+attempt_07 epoch 1 train_loss 0.6137 val_accuracy 0.84925 gpu_peak_mb 67.5
+attempt_07 epoch 2 train_loss 0.4373 val_accuracy 0.8654166666666666 gpu_peak_mb 67.5
+attempt_07 epoch 3 train_loss 0.3963 val_accuracy 0.8728333333333333 gpu_peak_mb 67.5
+attempt_07 epoch 4 train_loss 0.3736 val_accuracy 0.8768333333333334 gpu_peak_mb 67.5
+attempt_07 epoch 5 train_loss 0.3514 val_accuracy 0.8781666666666667 gpu_peak_mb 67.5
+attempt_07 epoch 6 train_loss 0.3403 val_accuracy 0.8811666666666667 gpu_peak_mb 67.5
+attempt_07 epoch 7 train_loss 0.3287 val_accuracy 0.8843333333333333 gpu_peak_mb 67.5
+attempt_07 epoch 8 train_loss 0.3182 val_accuracy 0.888 gpu_peak_mb 67.5
+attempt_07 epoch 9 train_loss 0.3078 val_accuracy 0.8883333333333333 gpu_peak_mb 67.5
+attempt_07 epoch 10 train_loss 0.2994 val_accuracy 0.88925 gpu_peak_mb 67.5
+attempt_07 epoch 11 train_loss 0.2885 val_accuracy 0.89275 gpu_peak_mb 67.5
+attempt_07 epoch 12 train_loss 0.284 val_accuracy 0.893 gpu_peak_mb 67.5
+attempt_07 epoch 13 train_loss 0.2772 val_accuracy 0.8896666666666667 gpu_peak_mb 67.5
+attempt_07 epoch 14 train_loss 0.2732 val_accuracy 0.8950833333333333 gpu_peak_mb 67.5
+attempt_07 epoch 15 train_loss 0.2668 val_accuracy 0.89375 gpu_peak_mb 67.5
+attempt_07 epoch 16 train_loss 0.2614 val_accuracy 0.8978333333333334 gpu_peak_mb 67.5
+attempt_07 epoch 17 train_loss 0.2575 val_accuracy 0.8935 gpu_peak_mb 67.5
+attempt_07 epoch 18 train_loss 0.2503 val_accuracy 0.8945 gpu_peak_mb 67.5
+attempt_07 epoch 19 train_loss 0.248 val_accuracy 0.8983333333333333 gpu_peak_mb 67.5
+attempt_07 epoch 20 train_loss 0.2425 val_accuracy 0.89875 gpu_peak_mb 67.5
+Iteration 6: Accepted candidate (subsample score 0.8983333333333333 -> 0.89875); running full eval.
+Iteration 6: Found a better program on the valset with score 0.89875.
+Iteration 6: Valset score for new program: 0.89875 (coverage 1 / 1)
+Iteration 6: Val aggregate for new program: 0.89875
+Iteration 6: Individual valset scores for new program: {0: 0.89875}
+Iteration 6: New valset pareto front scores: {0: 0.89875}
+Iteration 6: Valset pareto front aggregate score: 0.89875
+Iteration 6: Updated valset pareto front programs: {0: {3}}
+Iteration 6: Best valset aggregate score so far: 0.89875
+Iteration 6: Best program as per aggregate score on valset: 3
+Iteration 6: Best score on valset: 0.89875
+Iteration 6: Linear pareto front program index: 3
+Iteration 6: New program candidate index: 3
+Iteration 7: Selected program 3 score: 0.89875
+Iteration 7: Proposed new text for current_candidate: {"learning_rate":0.0005,"hidden_dim":128,"dropout":0.3,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+attempt_08 epoch 1 train_loss 0.6258 val_accuracy 0.8479166666666667 gpu_peak_mb 67.5
+attempt_08 epoch 2 train_loss 0.4441 val_accuracy 0.8649166666666667 gpu_peak_mb 67.5
+attempt_08 epoch 3 train_loss 0.4046 val_accuracy 0.8721666666666666 gpu_peak_mb 67.5
+attempt_08 epoch 4 train_loss 0.3815 val_accuracy 0.8746666666666667 gpu_peak_mb 67.5
+attempt_08 epoch 5 train_loss 0.3601 val_accuracy 0.8790833333333333 gpu_peak_mb 67.5
+attempt_08 epoch 6 train_loss 0.3498 val_accuracy 0.8804166666666666 gpu_peak_mb 67.5
+attempt_08 epoch 7 train_loss 0.3375 val_accuracy 0.88325 gpu_peak_mb 67.5
+attempt_08 epoch 8 train_loss 0.3285 val_accuracy 0.88875 gpu_peak_mb 67.5
+attempt_08 epoch 9 train_loss 0.317 val_accuracy 0.8895 gpu_peak_mb 67.5
+attempt_08 epoch 10 train_loss 0.3096 val_accuracy 0.8866666666666667 gpu_peak_mb 67.5
+attempt_08 epoch 11 train_loss 0.2995 val_accuracy 0.8906666666666667 gpu_peak_mb 67.5
+attempt_08 epoch 12 train_loss 0.2953 val_accuracy 0.8903333333333333 gpu_peak_mb 67.5
+attempt_08 epoch 13 train_loss 0.2888 val_accuracy 0.88825 gpu_peak_mb 67.5
+attempt_08 epoch 14 train_loss 0.2853 val_accuracy 0.8945833333333333 gpu_peak_mb 67.5
+attempt_08 epoch 15 train_loss 0.2788 val_accuracy 0.89225 gpu_peak_mb 67.5
+attempt_08 epoch 16 train_loss 0.2753 val_accuracy 0.896 gpu_peak_mb 67.5
+attempt_08 epoch 17 train_loss 0.2701 val_accuracy 0.8938333333333334 gpu_peak_mb 67.5
+attempt_08 epoch 18 train_loss 0.2637 val_accuracy 0.8923333333333333 gpu_peak_mb 67.5
+attempt_08 epoch 19 train_loss 0.2597 val_accuracy 0.8963333333333333 gpu_peak_mb 67.5
+attempt_08 epoch 20 train_loss 0.2562 val_accuracy 0.8948333333333334 gpu_peak_mb 67.5
+Iteration 7: New subsample score 0.8948333333333334 is not better than old score 0.89875, skipping
+Iteration 8: Selected program 3 score: 0.89875
+Iteration 8: Proposed new text for current_candidate: {"learning_rate":0.0005,"hidden_dim":128,"dropout":0.225,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+attempt_09 epoch 1 train_loss 0.6096 val_accuracy 0.85075 gpu_peak_mb 67.5
+attempt_09 epoch 2 train_loss 0.4335 val_accuracy 0.8660833333333333 gpu_peak_mb 67.5
+attempt_09 epoch 3 train_loss 0.3918 val_accuracy 0.87275 gpu_peak_mb 67.5
+attempt_09 epoch 4 train_loss 0.3693 val_accuracy 0.8774166666666666 gpu_peak_mb 67.5
+attempt_09 epoch 5 train_loss 0.3473 val_accuracy 0.88 gpu_peak_mb 67.5
+attempt_09 epoch 6 train_loss 0.3362 val_accuracy 0.8835 gpu_peak_mb 67.5
+attempt_09 epoch 7 train_loss 0.3247 val_accuracy 0.887 gpu_peak_mb 67.5
+attempt_09 epoch 8 train_loss 0.3134 val_accuracy 0.8895833333333333 gpu_peak_mb 67.5
+attempt_09 epoch 9 train_loss 0.3029 val_accuracy 0.8896666666666667 gpu_peak_mb 67.5
+attempt_09 epoch 10 train_loss 0.2937 val_accuracy 0.8896666666666667 gpu_peak_mb 67.5
+attempt_09 epoch 11 train_loss 0.2832 val_accuracy 0.8945833333333333 gpu_peak_mb 67.5
+attempt_09 epoch 12 train_loss 0.2789 val_accuracy 0.8933333333333333 gpu_peak_mb 67.5
+attempt_09 epoch 13 train_loss 0.2719 val_accuracy 0.89 gpu_peak_mb 67.5
+attempt_09 epoch 14 train_loss 0.2681 val_accuracy 0.8958333333333334 gpu_peak_mb 67.5
+attempt_09 epoch 15 train_loss 0.2605 val_accuracy 0.8928333333333334 gpu_peak_mb 67.5
+attempt_09 epoch 16 train_loss 0.255 val_accuracy 0.8975833333333333 gpu_peak_mb 67.5
+attempt_09 epoch 17 train_loss 0.2512 val_accuracy 0.8943333333333333 gpu_peak_mb 67.5
+attempt_09 epoch 18 train_loss 0.2448 val_accuracy 0.895 gpu_peak_mb 67.5
+attempt_09 epoch 19 train_loss 0.2427 val_accuracy 0.8998333333333334 gpu_peak_mb 67.5
+attempt_09 epoch 20 train_loss 0.2369 val_accuracy 0.8970833333333333 gpu_peak_mb 67.5
+Iteration 8: New subsample score 0.8970833333333333 is not better than old score 0.89875, skipping
+Iteration 9: Selected program 3 score: 0.89875
+Iteration 9: Proposed new text for current_candidate: {"learning_rate":0.0004,"hidden_dim":128,"dropout":0.25,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+attempt_10 epoch 1 train_loss 0.641 val_accuracy 0.8456666666666667 gpu_peak_mb 67.5
+attempt_10 epoch 2 train_loss 0.4483 val_accuracy 0.86175 gpu_peak_mb 67.5
+attempt_10 epoch 3 train_loss 0.4073 val_accuracy 0.8698333333333333 gpu_peak_mb 67.5
+attempt_10 epoch 4 train_loss 0.3825 val_accuracy 0.8738333333333334 gpu_peak_mb 67.5
+attempt_10 epoch 5 train_loss 0.362 val_accuracy 0.8766666666666667 gpu_peak_mb 67.5
+attempt_10 epoch 6 train_loss 0.3507 val_accuracy 0.8800833333333333 gpu_peak_mb 67.5
+attempt_10 epoch 7 train_loss 0.338 val_accuracy 0.8811666666666667 gpu_peak_mb 67.5
+attempt_10 epoch 8 train_loss 0.3269 val_accuracy 0.8869166666666667 gpu_peak_mb 67.5
+attempt_10 epoch 9 train_loss 0.3166 val_accuracy 0.88925 gpu_peak_mb 67.5
+attempt_10 epoch 10 train_loss 0.3085 val_accuracy 0.88725 gpu_peak_mb 67.5
+attempt_10 epoch 11 train_loss 0.2979 val_accuracy 0.8895833333333333 gpu_peak_mb 67.5
+attempt_10 epoch 12 train_loss 0.2935 val_accuracy 0.8905 gpu_peak_mb 67.5
+attempt_10 epoch 13 train_loss 0.2862 val_accuracy 0.8905 gpu_peak_mb 67.5
+attempt_10 epoch 14 train_loss 0.2816 val_accuracy 0.8935 gpu_peak_mb 67.5
+attempt_10 epoch 15 train_loss 0.2745 val_accuracy 0.8923333333333333 gpu_peak_mb 67.5
+attempt_10 epoch 16 train_loss 0.2683 val_accuracy 0.8973333333333333 gpu_peak_mb 67.5
+attempt_10 epoch 17 train_loss 0.265 val_accuracy 0.8949166666666667 gpu_peak_mb 67.5
+attempt_10 epoch 18 train_loss 0.2587 val_accuracy 0.8948333333333334 gpu_peak_mb 67.5
+attempt_10 epoch 19 train_loss 0.2543 val_accuracy 0.8981666666666667 gpu_peak_mb 67.5
+attempt_10 epoch 20 train_loss 0.2503 val_accuracy 0.8956666666666667 gpu_peak_mb 67.5
+Iteration 9: New subsample score 0.8956666666666667 is not better than old score 0.89875, skipping
+Iteration 10: Selected program 3 score: 0.89875
+Iteration 10: Proposed new text for current_candidate: {"learning_rate":0.0005,"hidden_dim":128,"dropout":0.24,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+attempt_11 epoch 1 train_loss 0.6123 val_accuracy 0.849 gpu_peak_mb 67.5
+attempt_11 epoch 2 train_loss 0.4364 val_accuracy 0.8670833333333333 gpu_peak_mb 67.5
+attempt_11 epoch 3 train_loss 0.3954 val_accuracy 0.87125 gpu_peak_mb 67.5
+attempt_11 epoch 4 train_loss 0.3729 val_accuracy 0.8761666666666666 gpu_peak_mb 67.5
+attempt_11 epoch 5 train_loss 0.3501 val_accuracy 0.8775833333333334 gpu_peak_mb 67.5
+attempt_11 epoch 6 train_loss 0.339 val_accuracy 0.8833333333333333 gpu_peak_mb 67.5
+attempt_11 epoch 7 train_loss 0.3274 val_accuracy 0.8859166666666667 gpu_peak_mb 67.5
+attempt_11 epoch 8 train_loss 0.3161 val_accuracy 0.8905 gpu_peak_mb 67.5
+attempt_11 epoch 9 train_loss 0.3052 val_accuracy 0.8885 gpu_peak_mb 67.5
+attempt_11 epoch 10 train_loss 0.2972 val_accuracy 0.8900833333333333 gpu_peak_mb 67.5
+attempt_11 epoch 11 train_loss 0.2876 val_accuracy 0.8921666666666667 gpu_peak_mb 67.5
+attempt_11 epoch 12 train_loss 0.2815 val_accuracy 0.8941666666666667 gpu_peak_mb 67.5
+attempt_11 epoch 13 train_loss 0.2761 val_accuracy 0.89 gpu_peak_mb 67.5
+attempt_11 epoch 14 train_loss 0.2709 val_accuracy 0.8956666666666667 gpu_peak_mb 67.5
+attempt_11 epoch 15 train_loss 0.2643 val_accuracy 0.8940833333333333 gpu_peak_mb 67.5
+attempt_11 epoch 16 train_loss 0.2588 val_accuracy 0.8980833333333333 gpu_peak_mb 67.5
+attempt_11 epoch 17 train_loss 0.2542 val_accuracy 0.8954166666666666 gpu_peak_mb 67.5
+attempt_11 epoch 18 train_loss 0.2476 val_accuracy 0.89575 gpu_peak_mb 67.5
+attempt_11 epoch 19 train_loss 0.2443 val_accuracy 0.8984166666666666 gpu_peak_mb 67.5
+attempt_11 epoch 20 train_loss 0.2399 val_accuracy 0.8985 gpu_peak_mb 67.5
+Iteration 10: New subsample score 0.8985 is not better than old score 0.89875, skipping
+Iteration 11: Selected program 3 score: 0.89875
+Iteration 11: Proposed new text for current_candidate: {"learning_rate":0.0005,"hidden_dim":128,"dropout":0.25,"weight_decay":0.00005,"batch_size":128,"optimizer":"Adam"}
+attempt_12 epoch 1 train_loss 0.6135 val_accuracy 0.8498333333333333 gpu_peak_mb 67.5
+attempt_12 epoch 2 train_loss 0.4367 val_accuracy 0.8666666666666667 gpu_peak_mb 67.5
+attempt_12 epoch 3 train_loss 0.3962 val_accuracy 0.8710833333333333 gpu_peak_mb 67.5
+attempt_12 epoch 4 train_loss 0.3735 val_accuracy 0.877 gpu_peak_mb 67.5
+attempt_12 epoch 5 train_loss 0.3513 val_accuracy 0.87925 gpu_peak_mb 67.5
+attempt_12 epoch 6 train_loss 0.341 val_accuracy 0.8825 gpu_peak_mb 67.5
+attempt_12 epoch 7 train_loss 0.3288 val_accuracy 0.8845833333333334 gpu_peak_mb 67.5
+attempt_12 epoch 8 train_loss 0.3179 val_accuracy 0.8889166666666667 gpu_peak_mb 67.5
+attempt_12 epoch 9 train_loss 0.3068 val_accuracy 0.8885833333333333 gpu_peak_mb 67.5
+attempt_12 epoch 10 train_loss 0.2993 val_accuracy 0.8884166666666666 gpu_peak_mb 67.5
+attempt_12 epoch 11 train_loss 0.2887 val_accuracy 0.8936666666666667 gpu_peak_mb 67.5
+attempt_12 epoch 12 train_loss 0.2836 val_accuracy 0.89475 gpu_peak_mb 67.5
+attempt_12 epoch 13 train_loss 0.2776 val_accuracy 0.893 gpu_peak_mb 67.5
+attempt_12 epoch 14 train_loss 0.2726 val_accuracy 0.8951666666666667 gpu_peak_mb 67.5
+attempt_12 epoch 15 train_loss 0.2658 val_accuracy 0.8944166666666666 gpu_peak_mb 67.5
+attempt_12 epoch 16 train_loss 0.2604 val_accuracy 0.8984166666666666 gpu_peak_mb 67.5
+attempt_12 epoch 17 train_loss 0.2557 val_accuracy 0.8968333333333334 gpu_peak_mb 67.5
+attempt_12 epoch 18 train_loss 0.25 val_accuracy 0.8955833333333333 gpu_peak_mb 67.5
+attempt_12 epoch 19 train_loss 0.246 val_accuracy 0.8975833333333333 gpu_peak_mb 67.5
+attempt_12 epoch 20 train_loss 0.2418 val_accuracy 0.8973333333333333 gpu_peak_mb 67.5
+Iteration 11: New subsample score 0.8973333333333333 is not better than old score 0.89875, skipping

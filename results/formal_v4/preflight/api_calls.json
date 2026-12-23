@@ -1,0 +1,67 @@
+{
+  "chat_calls": [
+    {
+      "fingerprint": "2af7ffdc88be10e92e8bc994568eaa2b3649034ff43871ab49642e2fbc9196d4",
+      "input": {
+        "proposal_index": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply with the word OK."
+          }
+        ]
+      },
+      "output": " OK",
+      "status": "completed",
+      "started": "2026-12-18T09:14:36.427799+00:00",
+      "finished": "2026-12-18T09:15:30.064844+00:00"
+    }
+  ],
+  "model_list_calls": [
+    {
+      "fingerprint": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "input": null,
+      "output": [
+        "claude-fable-5-1",
+        "claude-opus-4-7",
+        "claude-opus-5",
+        "gpt-6-sol",
+        "deepseek-flash",
+        "gpt-6-astra",
+        "deepseek-v4-pro",
+        "claude-opus-4-8",
+        "DeepSeek-V4.1-Flash",
+        "gemini-3-flash-preview",
+        "gpt-6.1-sol",
+        "auto-image",
+        "claude-fable-5",
+        "claude-sonnet-5",
+        "gpt-6.2-astra",
+        "gpt-6.2-sol",
+        "deepseek-v4-flash",
+        "deepseek-v4.1-flash-1017",
+        "gpt-6.3-astra",
+        "claude-opus-5-5",
+        "gpt-5.6-sol",
+        "gpt-image-2.6"
+      ],
+      "status": "completed",
+      "started": "2026-12-18T09:14:35.809568+00:00",
+      "finished": "2026-12-18T09:14:36.426806+00:00"
+    }
+  ],
+  "http_attempts": [
+    {
+      "kind": "model_list_calls",
+      "logical_call": 1,
+      "started": "2026-12-18T09:14:35.871926+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 1,
+      "started": "2026-12-18T09:14:36.461760+00:00",
+      "status_code": 200
+    }
+  ]
+}

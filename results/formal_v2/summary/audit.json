@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-12-17T09:36:04.712163+00:00",
+  "split_class_balance": true,
+  "searches": 3,
+  "search_training_attempts": 36,
+  "final_training_runs": 10,
+  "paired_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "test_sequestered_from_selection": true,
+  "historical_files_unchanged": 5,
+  "figures_verified": 9,
+  "test_accuracy_recomputed_from_saved_confusion_matrices": true
+}

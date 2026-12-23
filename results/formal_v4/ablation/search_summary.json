@@ -1,0 +1,241 @@
+{
+  "status": "completed",
+  "searches": 15,
+  "training_attempts": 180,
+  "runs": [
+    {
+      "method": "Full GEPA",
+      "epochs": 40,
+      "search_seed": 2026,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.7272727272727273,
+      "search_wall_time": 913.4069856000133
+    },
+    {
+      "method": "Full GEPA",
+      "epochs": 40,
+      "search_seed": 2027,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.0,
+      "search_wall_time": 995.696602600161
+    },
+    {
+      "method": "Full GEPA",
+      "epochs": 40,
+      "search_seed": 2028,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.7272727272727273,
+      "search_wall_time": 932.984934899956
+    },
+    {
+      "method": "Global Random Search",
+      "epochs": 40,
+      "search_seed": 2026,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 0,
+        "model_list_calls": 0,
+        "http_attempts": 0,
+        "http_retries": 0,
+        "logical_failures": 0
+      },
+      "improvement_rate": 0.18181818181818182,
+      "search_wall_time": 767.7600325001404
+    },
+    {
+      "method": "Global Random Search",
+      "epochs": 40,
+      "search_seed": 2027,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 0,
+        "model_list_calls": 0,
+        "http_attempts": 0,
+        "http_retries": 0,
+        "logical_failures": 0
+      },
+      "improvement_rate": 0.09090909090909091,
+      "search_wall_time": 723.6397472000681
+    },
+    {
+      "method": "Global Random Search",
+      "epochs": 40,
+      "search_seed": 2028,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 0,
+        "model_list_calls": 0,
+        "http_attempts": 0,
+        "http_retries": 0,
+        "logical_failures": 0
+      },
+      "improvement_rate": 0.09090909090909091,
+      "search_wall_time": 763.1215781001374
+    },
+    {
+      "method": "Local Random Search",
+      "epochs": 40,
+      "search_seed": 2026,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 0,
+        "model_list_calls": 0,
+        "http_attempts": 0,
+        "http_retries": 0,
+        "logical_failures": 0
+      },
+      "improvement_rate": 0.0,
+      "search_wall_time": 828.9769180999137
+    },
+    {
+      "method": "Local Random Search",
+      "epochs": 40,
+      "search_seed": 2027,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 0,
+        "model_list_calls": 0,
+        "http_attempts": 0,
+        "http_retries": 0,
+        "logical_failures": 0
+      },
+      "improvement_rate": 0.45454545454545453,
+      "search_wall_time": 917.8483509002253
+    },
+    {
+      "method": "Local Random Search",
+      "epochs": 40,
+      "search_seed": 2028,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 0,
+        "model_list_calls": 0,
+        "http_attempts": 0,
+        "http_retries": 0,
+        "logical_failures": 0
+      },
+      "improvement_rate": 0.0,
+      "search_wall_time": 818.9964382001199
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "epochs": 40,
+      "search_seed": 2026,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.18181818181818182,
+      "search_wall_time": 979.7123076003045
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "epochs": 40,
+      "search_seed": 2027,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.7272727272727273,
+      "search_wall_time": 844.2185716996901
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "epochs": 40,
+      "search_seed": 2028,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.7272727272727273,
+      "search_wall_time": 869.3011427000165
+    },
+    {
+      "method": "No Parent Selection",
+      "epochs": 40,
+      "search_seed": 2026,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.8181818181818182,
+      "search_wall_time": 952.3517928002402
+    },
+    {
+      "method": "No Parent Selection",
+      "epochs": 40,
+      "search_seed": 2027,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.18181818181818182,
+      "search_wall_time": 962.0323660997674
+    },
+    {
+      "method": "No Parent Selection",
+      "epochs": 40,
+      "search_seed": 2028,
+      "training_attempts": 12,
+      "api": {
+        "chat_calls": 11,
+        "model_list_calls": 0,
+        "http_attempts": 11,
+        "http_retries": 0,
+        "logical_failures": 0,
+        "logical_incomplete": 0
+      },
+      "improvement_rate": 0.6363636363636364,
+      "search_wall_time": 935.6687500001863
+    }
+  ]
+}

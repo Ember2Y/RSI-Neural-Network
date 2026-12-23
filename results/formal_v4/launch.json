@@ -1,0 +1,18 @@
+{
+  "status_at_capture": "formal_execution_started",
+  "approved_by_user": true,
+  "started_at_local": "2026-12-18T17:22:46+08:00",
+  "launcher_pid": 13292,
+  "stdout": "execution_20261218T092246Z.stdout.log",
+  "stderr": "execution_20261218T092246Z.stderr.log",
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+  "historical_artifacts_preserved": true,
+  "offline_checks": {
+    "five_search_methods": true,
+    "budget_and_failure_stop": true,
+    "durable_candidate_replay": true,
+    "report_and_plot_pipeline": true,
+    "isolated_fixture_outputs_in_formal_results": false
+  },
+  "notes": "Launch snapshot only. Inspect live train logs, failure_history and execution_summary for actual status."
+}

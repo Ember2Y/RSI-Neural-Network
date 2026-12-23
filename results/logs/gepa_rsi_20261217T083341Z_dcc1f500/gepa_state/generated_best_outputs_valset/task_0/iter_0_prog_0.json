@@ -1,0 +1,48 @@
+[
+    0.809,
+    {
+        "current_candidate": "{\"batch_size\": 128, \"dropout\": 0.2, \"hidden_dim\": 128, \"learning_rate\": 0.001, \"optimizer\": \"Adam\", \"weight_decay\": 0.0001}"
+    },
+    {
+        "validation_accuracy": 0.809,
+        "validation_loss": 0.49951403045654297,
+        "current_strategy": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.2,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+        },
+        "parameter_config": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.2,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+        },
+        "training_loss_change": [
+            0.8955446240107219,
+            0.5463468761444091
+        ],
+        "training_history": [
+            {
+                "epoch": 1,
+                "train_loss": 0.8955446240107219,
+                "train_accuracy": 0.6931666666666667
+            },
+            {
+                "epoch": 2,
+                "train_loss": 0.5463468761444091,
+                "train_accuracy": 0.8015
+            }
+        ],
+        "training_time": 3.6938608998898417,
+        "train_validation_accuracy_gap": -0.007500000000000062,
+        "error": null,
+        "next_direction": [
+            "Both training and validation accuracy are limited. Consider hidden_dim or learning_rate."
+        ]
+    }
+]

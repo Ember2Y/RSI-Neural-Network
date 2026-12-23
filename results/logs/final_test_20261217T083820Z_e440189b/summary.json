@@ -1,0 +1,236 @@
+{
+  "kind": "final_test",
+  "status": "completed",
+  "run_dir": "D:\\python code\\RSI-Neural-Network\\results\\logs\\final_test_20261217T083820Z_e440189b",
+  "epochs": 2,
+  "train_size": 60000,
+  "test_size": 10000,
+  "aggregates": {
+    "Baseline": {
+      "test_accuracy_mean": 0.8573,
+      "test_accuracy_std": 0.0028213471959331457,
+      "test_loss_mean": 0.3890053774913152,
+      "test_loss_std": 0.006409498117775284,
+      "std_definition": "sample standard deviation, ddof=1",
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    "GEPA-RSI": {
+      "test_accuracy_mean": 0.8657,
+      "test_accuracy_std": 0.006067124524846988,
+      "test_loss_mean": 0.3696849134365717,
+      "test_loss_std": 0.016923308014000663,
+      "std_definition": "sample standard deviation, ddof=1",
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    }
+  },
+  "records": [
+    {
+      "experiment": "Baseline",
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "train_size": 60000,
+      "test_size": 10000,
+      "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+      "training_time": 4.720671199960634,
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5201827664693197,
+          "train_accuracy": 0.8125666666666667
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.38809365259806317,
+          "train_accuracy": 0.8601666666666666
+        }
+      ],
+      "device": "cuda",
+      "epochs": 2,
+      "seed": 42,
+      "error": null,
+      "test_accuracy": 0.8569,
+      "test_loss": 0.3905277755260467
+    },
+    {
+      "experiment": "GEPA-RSI",
+      "candidate": {
+        "learning_rate": 0.0014,
+        "hidden_dim": 256,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "train_size": 60000,
+      "test_size": 10000,
+      "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+      "training_time": 4.629715000046417,
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.47412675658861797,
+          "train_accuracy": 0.827
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.35972871985435484,
+          "train_accuracy": 0.8696833333333334
+        }
+      ],
+      "device": "cuda",
+      "epochs": 2,
+      "seed": 42,
+      "error": null,
+      "test_accuracy": 0.8588,
+      "test_loss": 0.3890941561460495
+    },
+    {
+      "experiment": "Baseline",
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "train_size": 60000,
+      "test_size": 10000,
+      "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+      "training_time": 4.537166699999943,
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5163443539619446,
+          "train_accuracy": 0.8141166666666667
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3919414235115051,
+          "train_accuracy": 0.85815
+        }
+      ],
+      "device": "cuda",
+      "epochs": 2,
+      "seed": 43,
+      "error": null,
+      "test_accuracy": 0.8547,
+      "test_loss": 0.39451660976409914
+    },
+    {
+      "experiment": "GEPA-RSI",
+      "candidate": {
+        "learning_rate": 0.0014,
+        "hidden_dim": 256,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "train_size": 60000,
+      "test_size": 10000,
+      "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+      "training_time": 4.370134400203824,
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.4758428701400757,
+          "train_accuracy": 0.8267333333333333
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3601216703573863,
+          "train_accuracy": 0.8686166666666667
+        }
+      ],
+      "device": "cuda",
+      "epochs": 2,
+      "seed": 43,
+      "error": null,
+      "test_accuracy": 0.8681,
+      "test_loss": 0.3580157750368118
+    },
+    {
+      "experiment": "Baseline",
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "train_size": 60000,
+      "test_size": 10000,
+      "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+      "training_time": 4.3989755001384765,
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5191091666857401,
+          "train_accuracy": 0.8144333333333333
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.39032575627962746,
+          "train_accuracy": 0.8576
+        }
+      ],
+      "device": "cuda",
+      "epochs": 2,
+      "seed": 44,
+      "error": null,
+      "test_accuracy": 0.8603,
+      "test_loss": 0.3819717471837997
+    },
+    {
+      "experiment": "GEPA-RSI",
+      "candidate": {
+        "learning_rate": 0.0014,
+        "hidden_dim": 256,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "train_size": 60000,
+      "test_size": 10000,
+      "selection_source": "D:\\python code\\RSI-Neural-Network\\results\\logs\\gepa_rsi_20261217T083341Z_dcc1f500",
+      "training_time": 4.839932200033218,
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.47016214280128477,
+          "train_accuracy": 0.8308
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3598711998462677,
+          "train_accuracy": 0.8690666666666667
+        }
+      ],
+      "device": "cuda",
+      "epochs": 2,
+      "seed": 44,
+      "error": null,
+      "test_accuracy": 0.8702,
+      "test_loss": 0.36194480912685395
+    }
+  ],
+  "same_conditions": "Identical full data, per-pair seeds, epoch count, initialization procedure and trainer. Strategy hyperparameters differ by design.",
+  "accuracy_mean_difference": 0.008400000000000074
+}

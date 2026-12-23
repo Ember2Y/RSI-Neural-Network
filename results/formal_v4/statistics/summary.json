@@ -1,0 +1,686 @@
+{
+  "status": "completed",
+  "primary_auxiliary_contrasts": [
+    {
+      "name": "Full GEPA − Global Random Search",
+      "family": "primary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.31,
+        -0.674,
+        0.042
+      ],
+      "n": 3,
+      "mean_pp": -0.10733333333333335,
+      "sample_sd_pp": 0.5087134098225968,
+      "df": 2,
+      "ci95_pp": [
+        -1.3710474991310864,
+        1.1563808324644198
+      ],
+      "cohens_dz": -0.2109897857238786,
+      "t_statistic": -0.3654450287518283,
+      "raw_p": 0.749809601487382,
+      "holm_p": 1.0,
+      "zero_observed_variance": false,
+      "within_search": [
+        {
+          "search_seed": 2026,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.87,
+            0.04,
+            0.41,
+            -0.17,
+            0.4
+          ],
+          "n": 5,
+          "mean_pp": 0.31,
+          "sample_sd_pp": 0.3984344362627307,
+          "df": 4,
+          "ci95_pp": [
+            -0.1847216951520459,
+            0.804721695152046
+          ],
+          "cohens_dz": 0.7780451983713166,
+          "t_statistic": 1.7397619531255726,
+          "raw_p": 0.1568816832191742,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2027,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            -1.02,
+            -0.15,
+            -1.07,
+            -0.77,
+            -0.36
+          ],
+          "n": 5,
+          "mean_pp": -0.674,
+          "sample_sd_pp": 0.40586943713465296,
+          "df": 4,
+          "ci95_pp": [
+            -1.1779534680613255,
+            -0.17004653193867458
+          ],
+          "cohens_dz": -1.6606325540506046,
+          "t_statistic": -3.7132872765062457,
+          "raw_p": 0.020594818373935016,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2028,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            -0.12,
+            0.16,
+            0.16,
+            0.49,
+            -0.48
+          ],
+          "n": 5,
+          "mean_pp": 0.042,
+          "sample_sd_pp": 0.36307024113799247,
+          "df": 4,
+          "ci95_pp": [
+            -0.4088112472402053,
+            0.49281124724020525
+          ],
+          "cohens_dz": 0.11568009503713916,
+          "t_statistic": 0.2586685561466793,
+          "raw_p": 0.8086561975895998,
+          "holm_p": null,
+          "zero_observed_variance": false
+        }
+      ]
+    },
+    {
+      "name": "Full GEPA − Local Random Search",
+      "family": "primary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.424,
+        -0.11,
+        0.352
+      ],
+      "n": 3,
+      "mean_pp": 0.22199999999999998,
+      "sample_sd_pp": 0.28976542236781805,
+      "df": 2,
+      "ci95_pp": [
+        -0.4978172132562393,
+        0.9418172132562392
+      ],
+      "cohens_dz": 0.7661369606695204,
+      "t_statistic": 1.3269881414360079,
+      "raw_p": 0.31573978169018857,
+      "holm_p": 0.9472193450705657,
+      "zero_observed_variance": false,
+      "within_search": [
+        {
+          "search_seed": 2026,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.67,
+            0.04,
+            0.77,
+            0.36,
+            0.28
+          ],
+          "n": 5,
+          "mean_pp": 0.424,
+          "sample_sd_pp": 0.29686697357570785,
+          "df": 4,
+          "ci95_pp": [
+            0.05539096665533466,
+            0.7926090333446654
+          ],
+          "cohens_dz": 1.4282491409973912,
+          "t_statistic": 3.193662168075849,
+          "raw_p": 0.033100302236993784,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2027,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.12,
+            0.3,
+            -0.73,
+            -0.24,
+            0.0
+          ],
+          "n": 5,
+          "mean_pp": -0.11,
+          "sample_sd_pp": 0.39824615503479754,
+          "df": 4,
+          "ci95_pp": [
+            -0.6044879131297838,
+            0.38448791312978375
+          ],
+          "cohens_dz": -0.27621107852350396,
+          "t_statistic": -0.6176267477170871,
+          "raw_p": 0.5702482590998477,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2028,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.24,
+            0.12,
+            1.03,
+            0.68,
+            -0.31
+          ],
+          "n": 5,
+          "mean_pp": 0.35200000000000004,
+          "sample_sd_pp": 0.5176581883830295,
+          "df": 4,
+          "ci95_pp": [
+            -0.2907575358905909,
+            0.9947575358905909
+          ],
+          "cohens_dz": 0.6799853801202611,
+          "t_statistic": 1.5204935336549381,
+          "raw_p": 0.20302501038112045,
+          "holm_p": null,
+          "zero_observed_variance": false
+        }
+      ]
+    },
+    {
+      "name": "Budget interaction (D−C)−(B−A)",
+      "family": "primary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.25,
+        -0.428,
+        0.15
+      ],
+      "n": 3,
+      "mean_pp": -0.009333333333333332,
+      "sample_sd_pp": 0.36600728590197945,
+      "df": 2,
+      "ci95_pp": [
+        -0.9185458350065581,
+        0.8998791683398915
+      ],
+      "cohens_dz": -0.02550040311446941,
+      "t_statistic": -0.04416799380774865,
+      "raw_p": 0.9687837326212144,
+      "holm_p": 1.0,
+      "zero_observed_variance": false,
+      "within_search": null
+    },
+    {
+      "name": "Search epoch main effect",
+      "family": "auxiliary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.261,
+        -0.14,
+        -0.045
+      ],
+      "n": 3,
+      "mean_pp": 0.025333333333333333,
+      "sample_sd_pp": 0.2095479261012462,
+      "df": 2,
+      "ci95_pp": [
+        -0.4952125723073929,
+        0.5458792389740595
+      ],
+      "cohens_dz": 0.12089517565109738,
+      "t_statistic": 0.20939658661766447,
+      "raw_p": 0.853531101882621,
+      "holm_p": 1.0,
+      "zero_observed_variance": false,
+      "within_search": null
+    },
+    {
+      "name": "Final epoch main effect",
+      "family": "auxiliary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.357,
+        0.262,
+        0.157
+      ],
+      "n": 3,
+      "mean_pp": 0.25866666666666666,
+      "sample_sd_pp": 0.10004165798972611,
+      "df": 2,
+      "ci95_pp": [
+        0.01014941131143901,
+        0.5071839220218943
+      ],
+      "cohens_dz": 2.5855895620325557,
+      "t_statistic": 4.478372488960147,
+      "raw_p": 0.04641676446413967,
+      "holm_p": 0.23208382232069835,
+      "zero_observed_variance": false,
+      "within_search": null
+    },
+    {
+      "name": "Full GEPA − No Diagnostic Feedback",
+      "family": "auxiliary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.228,
+        -0.562,
+        -0.318
+      ],
+      "n": 3,
+      "mean_pp": -0.21733333333333335,
+      "sample_sd_pp": 0.4045062834287415,
+      "df": 2,
+      "ci95_pp": [
+        -1.2221826466261854,
+        0.7875159799595186
+      ],
+      "cohens_dz": -0.5372804879349152,
+      "t_statistic": -0.9305971030186703,
+      "raw_p": 0.4503037526128429,
+      "holm_p": 1.0,
+      "zero_observed_variance": false,
+      "within_search": [
+        {
+          "search_seed": 2026,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.64,
+            0.08,
+            0.37,
+            -0.12,
+            0.17
+          ],
+          "n": 5,
+          "mean_pp": 0.228,
+          "sample_sd_pp": 0.2899482712485108,
+          "df": 4,
+          "ci95_pp": [
+            -0.13201832975069613,
+            0.5880183297506961
+          ],
+          "cohens_dz": 0.7863471612306467,
+          "t_statistic": 1.7583257064257132,
+          "raw_p": 0.15351653403784174,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2027,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            -0.28,
+            -0.27,
+            -0.82,
+            -0.9,
+            -0.54
+          ],
+          "n": 5,
+          "mean_pp": -0.562,
+          "sample_sd_pp": 0.29414282245195106,
+          "df": 4,
+          "ci95_pp": [
+            -0.9272265529686302,
+            -0.1967734470313699
+          ],
+          "cohens_dz": -1.9106364565186835,
+          "t_statistic": -4.2723129970650975,
+          "raw_p": 0.012926344355385394,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2028,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            -0.34,
+            -0.12,
+            -0.16,
+            -0.2,
+            -0.77
+          ],
+          "n": 5,
+          "mean_pp": -0.318,
+          "sample_sd_pp": 0.2659323222175146,
+          "df": 4,
+          "ci95_pp": [
+            -0.6481985904562115,
+            0.012198590456211467
+          ],
+          "cohens_dz": -1.1957929647224212,
+          "t_statistic": -2.673874356135342,
+          "raw_p": 0.05558145972617817,
+          "holm_p": null,
+          "zero_observed_variance": false
+        }
+      ]
+    },
+    {
+      "name": "Full GEPA − No Parent Selection",
+      "family": "auxiliary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.072,
+        -0.096,
+        0.178
+      ],
+      "n": 3,
+      "mean_pp": 0.05133333333333333,
+      "sample_sd_pp": 0.1381641535758582,
+      "df": 2,
+      "ci95_pp": [
+        -0.291885450972267,
+        0.39455211763893366
+      ],
+      "cohens_dz": 0.37153872408120003,
+      "t_statistic": 0.6435239470879528,
+      "raw_p": 0.5858239236993672,
+      "holm_p": 1.0,
+      "zero_observed_variance": false,
+      "within_search": [
+        {
+          "search_seed": 2026,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.43,
+            -0.08,
+            -0.26,
+            -0.32,
+            0.59
+          ],
+          "n": 5,
+          "mean_pp": 0.072,
+          "sample_sd_pp": 0.41336424615585704,
+          "df": 4,
+          "ci95_pp": [
+            -0.4412595025963673,
+            0.5852595025963673
+          ],
+          "cohens_dz": 0.17418052158495761,
+          "t_statistic": 0.38947948662033466,
+          "raw_p": 0.7167686741184882,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2027,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.03,
+            0.13,
+            -0.31,
+            -0.13,
+            -0.2
+          ],
+          "n": 5,
+          "mean_pp": -0.096,
+          "sample_sd_pp": 0.17657859439920798,
+          "df": 4,
+          "ci95_pp": [
+            -0.3152512835189218,
+            0.12325128351892178
+          ],
+          "cohens_dz": -0.5436672566492612,
+          "t_statistic": -1.2156769430085728,
+          "raw_p": 0.29094735352674084,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2028,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.28,
+            0.21,
+            0.29,
+            0.13,
+            -0.02
+          ],
+          "n": 5,
+          "mean_pp": 0.178,
+          "sample_sd_pp": 0.12794530081249564,
+          "df": 4,
+          "ci95_pp": [
+            0.019134926241773043,
+            0.33686507375822694
+          ],
+          "cohens_dz": 1.3912195201358721,
+          "t_statistic": 3.110861418648448,
+          "raw_p": 0.0358419964557436,
+          "holm_p": null,
+          "zero_observed_variance": false
+        }
+      ]
+    },
+    {
+      "name": "Full GEPA − Last Candidate Deployment",
+      "family": "auxiliary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.114,
+        0.088,
+        0.024
+      ],
+      "n": 3,
+      "mean_pp": 0.07533333333333334,
+      "sample_sd_pp": 0.04631774318048466,
+      "df": 2,
+      "ci95_pp": [
+        -0.039726319223049436,
+        0.1903929858897161
+      ],
+      "cohens_dz": 1.6264465442494613,
+      "t_statistic": 2.817088050434889,
+      "raw_p": 0.1062934189256478,
+      "holm_p": 0.4251736757025912,
+      "zero_observed_variance": false,
+      "within_search": [
+        {
+          "search_seed": 2026,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.17,
+            0.19,
+            0.14,
+            -0.25,
+            0.32
+          ],
+          "n": 5,
+          "mean_pp": 0.114,
+          "sample_sd_pp": 0.21477895613863104,
+          "df": 4,
+          "ci95_pp": [
+            -0.15268329740912406,
+            0.38068329740912404
+          ],
+          "cohens_dz": 0.5307782570952513,
+          "t_statistic": 1.1868562638438418,
+          "raw_p": 0.30095479741465375,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2027,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            -0.1,
+            0.51,
+            -0.38,
+            -0.23,
+            0.64
+          ],
+          "n": 5,
+          "mean_pp": 0.088,
+          "sample_sd_pp": 0.45778816061580274,
+          "df": 4,
+          "ci95_pp": [
+            -0.4804190778405657,
+            0.6564190778405656
+          ],
+          "cohens_dz": 0.19222864977902676,
+          "t_statistic": 0.4298363281289038,
+          "raw_p": 0.6894581057485557,
+          "holm_p": null,
+          "zero_observed_variance": false
+        },
+        {
+          "search_seed": 2028,
+          "unit_ids": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "paired_differences_pp": [
+            0.07,
+            0.22,
+            -0.01,
+            -0.03,
+            -0.13
+          ],
+          "n": 5,
+          "mean_pp": 0.024,
+          "sample_sd_pp": 0.13069047402163633,
+          "df": 4,
+          "ci95_pp": [
+            -0.13827365650085044,
+            0.18627365650085043
+          ],
+          "cohens_dz": 0.18364001033485197,
+          "t_statistic": 0.41063154649749295,
+          "raw_p": 0.7023869193279303,
+          "holm_p": null,
+          "zero_observed_variance": false
+        }
+      ]
+    }
+  ],
+  "source": "../analysis.json",
+  "analysis_sha256": "dc37dc39f7c2a7f10adc42cbb8a2d2ba48c03873c2d195a84c40005c2f04a323"
+}

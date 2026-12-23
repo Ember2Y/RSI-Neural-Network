@@ -1,0 +1,293 @@
+{
+  "chat_calls": [
+    {
+      "fingerprint": "2858587d49345e2c8f6bcf72c6f9cb32d68a3d3a20a91fdc4a191ca28d1073c5",
+      "input": {
+        "proposal_index": 1,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"batch_size\":128,\"dropout\":0.15,\"hidden_dim\":128,\"learning_rate\":0.001,\"optimizer\":\"Adam\",\"weight_decay\":0.0001}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.8988333333333334\n\n## validation_loss\n0.31589292604724567\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0015,\"hidden_dim\":256,\"dropout\":0.1,\"weight_decay\":0.0001,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:49:38.277599+00:00",
+      "finished": "2026-12-18T12:49:43.171861+00:00"
+    },
+    {
+      "fingerprint": "2221ab017651dd69304320415153c64e71ddbf82370144c72fdb26e3e9011655",
+      "input": {
+        "proposal_index": 2,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"batch_size\":128,\"dropout\":0.15,\"hidden_dim\":128,\"learning_rate\":0.001,\"optimizer\":\"Adam\",\"weight_decay\":0.0001}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.8988333333333334\n\n## validation_loss\n0.31589292604724567\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.001,\"hidden_dim\":128,\"dropout\":0.1,\"weight_decay\":0.0001,\"batch_size\":64,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:50:52.533059+00:00",
+      "finished": "2026-12-18T12:50:58.733096+00:00"
+    },
+    {
+      "fingerprint": "696e4b2ecd0298c7cd695a1bc9d53f4f0982dd2def6a36d25b871e942ca563b4",
+      "input": {
+        "proposal_index": 3,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"batch_size\":128,\"dropout\":0.15,\"hidden_dim\":128,\"learning_rate\":0.001,\"optimizer\":\"Adam\",\"weight_decay\":0.0001}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.8988333333333334\n\n## validation_loss\n0.31589292604724567\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0007,\"hidden_dim\":256,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:52:42.118195+00:00",
+      "finished": "2026-12-18T12:52:49.681170+00:00"
+    },
+    {
+      "fingerprint": "78bea2c68189dce30b2703f280bfa5b3a85fe121066e2268b5bb54f3b3c87031",
+      "input": {
+        "proposal_index": 4,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":256,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.90125\n\n## validation_loss\n0.31596212220191955\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:53:56.525767+00:00",
+      "finished": "2026-12-18T12:54:04.829454+00:00"
+    },
+    {
+      "fingerprint": "1846182d00480eb053bd186b0f2c4c00bee235c77e209ba1fbe0831c5368c638",
+      "input": {
+        "proposal_index": 5,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.9035833333333333\n\n## validation_loss\n0.3156392879486084\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9035833333333333, \"validation_loss\": 0.3156392879486084}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0005,\"hidden_dim\":512,\"dropout\":0.15,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:55:07.785111+00:00",
+      "finished": "2026-12-18T12:55:14.570510+00:00"
+    },
+    {
+      "fingerprint": "5740f951b7975766788d606d0c9f91f0d1ccfee858e005ed1c9c3060bc6d297f",
+      "input": {
+        "proposal_index": 6,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.9035833333333333\n\n## validation_loss\n0.3156392879486084\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9035833333333333, \"validation_loss\": 0.3156392879486084}, {\"candidate\": {\"learning_rate\": 0.0005, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9016666666666666, \"validation_loss\": 0.32698430987199145}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0008,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:56:14.110475+00:00",
+      "finished": "2026-12-18T12:56:24.060955+00:00"
+    },
+    {
+      "fingerprint": "40cfc822f3fd1d6aa12a92c834e29b11a077fd599942d313617bdd83b15a8a80",
+      "input": {
+        "proposal_index": 7,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.9035833333333333\n\n## validation_loss\n0.3156392879486084\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9035833333333333, \"validation_loss\": 0.3156392879486084}, {\"candidate\": {\"learning_rate\": 0.0005, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9016666666666666, \"validation_loss\": 0.32698430987199145}, {\"candidate\": {\"learning_rate\": 0.0008, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8995833333333333, \"validation_loss\": 0.3224003624121348}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.15,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:57:23.035077+00:00",
+      "finished": "2026-12-18T12:57:29.950328+00:00"
+    },
+    {
+      "fingerprint": "a52c304321e9c8c66caa84362c6db4288b450574e4fbe2b26592f51d21f5672b",
+      "input": {
+        "proposal_index": 8,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.9035833333333333\n\n## validation_loss\n0.3156392879486084\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9035833333333333, \"validation_loss\": 0.3156392879486084}, {\"candidate\": {\"learning_rate\": 0.0005, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9016666666666666, \"validation_loss\": 0.32698430987199145}, {\"candidate\": {\"learning_rate\": 0.0008, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8995833333333333, \"validation_loss\": 0.3224003624121348}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9011666666666667, \"validation_loss\": 0.3319971625804901}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.00065,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:58:29.137076+00:00",
+      "finished": "2026-12-18T12:58:36.793407+00:00"
+    },
+    {
+      "fingerprint": "44aa40915caf3397557874ebf398f2e181832902146574aa67e669ff8db6bb83",
+      "input": {
+        "proposal_index": 9,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.9035833333333333\n\n## validation_loss\n0.3156392879486084\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9035833333333333, \"validation_loss\": 0.3156392879486084}, {\"candidate\": {\"learning_rate\": 0.0005, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9016666666666666, \"validation_loss\": 0.32698430987199145}, {\"candidate\": {\"learning_rate\": 0.0008, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8995833333333333, \"validation_loss\": 0.3224003624121348}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9011666666666667, \"validation_loss\": 0.3319971625804901}, {\"candidate\": {\"learning_rate\": 0.00065, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8998333333333334, \"validation_loss\": 0.3257896973689397}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.0001,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T12:59:35.782789+00:00",
+      "finished": "2026-12-18T12:59:43.194986+00:00"
+    },
+    {
+      "fingerprint": "19cdd2eb363cfdfb4fb38db86f6339aa78c5b558c84770156850dec7fb08129f",
+      "input": {
+        "proposal_index": 10,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.9035833333333333\n\n## validation_loss\n0.3156392879486084\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9035833333333333, \"validation_loss\": 0.3156392879486084}, {\"candidate\": {\"learning_rate\": 0.0005, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9016666666666666, \"validation_loss\": 0.32698430987199145}, {\"candidate\": {\"learning_rate\": 0.0008, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8995833333333333, \"validation_loss\": 0.3224003624121348}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9011666666666667, \"validation_loss\": 0.3319971625804901}, {\"candidate\": {\"learning_rate\": 0.00065, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8998333333333334, \"validation_loss\": 0.3257896973689397}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9034166666666666, \"validation_loss\": 0.3035574487050374}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00008,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T13:00:42.373220+00:00",
+      "finished": "2026-12-18T13:00:52.948204+00:00"
+    },
+    {
+      "fingerprint": "c886bff4e086059b1772e25af60366d3e7478b3dcaa2e4caa7ff44235c088747",
+      "input": {
+        "proposal_index": 11,
+        "messages": [
+          {
+            "role": "user",
+            "content": "You are an expert optimization assistant. Your task is to analyze evaluation feedback and propose an improved version of a system component.\n\n## Optimization Goal\n\nMaximize the measured Fashion-MNIST validation accuracy by improving a six-field neural-network training strategy JSON.\n\n## Domain Context & Constraints\n\nOnly optimize a JSON object with exactly these keys.\nlearning_rate is in [0.0001, 0.01].\nhidden_dim is one of 128, 256, 512.\ndropout is in [0.0, 0.5].\nweight_decay is in [0.0, 0.001].\nbatch_size is one of 64, 128, 256.\noptimizer is Adam or SGD.\nTraining always starts from scratch for exactly 40 epochs with a fixed seed and fixed train/validation split.\nWeights are optimized by backpropagation. You cannot change the evaluator, epoch budget, data, seeds or model code.\nPropose a changed configuration after considering measured feedback. Never invent scores.\nThe candidate artifact must be valid JSON only. No Python, shell commands or extra keys.\n\n## Current Component\n\nThe component being optimized:\n\n```\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```\n\n## Evaluation Results\n\nPerformance data from evaluating the current component across test cases:\n\n```\n# Example 1\n## validation_accuracy\n0.9035833333333333\n\n## validation_loss\n0.3156392879486084\n\n\n```\n\n## Your Task\n\nAnalyze the evaluation results systematically:\n\n- **Goal alignment**: How well does the current component achieve the stated optimization goal?\n- **Failure patterns**: What specific errors, edge cases, or failure modes appear in the evaluation data?\n- **Success patterns**: What behaviors or approaches worked well and should be preserved?\n- **Root causes**: What underlying issues explain the observed failures?\n- **Constraint compliance**: Does the component satisfy all requirements from the domain context?\n\nBased on your analysis, propose an improved version that:\n1. Addresses the identified failure patterns and root causes\n2. Preserves successful behaviors from the current version\n3. Makes meaningful improvements rather than superficial changes\n4. Adheres to all constraints and requirements from the domain context\n\n## Output Format\n\nProvide ONLY the improved version within ``` blocks. The output must be a complete, \ndrop-in replacement for the current component (whether it's a prompt, configuration, \ncode, or any other parameter type).\nDo not include explanations, commentary, or markdown outside the ``` blocks."
+          },
+          {
+            "role": "user",
+            "content": "Propose a distinct valid JSON strategy. Previous measured candidates: [{\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.15, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31589292604724567}, {\"candidate\": {\"learning_rate\": 0.0015, \"hidden_dim\": 256, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8985833333333333, \"validation_loss\": 0.3252302282253901}, {\"candidate\": {\"learning_rate\": 0.001, \"hidden_dim\": 128, \"dropout\": 0.1, \"weight_decay\": 0.0001, \"batch_size\": 64, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.89625, \"validation_loss\": 0.32499139875173566}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 256, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.90125, \"validation_loss\": 0.31596212220191955}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9035833333333333, \"validation_loss\": 0.3156392879486084}, {\"candidate\": {\"learning_rate\": 0.0005, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9016666666666666, \"validation_loss\": 0.32698430987199145}, {\"candidate\": {\"learning_rate\": 0.0008, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8995833333333333, \"validation_loss\": 0.3224003624121348}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.15, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9011666666666667, \"validation_loss\": 0.3319971625804901}, {\"candidate\": {\"learning_rate\": 0.00065, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 5e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8998333333333334, \"validation_loss\": 0.3257896973689397}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 0.0001, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.9034166666666666, \"validation_loss\": 0.3035574487050374}, {\"candidate\": {\"learning_rate\": 0.0007, \"hidden_dim\": 512, \"dropout\": 0.2, \"weight_decay\": 8e-05, \"batch_size\": 128, \"optimizer\": \"Adam\"}, \"validation_accuracy\": 0.8988333333333334, \"validation_loss\": 0.31311236214637755}]"
+          }
+        ]
+      },
+      "output": "```json\n{\"learning_rate\":0.0007,\"hidden_dim\":512,\"dropout\":0.2,\"weight_decay\":0.00012,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```",
+      "status": "completed",
+      "started": "2026-12-18T13:01:52.678978+00:00",
+      "finished": "2026-12-18T13:02:02.132280+00:00"
+    }
+  ],
+  "model_list_calls": [],
+  "http_attempts": [
+    {
+      "kind": "chat_calls",
+      "logical_call": 1,
+      "started": "2026-12-18T12:49:38.278612+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 2,
+      "started": "2026-12-18T12:50:52.535071+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 3,
+      "started": "2026-12-18T12:52:42.120196+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 4,
+      "started": "2026-12-18T12:53:56.527767+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 5,
+      "started": "2026-12-18T12:55:07.787106+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 6,
+      "started": "2026-12-18T12:56:14.112487+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 7,
+      "started": "2026-12-18T12:57:23.037078+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 8,
+      "started": "2026-12-18T12:58:29.138067+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 9,
+      "started": "2026-12-18T12:59:35.784800+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 10,
+      "started": "2026-12-18T13:00:42.375230+00:00",
+      "status_code": 200
+    },
+    {
+      "kind": "chat_calls",
+      "logical_call": 11,
+      "started": "2026-12-18T13:01:52.680978+00:00",
+      "status_code": 200
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "total_training_time": 1232.818030700786,
+  "peak_gpu_bytes": 72503296,
+  "peak_metric": "PyTorch max_memory_allocated",
+  "api_cost": null,
+  "api_cost_reason": "No verified gateway price or invoice available"
+}

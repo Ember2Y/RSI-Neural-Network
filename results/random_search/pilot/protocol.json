@@ -1,0 +1,17 @@
+{
+  "mode": "pilot",
+  "search_seed": 424242,
+  "epochs": 20,
+  "budget": 2,
+  "candidate_generator": "Python random.Random seed 424242, log-uniform learning rate and uniform bounded continuous fields",
+  "start_candidate": {
+    "learning_rate": 0.001,
+    "hidden_dim": 128,
+    "dropout": 0.15,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "split_id": "c843aaa531b1b20441b936fb975dd3fb9786967a392b8a8393ecca3f2be3921c",
+  "test_data_used": false
+}

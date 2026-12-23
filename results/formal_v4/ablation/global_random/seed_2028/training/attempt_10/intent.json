@@ -1,0 +1,15 @@
+{
+  "candidate": {
+    "learning_rate": 0.0005089030672952852,
+    "hidden_dim": 256,
+    "dropout": 0.09206652859381281,
+    "weight_decay": 0.0007928177152747494,
+    "batch_size": 256,
+    "optimizer": "Adam"
+  },
+  "attempt": 10,
+  "proposal": 9,
+  "parent_attempt": null,
+  "seed": 42,
+  "epochs": 40
+}

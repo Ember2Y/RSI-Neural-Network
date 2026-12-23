@@ -1,0 +1,75 @@
+{
+  "iteration": 5,
+  "new_version": "V4",
+  "parent_version": "V1",
+  "seed": 42,
+  "timestamp_utc": "2026-12-17T08:35:58.033329+00:00",
+  "split_id": "f73c210da8637b22cf900dbcee32a304100b867ebaac02e8631f7c34b603c2d7",
+  "candidate": {
+    "learning_rate": 0.0025,
+    "hidden_dim": 256,
+    "dropout": 0.05,
+    "weight_decay": 5e-05,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "validation_accuracy": 0.8265,
+  "validation_loss": 0.4518733978271484,
+  "training_time": 0.48933560005389154,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.733433401743571,
+      "train_accuracy": 0.7368333333333333
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.45830915427207947,
+      "train_accuracy": 0.8373333333333334
+    }
+  ],
+  "accepted": false,
+  "is_historical_best": false,
+  "parameter_changes": {
+    "dropout": {
+      "before": 0.1,
+      "after": 0.05
+    },
+    "learning_rate": {
+      "before": 0.002,
+      "after": 0.0025
+    },
+    "weight_decay": {
+      "before": 0.0001,
+      "after": 5e-05
+    }
+  },
+  "reflection_feedback": {
+    "source": "official_gepa",
+    "iteration": 4,
+    "reflective_dataset": {
+      "current_candidate": [
+        {
+          "validation_accuracy": 0.8355,
+          "validation_loss": 0.44322712326049807
+        }
+      ]
+    },
+    "raw_lm_outputs": {
+      "current_candidate": "```json\n{\"learning_rate\":0.0025,\"hidden_dim\":256,\"dropout\":0.05,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}\n```"
+    },
+    "new_instructions": {
+      "current_candidate": "{\"learning_rate\":0.0025,\"hidden_dim\":256,\"dropout\":0.05,\"weight_decay\":0.00005,\"batch_size\":128,\"optimizer\":\"Adam\"}"
+    }
+  },
+  "trained": true,
+  "error": null,
+  "training_evaluation": 5,
+  "device": "cuda",
+  "epochs": 2,
+  "feedback": {
+    "validation_accuracy": 0.8265,
+    "validation_loss": 0.4518733978271484
+  },
+  "score": 0.8265
+}

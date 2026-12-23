@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "results": [
+    {
+      "epochs": 10,
+      "validation_accuracy": 0.8965833333333333,
+      "validation_loss": 0.2889364993174871,
+      "training_time": 17.777616400038823,
+      "peak_gpu_bytes": 70744064,
+      "finite_and_decreasing_loss": true
+    },
+    {
+      "epochs": 20,
+      "validation_accuracy": 0.8951666666666667,
+      "validation_loss": 0.30065105692545574,
+      "training_time": 35.85642490000464,
+      "peak_gpu_bytes": 70744064,
+      "finite_and_decreasing_loss": true
+    }
+  ],
+  "split_id": "c843aaa531b1b20441b936fb975dd3fb9786967a392b8a8393ecca3f2be3921c",
+  "initial_candidate": {
+    "learning_rate": 0.001,
+    "hidden_dim": 128,
+    "dropout": 0.15,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "gpu_total_bytes": 4294443008,
+  "gate_passed": true
+}

@@ -1,0 +1,59 @@
+{
+  "steps": [
+    {
+      "name": "environment",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\environment.log",
+      "finished_utc": "2026-12-17T08:31:24.900583+00:00"
+    },
+    {
+      "name": "api",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\api.log",
+      "finished_utc": "2026-12-17T08:31:35.991538+00:00"
+    },
+    {
+      "name": "tests",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\tests.log",
+      "finished_utc": "2026-12-17T08:32:21.363219+00:00"
+    },
+    {
+      "name": "baseline",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\baseline.log",
+      "finished_utc": "2026-12-17T08:32:38.116533+00:00"
+    },
+    {
+      "name": "minimal_rsi",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\minimal_rsi.log",
+      "finished_utc": "2026-12-17T08:33:17.091401+00:00"
+    },
+    {
+      "name": "full_rsi",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\full_rsi.log",
+      "finished_utc": "2026-12-17T08:35:14.609873+00:00"
+    },
+    {
+      "name": "ablations",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\ablations.log",
+      "finished_utc": "2026-12-17T08:38:17.063676+00:00"
+    },
+    {
+      "name": "final_test",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\final_test.log",
+      "finished_utc": "2026-12-17T08:38:50.097851+00:00"
+    },
+    {
+      "name": "figures",
+      "returncode": 0,
+      "log": "D:\\python code\\RSI-Neural-Network\\results\\logs\\workflow_20261217T083118Z_5e6e69d9\\figures.log",
+      "finished_utc": "2026-12-17T08:38:52.074190+00:00"
+    }
+  ],
+  "status": "completed"
+}

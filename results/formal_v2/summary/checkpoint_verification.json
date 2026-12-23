@@ -1,0 +1,76 @@
+{
+  "timestamp_utc": "2026-12-17T09:36:25.040137+00:00",
+  "status": "passed",
+  "checkpoints": [
+    {
+      "experiment": "Baseline",
+      "seed": 42,
+      "test_accuracy": 0.8914,
+      "test_loss": 0.3231250772356987,
+      "matches": true
+    },
+    {
+      "experiment": "Baseline",
+      "seed": 43,
+      "test_accuracy": 0.8846,
+      "test_loss": 0.3289494964361191,
+      "matches": true
+    },
+    {
+      "experiment": "Baseline",
+      "seed": 44,
+      "test_accuracy": 0.892,
+      "test_loss": 0.3210187166452408,
+      "matches": true
+    },
+    {
+      "experiment": "Baseline",
+      "seed": 45,
+      "test_accuracy": 0.8824,
+      "test_loss": 0.3436944461941719,
+      "matches": true
+    },
+    {
+      "experiment": "Baseline",
+      "seed": 46,
+      "test_accuracy": 0.8854,
+      "test_loss": 0.3253733823180199,
+      "matches": true
+    },
+    {
+      "experiment": "RSI",
+      "seed": 42,
+      "test_accuracy": 0.8876,
+      "test_loss": 0.3209742732524872,
+      "matches": true
+    },
+    {
+      "experiment": "RSI",
+      "seed": 43,
+      "test_accuracy": 0.8872,
+      "test_loss": 0.33268056437969207,
+      "matches": true
+    },
+    {
+      "experiment": "RSI",
+      "seed": 44,
+      "test_accuracy": 0.8887,
+      "test_loss": 0.3292308714866638,
+      "matches": true
+    },
+    {
+      "experiment": "RSI",
+      "seed": 45,
+      "test_accuracy": 0.8848,
+      "test_loss": 0.335696508705616,
+      "matches": true
+    },
+    {
+      "experiment": "RSI",
+      "seed": 46,
+      "test_accuracy": 0.8853,
+      "test_loss": 0.33207829743623735,
+      "matches": true
+    }
+  ]
+}

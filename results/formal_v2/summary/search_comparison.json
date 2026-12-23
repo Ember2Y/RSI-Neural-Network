@@ -1,0 +1,86 @@
+[
+  {
+    "search_seed": 2026,
+    "initial_accuracy": 0.8954166666666666,
+    "best_accuracy": 0.8954166666666666,
+    "last_accuracy": 0.8933333333333333,
+    "mean_accuracy": 0.8930833333333333,
+    "best_config": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "real_training_attempts": 12,
+    "failed_trainings": 0,
+    "reflection_proposals": 11,
+    "api_request_counts": {
+      "http_requests": 13,
+      "model_list_requests": 1,
+      "chat_requests": 12,
+      "chat_calls": 12
+    },
+    "search_wall_time": 336.2379478998482,
+    "training_time_total": 259.5455223999452,
+    "peak_gpu_bytes": 72503296,
+    "gepa_metric_calls": 23
+  },
+  {
+    "search_seed": 2027,
+    "initial_accuracy": 0.8954166666666666,
+    "best_accuracy": 0.8965833333333333,
+    "last_accuracy": 0.8933333333333333,
+    "mean_accuracy": 0.8937083333333333,
+    "best_config": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.15,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "optimizer": "Adam"
+    },
+    "real_training_attempts": 12,
+    "failed_trainings": 0,
+    "reflection_proposals": 11,
+    "api_request_counts": {
+      "http_requests": 13,
+      "model_list_requests": 1,
+      "chat_requests": 12,
+      "chat_calls": 12
+    },
+    "search_wall_time": 327.6409428999759,
+    "training_time_total": 237.5500515003223,
+    "peak_gpu_bytes": 72503296,
+    "gepa_metric_calls": 23
+  },
+  {
+    "search_seed": 2028,
+    "initial_accuracy": 0.8954166666666666,
+    "best_accuracy": 0.8959166666666667,
+    "last_accuracy": 0.8900833333333333,
+    "mean_accuracy": 0.8931111111111111,
+    "best_config": {
+      "learning_rate": 0.001,
+      "hidden_dim": 128,
+      "dropout": 0.15,
+      "weight_decay": 5e-05,
+      "batch_size": 64,
+      "optimizer": "Adam"
+    },
+    "real_training_attempts": 12,
+    "failed_trainings": 0,
+    "reflection_proposals": 11,
+    "api_request_counts": {
+      "http_requests": 13,
+      "model_list_requests": 1,
+      "chat_requests": 12,
+      "chat_calls": 12
+    },
+    "search_wall_time": 399.9671108999755,
+    "training_time_total": 315.6117891003378,
+    "peak_gpu_bytes": 72503296,
+    "gepa_metric_calls": 23
+  }
+]

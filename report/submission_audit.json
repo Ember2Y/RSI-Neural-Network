@@ -1,0 +1,222 @@
+{
+  "status": "passed",
+  "failures": [],
+  "checks": {
+    "input_result_hashes": {
+      "snapshotted_files": 3619,
+      "changed_or_missing": []
+    },
+    "historical_json_hashes": {
+      "status": "passed"
+    },
+    "protocol": {
+      "sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+      "matches_runtime": true
+    },
+    "experiment_counts": {
+      "convergence": 15,
+      "search": 216,
+      "review": 78,
+      "final_unique": 130,
+      "final_logical": 145,
+      "formal_total": 439,
+      "formal_search_chat_calls": 132,
+      "formal_search_http_requests": 132
+    },
+    "training_failures": {
+      "failed_search_runs": 0,
+      "cuda_oom_logged": 0
+    },
+    "candidate_review": {
+      "searches_with_initial_different_from_best": 15,
+      "strict_seed_42_43_order_reversals": 6
+    },
+    "preflight_included_separately": {
+      "gpu_trainings": 2,
+      "chat_calls": 1,
+      "http_attempts": 2
+    },
+    "recomputed_paired_contrasts": [
+      {
+        "name": "Full GEPA - Global Random Search",
+        "mean_pp": -0.107,
+        "ci95_pp": [
+          -1.371,
+          1.156
+        ]
+      },
+      {
+        "name": "Full GEPA - Local Random Search",
+        "mean_pp": 0.222,
+        "ci95_pp": [
+          -0.498,
+          0.942
+        ]
+      },
+      {
+        "name": "Full GEPA - No Diagnostic Feedback",
+        "mean_pp": -0.217,
+        "ci95_pp": [
+          -1.222,
+          0.788
+        ]
+      }
+    ],
+    "markdown_paths": {
+      "local_links_checked": 44,
+      "broken": []
+    },
+    "figures": {
+      "count": 13,
+      "files": [
+        {
+          "name": "convergence_accuracy_mean_std.png",
+          "status": "passed",
+          "dimensions": [
+            2127,
+            797
+          ],
+          "bytes": 186921
+        },
+        {
+          "name": "convergence_loss_mean_std.png",
+          "status": "passed",
+          "dimensions": [
+            2128,
+            797
+          ],
+          "bytes": 204746
+        },
+        {
+          "name": "generalization_gap.png",
+          "status": "passed",
+          "dimensions": [
+            1054,
+            797
+          ],
+          "bytes": 100779
+        },
+        {
+          "name": "budget_factorial_comparison.png",
+          "status": "passed",
+          "dimensions": [
+            1369,
+            789
+          ],
+          "bytes": 68266
+        },
+        {
+          "name": "budget_interaction_plot.png",
+          "status": "passed",
+          "dimensions": [
+            1369,
+            788
+          ],
+          "bytes": 103872
+        },
+        {
+          "name": "search_trajectory_mean_std.png",
+          "status": "passed",
+          "dimensions": [
+            2001,
+            788
+          ],
+          "bytes": 138201
+        },
+        {
+          "name": "global_vs_local_vs_gepa.png",
+          "status": "passed",
+          "dimensions": [
+            1832,
+            805
+          ],
+          "bytes": 101199
+        },
+        {
+          "name": "ablation_validation_accuracy.png",
+          "status": "passed",
+          "dimensions": [
+            1647,
+            859
+          ],
+          "bytes": 86734
+        },
+        {
+          "name": "ablation_test_accuracy.png",
+          "status": "passed",
+          "dimensions": [
+            1647,
+            859
+          ],
+          "bytes": 84115
+        },
+        {
+          "name": "search_seed_variability.png",
+          "status": "passed",
+          "dimensions": [
+            2110,
+            822
+          ],
+          "bytes": 193718
+        },
+        {
+          "name": "paired_effect_sizes.png",
+          "status": "passed",
+          "dimensions": [
+            1828,
+            951
+          ],
+          "bytes": 100960
+        },
+        {
+          "name": "performance_cost_tradeoff.png",
+          "status": "passed",
+          "dimensions": [
+            2110,
+            806
+          ],
+          "bytes": 93170
+        },
+        {
+          "name": "best_vs_last_candidate.png",
+          "status": "passed",
+          "dimensions": [
+            1832,
+            806
+          ],
+          "bytes": 109832
+        }
+      ]
+    },
+    "sensitive_scan": {
+      "scope": "README and submitted Markdown only",
+      "personal_path_matches": [],
+      "api_key_pattern_matches": [],
+      "env_file_ignored": true
+    },
+    "repository_text_scan": {
+      "text_files_checked": 2799,
+      "api_key_pattern_files": 0,
+      "api_key_pattern_matches": 0,
+      "personal_path_pattern_files": 1,
+      "personal_path_pattern_matches": 2,
+      "note": "A code match can be the audit pattern itself. Original logs are not modified."
+    },
+    "runtime_and_lock": {
+      "runtime": {
+        "gepa": "0.1.4",
+        "torch": "2.6.0+cu124",
+        "torchvision": "0.21.0+cu124",
+        "openai": "3.72.0"
+      },
+      "requirements_lock_present": true,
+      "requirements_lock_sha256_matches_frozen_protocol": true
+    },
+    "scope": {
+      "training_ran": false,
+      "api_called": false,
+      "raw_results_modified_by_submission": false,
+      "test_set_claimed_independent": false
+    }
+  }
+}

@@ -1,0 +1,16 @@
+Iteration 0: Base program full valset score: 0.809 over 1 / 1 examples
+Iteration 1: Selected program 0 score: 0.809
+Iteration 1: Proposed new text for current_candidate: {"learning_rate":0.002,"hidden_dim":256,"dropout":0.2,"weight_decay":0.0001,"batch_size":128,"optimizer":"Adam"}
+Iteration 1: Accepted candidate (subsample score 0.809 -> 0.8365); running full eval.
+Iteration 1: Found a better program on the valset with score 0.8365.
+Iteration 1: Valset score for new program: 0.8365 (coverage 1 / 1)
+Iteration 1: Val aggregate for new program: 0.8365
+Iteration 1: Individual valset scores for new program: {0: 0.8365}
+Iteration 1: New valset pareto front scores: {0: 0.8365}
+Iteration 1: Valset pareto front aggregate score: 0.8365
+Iteration 1: Updated valset pareto front programs: {0: {1}}
+Iteration 1: Best valset aggregate score so far: 0.8365
+Iteration 1: Best program as per aggregate score on valset: 1
+Iteration 1: Best score on valset: 0.8365
+Iteration 1: Linear pareto front program index: 1
+Iteration 1: New program candidate index: 1

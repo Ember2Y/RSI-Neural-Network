@@ -1,0 +1,2764 @@
+{
+  "status": "frozen_before_test",
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+  "runtime_sha256": "ddec5fe71260e7dfcec6992c0ae01eb6d502d6631e254bdee96b37560d27f739",
+  "review_sha256": "a5daedfd8bcda7ce6d19ad0d781ce24b19867bd70baa61e0562f0083efb3707a",
+  "selection_rule": "history best by seed-42 validation, or last successful as pre-registered",
+  "slots": [
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 20,
+      "role": "baseline",
+      "training_seed": 42,
+      "job_id": "62272972fa17a3c7dbacaa614d392c35bbdefb8e449569a1213755b6024cfeda",
+      "epochs": 20,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 20,
+      "role": "baseline",
+      "training_seed": 43,
+      "job_id": "0d77e7dbf01f9cec94d1e305d022d8b5e8ece9b8a416118a9c4cca2dd75e4562",
+      "epochs": 20,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 20,
+      "role": "baseline",
+      "training_seed": 44,
+      "job_id": "e03293e8c6adb1c9dd592a28f5979589cf4a1ecf3bdbb11e07f0de81be3d430a",
+      "epochs": 20,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 20,
+      "role": "baseline",
+      "training_seed": 45,
+      "job_id": "b0ec10f343e6fcd727717d3ce1b7db52e75afa6c4b5f78506b423341c527af78",
+      "epochs": 20,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 20,
+      "role": "baseline",
+      "training_seed": 46,
+      "job_id": "605ae61f34ceecaed65c485ee8ecfae23f06d1a767c80048bc954e7d411709f9",
+      "epochs": 20,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 40,
+      "role": "baseline",
+      "training_seed": 42,
+      "job_id": "a034b9c06192081643eb7a9bb956b7cf66c56b8f136fa6151440519da43189ec",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 40,
+      "role": "baseline",
+      "training_seed": 43,
+      "job_id": "cb7dc6fff4ee881147937c10322c84664b992587363f5b8c85dd83e1f0d078d7",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 40,
+      "role": "baseline",
+      "training_seed": 44,
+      "job_id": "ed4f5eca4c57a4645af39c25fb963a61719c10d30ba48c9656b88d3b6824dfc6",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 40,
+      "role": "baseline",
+      "training_seed": 45,
+      "job_id": "c549320aa0cdf35553152a71c4a7fa4dfffaca6c978dc5bfa32f2323eb3371a4",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Baseline",
+      "search_seed": null,
+      "search_epochs": null,
+      "final_epochs": 40,
+      "role": "baseline",
+      "training_seed": 46,
+      "job_id": "dd625838dd2509e9938760fc721f2568a434fc2c04c1b0f4c7379c719eba0371",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "a777085dcfbf32c78ecec24ac5ce6cd69bfa8001cf1bba453f146af8ef810cf0",
+      "epochs": 20,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "36080d9c5ecd77bb451ffb85fda8ea5b79444aeee24f070351b5eba93234b0f3",
+      "epochs": 20,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "95da90dbe5b473cfa69dbab4666973a78a7c4e05d5833f2837c81b0c06768e59",
+      "epochs": 20,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "a2e18852754df7f73bb640600931c5deb4669802228b636a05fed6a81cbef834",
+      "epochs": 20,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "9ab60ad79c4cf50188a5efbe3874f1b126ff78519a3c9d78392205b315664ab4",
+      "epochs": 20,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "cc209629c331cf114eb9b6cfff6cbb18d4b234126f874655982467dabb6b0fd2",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "25143575521d7ca38f29292b559d93e342f396c708054ae218e181b43975dcb3",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "9ec768acaf280b10a589b7967d1949889e6288403a1b89b188bbc30460809aef",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "bcaa0ea7d841880e8bb4d1769c643d5bd9a3a98b596674d01dfb0857aaea4e35",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "6b24a1349694293b21dae4733dceb3ce1f95aead7066d92cbb4262bef023b5eb",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 42,
+      "job_id": "2480f48b7283a3eb007fbd7c5ced4c126ec5bfd71825eb015c33902007e5aeb4",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0003,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 43,
+      "job_id": "4bfbe3bfdf5cc72a40a1c641fe648fdc0b6925b15b175e0753b1e5624986677f",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0003,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 44,
+      "job_id": "125cf3b550d4ce11d108c2fdbab2910a315d07c3212008e1d6cfc2c19c9f6914",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0003,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 45,
+      "job_id": "4e5080a6ba60190501f2528df1f7ff265d85f16b3f64e6bd9c6fe76963c8a8fd",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0003,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 46,
+      "job_id": "4ec9ab0a38409c253741b908289226d45799d95ef8813a8cf0c4737aafb5979d",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0004,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0003,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "62d4b537f1823c84f029050bfa40ac225401b7cb1431b357e93b33f1f3253ade",
+      "epochs": 20,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "067f49adb5bbf9d1c4e49814e34e27217bc5970d60491a06faf7e00a68797f58",
+      "epochs": 20,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "eb7ba7694f8ce4314d1a0e9ac68dc32d71254f72a7a7366274c0e5bf6bdeb583",
+      "epochs": 20,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "96eebd8ef9b236852d2d5caa3661faef71dfccec9426b84bfe28293c1addde26",
+      "epochs": 20,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "16fd770be0e5202ee101ebf21538b2024ea996af669ea567ca453de1830de0c3",
+      "epochs": 20,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "4074aab2cb602f504859d1e5e3cf3ebea936acf6107dc97fcad9c4b8c84483c4",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "fe5f9deada33d75fc8ab8abb8182fa5faa8385c191744591b677b5aa29dcdac9",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "f674d004643095c99f0d399587a8c647ba0692d72f0b2a84ba67cd8959010ce4",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "296a3baf3fa51f2618a5faa161da1065d7bb2b78fb64eea5d1950f97112391c9",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "90970f95504d81394a11a9f8e2658b90dd98bcdaaa4a30c3bcb47e9e4563924a",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 42,
+      "job_id": "a68d7cb0c0f9504c75a14445f4dee28ad88f9913b362f5af85b90dead428d8e5",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 43,
+      "job_id": "db03671a48457919839c4f7075411db50e6b94c1ea50a3b39a5dcb3172c3a7b7",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 44,
+      "job_id": "8a016f375fcf1e195696e4112b9cbf6c9abb91f0707ee0b872a6bff606df642d",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 45,
+      "job_id": "bac5ee04026ffcc7ef4995777588edb39b053474c03631df3b05754dfbd29002",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 46,
+      "job_id": "ffbeec642763b18bb940c863c2a71150fc363738460cf3c63abac1c45822f59e",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "5e6bd38cfa014706faf657acc1d21a89b762615cc20b4c742aec49df1b8a6d39",
+      "epochs": 20,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "e8d64442ab55ef924de39ea1a1175d5d02b7e99b602f7663bca8969b55e8cf9b",
+      "epochs": 20,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "db2316b1e7fea23f9ec939ebe5da49d259d1187196c95b357b456a5f439c1987",
+      "epochs": 20,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "68bc9cf887835857ba6c7fbbf4ee819c2cb8ace9dea3975f11948f072bbee868",
+      "epochs": 20,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "1ea4a3404b6ace225afd83308ad7805f245de7dfde5e9e627917cb0c231f33d6",
+      "epochs": 20,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "78bdc8d22338180c9f4d9dc219b2c0f7ceb5dde3de9fcd49c21a0750a11a651b",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "5ae0465ee63cf408b2c9fb9fe5c8a0d72af4f9e2e5b64a3e3bd3feee164dfc5d",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "d46ed1748df446a05ea581bb54302207ad88e95244825ff66a1eb3f45c954ebb",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "472adf48b513fabea02717a8f08a0723992a9961afe26584b84f97528544b8b5",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "995b9be1dea5bd62fec407dddf00c967e9de1a56edaf32013859f23ee28f2aaa",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 42,
+      "job_id": "4023e4573c49b9644a233ccf235c5fd7337bb642aece8b9b34cd3d65e775aa8d",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.24,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 43,
+      "job_id": "352bd68f62b6bcbeca29cbf1ffc65d31def345b5f473cc368c378b9a020f525d",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.24,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 44,
+      "job_id": "fd9eb4530dd28ff83810f3e948110279f51dd6fc5e89f3e60d99d4e9a0a96730",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.24,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 45,
+      "job_id": "a12aa402e414738c3826a33e404799e9f0718d4389f4e75e5856612975262646",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.24,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Last Candidate Deployment",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "last",
+      "training_seed": 46,
+      "job_id": "99a2c6c125fe37c44e143ee915b1d6e8a1c9b301785473818515247397a9a3d2",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.24,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "e4d53c984131a8be5cd1fc175c8d12f1c16dc295ae798c90554a861538ddb96f",
+      "epochs": 20,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "5493687064a90306b375fe77e560c4e2ca551bab4d7192696ef2b15605a71e73",
+      "epochs": 20,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "e996dc8d45c4d006d07de3a93c545759742a69a3056667c86a3b2b21bc8e9a92",
+      "epochs": 20,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "1871c7a2f2e19687fcfdc2146c418ce94d30e87f80f3176e9b6b4b9763db03ed",
+      "epochs": 20,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "2ae6cf3cabc76cd272617f638f5c913ab8c0f294f5c56cc01acea0e554857772",
+      "epochs": 20,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "b9b5d92e6bf74bb26d2ff7d570e0b4950e56d19dabe316bc48735a9c7f1e513b",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "ac368a2b04e7f65a12530d4040ffd4d168f4aa3911ca0f0bf0bde24445aae11d",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "9349f483df13d9bbe77969aa54792288ec4d204c4f3c6c083b02dcf1533a070e",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "8cbcad7f72956357ecbd751dfd8ee1bbe2522d0c0ca9436090cf5590286981c4",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2026,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "c26a0990ca4a4a213ccf0efb7d220e1d75a3555fb9520f6b81cb30edea8dfeb0",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.00015,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "07636b21020deddc94b5d0ae793f2ae2a56d8a99a15df16a4a8361edce931eff",
+      "epochs": 20,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "b4f83a670177a114d2f3f3069459cc2c765ffe38b04380ef41434397f6c3a082",
+      "epochs": 20,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "653bc9e07e6e60045fb8ee4cd04f671e661b18a7d0125dedaa2f86c307fae727",
+      "epochs": 20,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "1c099e067cf38e44805107e84d13da797b12cd464779e59eda1f69ae5b09e965",
+      "epochs": 20,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "3935eb7c922ead52d54063e052c7fed55f0569e2dc8c0ffd7eb2e670e0ecd73b",
+      "epochs": 20,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "91c7495b9095da699f88ea02df8e8f3e2ea5800db0bb4fc9ca6e3849b518be81",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "cb31aca70bb38d162386196c94a26493973c6847f18ab3a481caf34e952c2069",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "6ff2279dd223975ccb582e147aadfbda8ba62d89bbbbb4ec4e4a5c88c72942bc",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "404d6c3db523f24b24a09d1a316ebf783c6287583f0bca61fc72a44ae82e4641",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2027,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "93d05bb814bc00a10e39d0083c47bfef087a4e0384d92c67a2ea013547eeb196",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0005,
+        "hidden_dim": 128,
+        "dropout": 0.25,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "83a741e852fccd96c18a5062c2edd4fe3473e062efc84cda0a397cc9d61280c1",
+      "epochs": 20,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "d5785e63271a90edf51ee9821764ed05626dd1a4da309af746b4bd632b00af24",
+      "epochs": 20,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "10ba1f399f602c9b2d98943a98c598e25683139ef041e075cdb4153ff586c111",
+      "epochs": 20,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "4854e950c6c9f956fc86d5d6474a07c80e5b2ddeb852d9b68b98ff83a8c96aad",
+      "epochs": 20,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "e5dc9a9e8dfe4d91af48e621d88ee36d68009d1c8b69d602392e13ba220c3c09",
+      "epochs": 20,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "3a6385ca14a6ce39da7eda3c2a7752c32e6c8a755b6967ae0481aea910e6036b",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "f611baafc25486583b288aa64383ade754a91bbc7a1639ca039cbf9f8118975d",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "ecb39745cd0a2bbd3ca38521b3d83199005c5aede2e3a16bfad7689d36a72ff8",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "9b32d51a832cd1e24274d97c0d2bb64cd43822b1bd372e5b86ddd8290d656ae4",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_seed": 2028,
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "ac737f0b94a7f900204e5c7c25a442ce25361c773820824da18277778fdc9767",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.2,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "9b777418a597338ff19c9b3513384ff6045fade341ac6691679779b7aa3651fa",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0006256001349075279,
+        "hidden_dim": 512,
+        "dropout": 0.12932171614646054,
+        "weight_decay": 0.0004199661505520352,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "272a2963f1c3ae496c52c60f91f7da6effb436d7cfd3a716f68dd254f591e711",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0006256001349075279,
+        "hidden_dim": 512,
+        "dropout": 0.12932171614646054,
+        "weight_decay": 0.0004199661505520352,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "89e7906d30ecb1e7eaf19eb1acfd69bb71fcb74e6cb9d468aafddf9c017a7e71",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0006256001349075279,
+        "hidden_dim": 512,
+        "dropout": 0.12932171614646054,
+        "weight_decay": 0.0004199661505520352,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "19268a4a8fc2eba5c6fd43e37680accecbfa64da1c917b91d101400255e1472f",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0006256001349075279,
+        "hidden_dim": 512,
+        "dropout": 0.12932171614646054,
+        "weight_decay": 0.0004199661505520352,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "ea5d804e0d17236baf4a41b4d95bc32a9ffcb5e1f4d38ad91a88f7c493ca92ae",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0006256001349075279,
+        "hidden_dim": 512,
+        "dropout": 0.12932171614646054,
+        "weight_decay": 0.0004199661505520352,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "093108a5811c1ad9eb0e9e1444ea7777aa893c44bb281683b281a10f30a3709d",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0006273678145769069,
+        "hidden_dim": 256,
+        "dropout": 0.2976684465224904,
+        "weight_decay": 0.0002766814476911772,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "f87f85a44a9c94995832ff01aa4e452cae0487e6f5886a9f65e9bb6e98684843",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0006273678145769069,
+        "hidden_dim": 256,
+        "dropout": 0.2976684465224904,
+        "weight_decay": 0.0002766814476911772,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "dd7a515f54f210ee6c1efce722ef2dd2f1f3a8a091e713303f3567c9e58ae2aa",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0006273678145769069,
+        "hidden_dim": 256,
+        "dropout": 0.2976684465224904,
+        "weight_decay": 0.0002766814476911772,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "47b99b61c2b70b818207c1add8bdbc4e8762023c0cc265a95794eb10072477af",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0006273678145769069,
+        "hidden_dim": 256,
+        "dropout": 0.2976684465224904,
+        "weight_decay": 0.0002766814476911772,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "82334d0bed93e8280c5b8d97908789a050f2f87d7f692da23761151a35fcf6c6",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0006273678145769069,
+        "hidden_dim": 256,
+        "dropout": 0.2976684465224904,
+        "weight_decay": 0.0002766814476911772,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "a2bf87de9e0df2a6d6f97f22babaec8109befbd613e73ea557ef6b67f6ab8f9a",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0005089030672952852,
+        "hidden_dim": 256,
+        "dropout": 0.09206652859381281,
+        "weight_decay": 0.0007928177152747494,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "38b05bd9bd80ea0239a6db26739691803ca5b2b3d9fb13d2c2b835e40b78ab2e",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0005089030672952852,
+        "hidden_dim": 256,
+        "dropout": 0.09206652859381281,
+        "weight_decay": 0.0007928177152747494,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "18d89c7d12d87dc5b7a55ceae384b8049892a479afb948bd6ee59dfa1fe7e3b5",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0005089030672952852,
+        "hidden_dim": 256,
+        "dropout": 0.09206652859381281,
+        "weight_decay": 0.0007928177152747494,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "8e93fcd7d51567b2219268c47d19faffe0bc9c574ab3ad59fda3c264cea6df6c",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0005089030672952852,
+        "hidden_dim": 256,
+        "dropout": 0.09206652859381281,
+        "weight_decay": 0.0007928177152747494,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Global Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "8ca4ec5fe7b543195d7775a6c07f6a160d7b21cb1df87384da6aa80458f131d9",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0005089030672952852,
+        "hidden_dim": 256,
+        "dropout": 0.09206652859381281,
+        "weight_decay": 0.0007928177152747494,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "4074aab2cb602f504859d1e5e3cf3ebea936acf6107dc97fcad9c4b8c84483c4",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "fe5f9deada33d75fc8ab8abb8182fa5faa8385c191744591b677b5aa29dcdac9",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "f674d004643095c99f0d399587a8c647ba0692d72f0b2a84ba67cd8959010ce4",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "296a3baf3fa51f2618a5faa161da1065d7bb2b78fb64eea5d1950f97112391c9",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "90970f95504d81394a11a9f8e2658b90dd98bcdaaa4a30c3bcb47e9e4563924a",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "eced756cb46615c9c60f4dd36bbcbe74c155d32554fcef6dd1b9ca36862bf173",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.000571192157807887,
+        "hidden_dim": 128,
+        "dropout": 0.13987611173098147,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "f8a145d4391ef80b180b286ea3e94b02ff69ba88574a87b9d10669d9b5ae88ce",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.000571192157807887,
+        "hidden_dim": 128,
+        "dropout": 0.13987611173098147,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "57b717239f2540d130cdc9241dd5acf6e14366eb897db34b9e6c8e477330bec5",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.000571192157807887,
+        "hidden_dim": 128,
+        "dropout": 0.13987611173098147,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "63c0c84bc04e02debab1c56ed3a8c30262652302403a54e6250ce4a93e3b21a2",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.000571192157807887,
+        "hidden_dim": 128,
+        "dropout": 0.13987611173098147,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "65fb4ce2ebed03c8cf9a9729541a036bde5863376b01b209d05046bbacd0ca16",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.000571192157807887,
+        "hidden_dim": 128,
+        "dropout": 0.13987611173098147,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "4074aab2cb602f504859d1e5e3cf3ebea936acf6107dc97fcad9c4b8c84483c4",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "fe5f9deada33d75fc8ab8abb8182fa5faa8385c191744591b677b5aa29dcdac9",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "f674d004643095c99f0d399587a8c647ba0692d72f0b2a84ba67cd8959010ce4",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "296a3baf3fa51f2618a5faa161da1065d7bb2b78fb64eea5d1950f97112391c9",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "Local Random Search",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "90970f95504d81394a11a9f8e2658b90dd98bcdaaa4a30c3bcb47e9e4563924a",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "72de3769790d9f9ee4c0a0eba7f69086327aee660d296ba342ea0226b2c34814",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "4a504dc98295f0e6b517df09c9bef2372344b90210c808971428c29765db9041",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "18aa6994c010c289aa8df48566f9f79f9db7eabcdf13a73e505d0520099f0b49",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "64e54b95579beefb1c242512523a6dd5c07b406f8005e8b67b4e30a434ab8619",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "936fb9f68f412e7ef3e2dea2a9c9753af9ce9593413be84c2d602695128d5fc9",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.12,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "9c34e2e00fb48952eef49e1ff055178f8b17ec41b37a88deba9d063e293bef9f",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "93465db90a2fd0f0f88df500d6c846270dc591940811ced4ac601917305f8951",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "37d02d72b0d685a45f166bdd88dc23fc5c4e5b5da58340abcc83eb86d027b686",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "96ff55d2cad41e1f01b34cf640194a4366c96ba31676c13f679b4fd596581f87",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "a30d3e9f40a5a6222ba95a42df6b5c8b1edb142e89c367362e23c6eaa773c408",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.1,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "8c10d60c8acd38628323a30817c7d160075310ad1713d1f06758d51a03d4d24d",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.2,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "41580a14e6a12e9c9614aa0ac370a6ae873ddf0ffd7a7351f4bb5b317752b456",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.2,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "659e49d57c76595a7eccffec92d1d66fad822035740cdf40286aef34d815ad58",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.2,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "1f175ab32cc9637ba5449bb42e978833cbcf1fad1f023628941b63f435573e2d",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.2,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Diagnostic Feedback",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "8d71282c09379fdc38b3c4cd844f4361829ed4b475051b17d6ba7a62cc3108e1",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 512,
+        "dropout": 0.2,
+        "weight_decay": 5e-05,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "78bdc8d22338180c9f4d9dc219b2c0f7ceb5dde3de9fcd49c21a0750a11a651b",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "5ae0465ee63cf408b2c9fb9fe5c8a0d72af4f9e2e5b64a3e3bd3feee164dfc5d",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "d46ed1748df446a05ea581bb54302207ad88e95244825ff66a1eb3f45c954ebb",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "472adf48b513fabea02717a8f08a0723992a9961afe26584b84f97528544b8b5",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2026,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "995b9be1dea5bd62fec407dddf00c967e9de1a56edaf32013859f23ee28f2aaa",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0007,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "067e1b7d62b4ac95711053cc65ea6c421a821e91b61fb3997cc38734caa6d3f3",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "1b320ac3214295c8f3ac5eca4febd84e679179c5466dde06a9912ab7adfefe15",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "dae291b6e57b3c3662f13c10a585601674dfa82cfdbacbc31e50574c257cd1dc",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "9e5cb020d106f062486d6be7328bf343bb0566cafc69ae3b32e5b734501165b7",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2027,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "eddf58d7bca98a57ff933e6cebb054c671db92f9dfbc07e8d61e90a39a824779",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 128,
+        "dropout": 0.2,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 42,
+      "job_id": "cbc9f18950fda9bce201e2ac71ce08ff4d1f275afc87294d8aa59041b1e4f6e0",
+      "epochs": 40,
+      "seed": 42,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 43,
+      "job_id": "1d875c5292119a895c34c557d51e38b8b1d08749bf5bbae173fad06718e59000",
+      "epochs": 40,
+      "seed": 43,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 44,
+      "job_id": "d4975933b60e513cdcbdb4efdc081557df8ce6e12f544a025dc746db0b3c9175",
+      "epochs": 40,
+      "seed": 44,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 45,
+      "job_id": "e18ff61f69d92f8c00aca719c53a5ec95ff4155780e18f44f4cb726702e43b0d",
+      "epochs": 40,
+      "seed": 45,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    },
+    {
+      "method": "No Parent Selection",
+      "search_seed": 2028,
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "role": "best",
+      "training_seed": 46,
+      "job_id": "424df5cbd6316ace2754e43119120af71bcf4831dfa4d6a1aea0d91fe12b5786",
+      "epochs": 40,
+      "seed": 46,
+      "candidate": {
+        "learning_rate": 0.0008,
+        "hidden_dim": 256,
+        "dropout": 0.25,
+        "weight_decay": 0.0002,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    }
+  ]
+}

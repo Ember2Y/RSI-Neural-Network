@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "gate_passed": true,
+  "formal_statistics": false,
+  "gpu_runs": [
+    {
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 512,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 64,
+        "optimizer": "Adam"
+      },
+      "epochs": 10,
+      "training_time": 29.434508400037885,
+      "peak_gpu_bytes": 76021760,
+      "seconds_per_epoch": 2.9434508400037886,
+      "validation_accuracy": 0.897,
+      "validation_loss": 0.2909227618376414
+    },
+    {
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 512,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 256,
+        "optimizer": "Adam"
+      },
+      "epochs": 10,
+      "training_time": 12.188131399918348,
+      "peak_gpu_bytes": 76067840,
+      "seconds_per_epoch": 1.2188131399918347,
+      "validation_accuracy": 0.8964166666666666,
+      "validation_loss": 0.2867875419457753
+    }
+  ],
+  "resume_epoch": 5,
+  "test_access_blocked": true,
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f",
+  "api": {
+    "chat_calls": 1,
+    "model_list_calls": 1,
+    "http_attempts": 2,
+    "http_retries": 0,
+    "logical_failures": 0,
+    "logical_incomplete": 0
+  }
+}

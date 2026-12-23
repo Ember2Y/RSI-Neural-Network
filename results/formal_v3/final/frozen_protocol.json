@@ -1,0 +1,203 @@
+{
+  "groups": {
+    "A": {
+      "search_epochs": 10,
+      "final_epochs": 10
+    },
+    "B": {
+      "search_epochs": 20,
+      "final_epochs": 20
+    },
+    "C": {
+      "search_epochs": 10,
+      "final_epochs": 20
+    }
+  },
+  "search_sharing": "A and C use the same 10-epoch search, candidate and validation selection to isolate final epoch effect",
+  "baseline": {
+    "learning_rate": 0.001,
+    "hidden_dim": 128,
+    "dropout": 0.2,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "optimizer": "Adam"
+  },
+  "selection": {
+    "10": {
+      "epochs": 10,
+      "rows": [
+        {
+          "label": "initial",
+          "seed": 42,
+          "validation_accuracy": 0.8965833333333333,
+          "validation_loss": 0.2889364993174871,
+          "candidate": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 109.4696264998056,
+          "peak_gpu_bytes": 70744064
+        },
+        {
+          "label": "initial",
+          "seed": 43,
+          "validation_accuracy": 0.8885,
+          "validation_loss": 0.29971750696500143,
+          "candidate": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 138.17932960018516,
+          "peak_gpu_bytes": 70744064
+        },
+        {
+          "label": "search_best",
+          "seed": 42,
+          "validation_accuracy": 0.8965833333333333,
+          "validation_loss": 0.2889364993174871,
+          "candidate": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 134.23699019989,
+          "peak_gpu_bytes": 70744064
+        },
+        {
+          "label": "search_best",
+          "seed": 43,
+          "validation_accuracy": 0.8885,
+          "validation_loss": 0.29971750696500143,
+          "candidate": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 129.80811059987172,
+          "peak_gpu_bytes": 70744064
+        }
+      ],
+      "mean_validation_accuracy": {
+        "initial": 0.8925416666666666,
+        "search_best": 0.8925416666666666
+      },
+      "chosen": "initial",
+      "candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "rule": "highest mean validation accuracy over seeds 42 and 43, tie initial",
+      "test_data_used": false
+    },
+    "20": {
+      "epochs": 20,
+      "rows": [
+        {
+          "label": "initial",
+          "seed": 42,
+          "validation_accuracy": 0.8951666666666667,
+          "validation_loss": 0.30065105692545574,
+          "candidate": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 107.08556200005114,
+          "peak_gpu_bytes": 70744064
+        },
+        {
+          "label": "initial",
+          "seed": 43,
+          "validation_accuracy": 0.8946666666666667,
+          "validation_loss": 0.2957591334978739,
+          "candidate": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 345.84819480008446,
+          "peak_gpu_bytes": 70744064
+        },
+        {
+          "label": "search_best",
+          "seed": 42,
+          "validation_accuracy": 0.8969166666666667,
+          "validation_loss": 0.29879946720600126,
+          "candidate": {
+            "learning_rate": 0.0009,
+            "hidden_dim": 256,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 330.16078769997694,
+          "peak_gpu_bytes": 72503296
+        },
+        {
+          "label": "search_best",
+          "seed": 43,
+          "validation_accuracy": 0.8958333333333334,
+          "validation_loss": 0.29813617622852323,
+          "candidate": {
+            "learning_rate": 0.0009,
+            "hidden_dim": 256,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_time": 144.13775149988942,
+          "peak_gpu_bytes": 72503296
+        }
+      ],
+      "mean_validation_accuracy": {
+        "initial": 0.8949166666666667,
+        "search_best": 0.896375
+      },
+      "chosen": "search_best",
+      "candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "rule": "highest mean validation accuracy over seeds 42 and 43, tie initial",
+      "test_data_used": false
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "frozen_before_test": true
+}

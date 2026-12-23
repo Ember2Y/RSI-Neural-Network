@@ -1,0 +1,1177 @@
+{
+  "status": "completed",
+  "cell_order": {
+    "A": [
+      20,
+      20
+    ],
+    "B": [
+      20,
+      40
+    ],
+    "C": [
+      40,
+      20
+    ],
+    "D": [
+      40,
+      40
+    ]
+  },
+  "outcomes": [
+    {
+      "method": "Full GEPA",
+      "search_epochs": 20,
+      "final_epochs": 20,
+      "search_blocks": [
+        {
+          "search_seed": 2026,
+          "strategy": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.00015,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            88.63,
+            88.58,
+            88.81,
+            88.02,
+            88.59
+          ],
+          "mean_test_accuracy_pct": 88.526,
+          "seed_sample_sd_pp": 0.29770791054320533,
+          "test_loss": [
+            0.328388938498497,
+            0.3250553013801575,
+            0.3225995421409607,
+            0.345777266395092,
+            0.32873682593107223
+          ],
+          "mean_test_loss": 0.3301115748691559,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              -0.51,
+              0.12,
+              -0.39,
+              -0.22,
+              0.05
+            ],
+            "n": 5,
+            "mean_pp": -0.19,
+            "sample_sd_pp": 0.27248853186877425,
+            "df": 4,
+            "ci95_pp": [
+              -0.5283391999448567,
+              0.14833919994485667
+            ],
+            "cohens_dz": -0.697277051246695,
+            "t_statistic": -1.5591588857382148,
+            "raw_p": 0.193966907716473,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 185.83920890046284,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2027,
+          "strategy": {
+            "learning_rate": 0.0005,
+            "hidden_dim": 128,
+            "dropout": 0.25,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            89.03999999999999,
+            88.25,
+            88.7,
+            88.49000000000001,
+            88.51
+          ],
+          "mean_test_accuracy_pct": 88.598,
+          "seed_sample_sd_pp": 0.2942278029010815,
+          "test_loss": [
+            0.3190093074321747,
+            0.3226929395198822,
+            0.31766263308525083,
+            0.3179448576629162,
+            0.32286184388399125
+          ],
+          "mean_test_loss": 0.32003431631684304,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              -0.1,
+              -0.21,
+              -0.5,
+              0.25,
+              -0.03
+            ],
+            "n": 5,
+            "mean_pp": -0.118,
+            "sample_sd_pp": 0.272891919997643,
+            "df": 4,
+            "ci95_pp": [
+              -0.4568400724617758,
+              0.22084007246177584
+            ],
+            "cohens_dz": -0.4324056205145948,
+            "t_statistic": -0.9668883613236116,
+            "raw_p": 0.3883529762767417,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 183.66198810050264,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2028,
+          "strategy": {
+            "learning_rate": 0.0009,
+            "hidden_dim": 256,
+            "dropout": 0.2,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            89.22,
+            88.73,
+            88.78,
+            88.77000000000001,
+            89.3
+          ],
+          "mean_test_accuracy_pct": 88.96000000000001,
+          "seed_sample_sd_pp": 0.27595289453092864,
+          "test_loss": [
+            0.31367883267402646,
+            0.3294787409901619,
+            0.33482634987831117,
+            0.3306009021222591,
+            0.32656675879955294
+          ],
+          "mean_test_loss": 0.3270303168928623,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              0.08,
+              0.27,
+              -0.42,
+              0.53,
+              0.76
+            ],
+            "n": 5,
+            "mean_pp": 0.24400000000000002,
+            "sample_sd_pp": 0.4518074811244276,
+            "df": 4,
+            "ci95_pp": [
+              -0.3169930834313295,
+              0.8049930834313295
+            ],
+            "cohens_dz": 0.5400530318638139,
+            "t_statistic": 1.2075952907023482,
+            "raw_p": 0.2937214960071098,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 206.42255959985778,
+          "peak_gpu_bytes": 71589888
+        }
+      ],
+      "search_unit_n": 3,
+      "test_accuracy_pct": {
+        "mean": 88.69466666666666,
+        "sd": 0.2325883344738858,
+        "n": 3
+      },
+      "mean_test_loss": 0.32572540269295375,
+      "mean_within_search_seed_sd_pp": 0.28929620265840517,
+      "pooled_within_search_seed_sd_pp": 0.28945350806879544,
+      "matched_baseline_search_inference": {
+        "unit_ids": [
+          2026,
+          2027,
+          2028
+        ],
+        "paired_differences_pp": [
+          -0.19,
+          -0.118,
+          0.244
+        ],
+        "n": 3,
+        "mean_pp": -0.021333333333333333,
+        "sample_sd_pp": 0.2325883344738797,
+        "df": 2,
+        "ci95_pp": [
+          -0.5991147863059371,
+          0.5564481196392704
+        ],
+        "cohens_dz": -0.09172142438523341,
+        "t_statistic": -0.1588661671778112,
+        "raw_p": 0.8883668100945101,
+        "holm_p": null,
+        "zero_observed_variance": false
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_epochs": 20,
+      "final_epochs": 40,
+      "search_blocks": [
+        {
+          "search_seed": 2026,
+          "strategy": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.00015,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            88.81,
+            88.92,
+            88.59,
+            89.17,
+            88.69
+          ],
+          "mean_test_accuracy_pct": 88.836,
+          "seed_sample_sd_pp": 0.22423202269078357,
+          "test_loss": [
+            0.33556802666187285,
+            0.34654098086357116,
+            0.35103604202270505,
+            0.3382466691583395,
+            0.3427227758586407
+          ],
+          "mean_test_loss": 0.34282289891302586,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              0.07,
+              -0.05,
+              -0.29,
+              0.46,
+              0.02
+            ],
+            "n": 5,
+            "mean_pp": 0.04200000000000001,
+            "sample_sd_pp": 0.271422180375886,
+            "df": 4,
+            "ci95_pp": [
+              -0.2950151496867065,
+              0.37901514968670647
+            ],
+            "cohens_dz": 0.1547404856221965,
+            "t_statistic": 0.3460102447225602,
+            "raw_p": 0.7467679384582583,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 367.5414434992708,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2027,
+          "strategy": {
+            "learning_rate": 0.0005,
+            "hidden_dim": 128,
+            "dropout": 0.25,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            89.33,
+            89.42,
+            89.11,
+            88.86,
+            89.03999999999999
+          ],
+          "mean_test_accuracy_pct": 89.152,
+          "seed_sample_sd_pp": 0.22532199182503385,
+          "test_loss": [
+            0.31983884456157685,
+            0.32216151366233825,
+            0.32308072681427,
+            0.32547807734906675,
+            0.3269268188714981
+          ],
+          "mean_test_loss": 0.32349719625175,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              0.59,
+              0.45,
+              0.23,
+              0.15,
+              0.37
+            ],
+            "n": 5,
+            "mean_pp": 0.358,
+            "sample_sd_pp": 0.17469974241537964,
+            "df": 4,
+            "ci95_pp": [
+              0.14108161934735158,
+              0.5749183806526483
+            ],
+            "cohens_dz": 2.0492302681751613,
+            "t_statistic": 4.582218181189785,
+            "raw_p": 0.010166396045157232,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 370.62614560034126,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2028,
+          "strategy": {
+            "learning_rate": 0.0009,
+            "hidden_dim": 256,
+            "dropout": 0.2,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            89.11,
+            89.31,
+            89.02,
+            88.98,
+            89.18
+          ],
+          "mean_test_accuracy_pct": 89.12,
+          "seed_sample_sd_pp": 0.1317193987231962,
+          "test_loss": [
+            0.3459154431283474,
+            0.3574604849204421,
+            0.35302640270590785,
+            0.3435979403674603,
+            0.3381487726509571
+          ],
+          "mean_test_loss": 0.34762980875462296,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              0.37,
+              0.34,
+              0.14,
+              0.27,
+              0.51
+            ],
+            "n": 5,
+            "mean_pp": 0.326,
+            "sample_sd_pp": 0.13575713609236165,
+            "df": 4,
+            "ci95_pp": [
+              0.1574352516148654,
+              0.49456474838513464
+            ],
+            "cohens_dz": 2.4013470627297826,
+            "t_statistic": 5.369575269833246,
+            "raw_p": 0.005808968215418628,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 387.7068090001121,
+          "peak_gpu_bytes": 71589888
+        }
+      ],
+      "search_unit_n": 3,
+      "test_accuracy_pct": {
+        "mean": 89.036,
+        "sd": 0.1739425192412735,
+        "n": 3
+      },
+      "mean_test_loss": 0.33798330130646626,
+      "mean_within_search_seed_sd_pp": 0.19375780441300455,
+      "pooled_within_search_seed_sd_pp": 0.19866219234335208,
+      "matched_baseline_search_inference": {
+        "unit_ids": [
+          2026,
+          2027,
+          2028
+        ],
+        "paired_differences_pp": [
+          0.042,
+          0.358,
+          0.326
+        ],
+        "n": 3,
+        "mean_pp": 0.242,
+        "sample_sd_pp": 0.1739425192412712,
+        "df": 2,
+        "ci95_pp": [
+          -0.19009717171874446,
+          0.6740971717187445
+        ],
+        "cohens_dz": 1.3912642007002787,
+        "t_statistic": 2.409740282364586,
+        "raw_p": 0.13755309225655576,
+        "holm_p": null,
+        "zero_observed_variance": false
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_epochs": 40,
+      "final_epochs": 20,
+      "search_blocks": [
+        {
+          "search_seed": 2026,
+          "strategy": {
+            "learning_rate": 0.0004,
+            "hidden_dim": 128,
+            "dropout": 0.25,
+            "weight_decay": 0.0002,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            88.99000000000001,
+            88.56,
+            88.94,
+            88.33,
+            88.49000000000001
+          ],
+          "mean_test_accuracy_pct": 88.662,
+          "seed_sample_sd_pp": 0.2894304752440568,
+          "test_loss": [
+            0.3130409197330475,
+            0.3239161054611206,
+            0.31211972815990446,
+            0.3208437936663628,
+            0.3238135913729668
+          ],
+          "mean_test_loss": 0.3187468276786804,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              -0.15,
+              0.1,
+              -0.26,
+              0.09,
+              -0.05
+            ],
+            "n": 5,
+            "mean_pp": -0.054,
+            "sample_sd_pp": 0.15501612819316576,
+            "df": 4,
+            "ci95_pp": [
+              -0.2464779455183938,
+              0.13847794551839382
+            ],
+            "cohens_dz": -0.3483508498722826,
+            "t_statistic": -0.7789361803342478,
+            "raw_p": 0.4795267412703843,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 184.28498540027067,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2027,
+          "strategy": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            88.75999999999999,
+            88.72,
+            88.87,
+            88.48,
+            88.53
+          ],
+          "mean_test_accuracy_pct": 88.672,
+          "seed_sample_sd_pp": 0.1630030674557984,
+          "test_loss": [
+            0.3209742732524872,
+            0.33268056437969207,
+            0.3292308714866638,
+            0.335696508705616,
+            0.33207829743623735
+          ],
+          "mean_test_loss": 0.3301321030521393,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              -0.38,
+              0.26,
+              -0.33,
+              0.24,
+              -0.01
+            ],
+            "n": 5,
+            "mean_pp": -0.044000000000000004,
+            "sample_sd_pp": 0.303693924865151,
+            "df": 4,
+            "ci95_pp": [
+              -0.42108581297825765,
+              0.3330858129782577
+            ],
+            "cohens_dz": -0.14488271380317302,
+            "t_statistic": -0.323967596828542,
+            "raw_p": 0.7621947489365392,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 185.6283845999278,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2028,
+          "strategy": {
+            "learning_rate": 0.0007,
+            "hidden_dim": 256,
+            "dropout": 0.25,
+            "weight_decay": 0.0002,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            88.8,
+            88.9,
+            88.86,
+            88.57000000000001,
+            89.07000000000001
+          ],
+          "mean_test_accuracy_pct": 88.84,
+          "seed_sample_sd_pp": 0.1812456896039188,
+          "test_loss": [
+            0.31386492292881013,
+            0.31363467868566514,
+            0.31700148258209226,
+            0.3272829166293144,
+            0.3127285706758499
+          ],
+          "mean_test_loss": 0.3169025143003464,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              -0.34,
+              0.44,
+              -0.34,
+              0.33,
+              0.53
+            ],
+            "n": 5,
+            "mean_pp": 0.124,
+            "sample_sd_pp": 0.42945314063352713,
+            "df": 4,
+            "ci95_pp": [
+              -0.4092365036401897,
+              0.6572365036401897
+            ],
+            "cohens_dz": 0.2887393018411178,
+            "t_statistic": 0.6456407066925696,
+            "raw_p": 0.5536827603553937,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 196.98512279987335,
+          "peak_gpu_bytes": 71589888
+        }
+      ],
+      "search_unit_n": 3,
+      "test_accuracy_pct": {
+        "mean": 88.72466666666666,
+        "sd": 0.10000666644446007,
+        "n": 3
+      },
+      "mean_test_loss": 0.32192714834372205,
+      "mean_within_search_seed_sd_pp": 0.21122641076792467,
+      "pooled_within_search_seed_sd_pp": 0.2184719661649981,
+      "matched_baseline_search_inference": {
+        "unit_ids": [
+          2026,
+          2027,
+          2028
+        ],
+        "paired_differences_pp": [
+          -0.054,
+          -0.044,
+          0.124
+        ],
+        "n": 3,
+        "mean_pp": 0.008666666666666668,
+        "sample_sd_pp": 0.10000666644445926,
+        "df": 2,
+        "ci95_pp": [
+          -0.23976366487137224,
+          0.25709699820470555
+        ],
+        "cohens_dz": 0.0866608894666025,
+        "t_statistic": 0.15010106358526606,
+        "raw_p": 0.8944553441487968,
+        "holm_p": null,
+        "zero_observed_variance": false
+      }
+    },
+    {
+      "method": "Full GEPA",
+      "search_epochs": 40,
+      "final_epochs": 40,
+      "search_blocks": [
+        {
+          "search_seed": 2026,
+          "strategy": {
+            "learning_rate": 0.0004,
+            "hidden_dim": 128,
+            "dropout": 0.25,
+            "weight_decay": 0.0002,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            89.44,
+            89.33,
+            89.14999999999999,
+            89.12,
+            89.07000000000001
+          ],
+          "mean_test_accuracy_pct": 89.222,
+          "seed_sample_sd_pp": 0.15642889758608916,
+          "test_loss": [
+            0.3096280276298523,
+            0.31635082783699037,
+            0.31610808312892913,
+            0.31018692328929903,
+            0.32036264768838885
+          ],
+          "mean_test_loss": 0.3145273019146919,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              0.7,
+              0.36,
+              0.27,
+              0.41,
+              0.4
+            ],
+            "n": 5,
+            "mean_pp": 0.428,
+            "sample_sd_pp": 0.16177144370994528,
+            "df": 4,
+            "ci95_pp": [
+              0.22713422240791378,
+              0.6288657775920862
+            ],
+            "cohens_dz": 2.645707982722835,
+            "t_statistic": 5.915982897982098,
+            "raw_p": 0.004088237865749693,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 365.2997761997394,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2027,
+          "strategy": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.15,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            88.77000000000001,
+            89.29,
+            88.38000000000001,
+            88.75999999999999,
+            88.79
+          ],
+          "mean_test_accuracy_pct": 88.798,
+          "seed_sample_sd_pp": 0.3236819426535863,
+          "test_loss": [
+            0.343845511007309,
+            0.34514847123622894,
+            0.365546499453485,
+            0.35072434511333705,
+            0.35901615035533907
+          ],
+          "mean_test_loss": 0.3528561954331398,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              0.03,
+              0.32,
+              -0.5,
+              0.05,
+              0.12
+            ],
+            "n": 5,
+            "mean_pp": 0.004000000000000001,
+            "sample_sd_pp": 0.30418744221285665,
+            "df": 4,
+            "ci95_pp": [
+              -0.37369859570139274,
+              0.38169859570139275
+            ],
+            "cohens_dz": 0.013149786759444794,
+            "t_statistic": 0.029403817083745235,
+            "raw_p": 0.9779511084864086,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 364.75658929906785,
+          "peak_gpu_bytes": 69935104
+        },
+        {
+          "search_seed": 2028,
+          "strategy": {
+            "learning_rate": 0.0007,
+            "hidden_dim": 256,
+            "dropout": 0.25,
+            "weight_decay": 0.0002,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            89.01,
+            89.41,
+            89.41,
+            89.44,
+            88.48
+          ],
+          "mean_test_accuracy_pct": 89.15,
+          "seed_sample_sd_pp": 0.41466854233230316,
+          "test_loss": [
+            0.3195666561841965,
+            0.31395715135633945,
+            0.3158521516382694,
+            0.3224030921757221,
+            0.3311646137237549
+          ],
+          "mean_test_loss": 0.3205887330156565,
+          "matched_baseline": {
+            "unit_ids": [
+              42,
+              43,
+              44,
+              45,
+              46
+            ],
+            "paired_differences_pp": [
+              0.27,
+              0.44,
+              0.53,
+              0.73,
+              -0.19
+            ],
+            "n": 5,
+            "mean_pp": 0.356,
+            "sample_sd_pp": 0.34739027044521553,
+            "df": 4,
+            "ci95_pp": [
+              -0.07534199213809406,
+              0.787341992138094
+            ],
+            "cohens_dz": 1.0247840261724954,
+            "t_statistic": 2.2914867447776235,
+            "raw_p": 0.08371987056583391,
+            "holm_p": null,
+            "zero_observed_variance": false
+          },
+          "logical_training_seconds": 384.7325667995028,
+          "peak_gpu_bytes": 71589888
+        }
+      ],
+      "search_unit_n": 3,
+      "test_accuracy_pct": {
+        "mean": 89.05666666666667,
+        "sd": 0.2268861682283264,
+        "n": 3
+      },
+      "mean_test_loss": 0.3293240767878294,
+      "mean_within_search_seed_sd_pp": 0.2982597941906595,
+      "pooled_within_search_seed_sd_pp": 0.3168543303580768,
+      "matched_baseline_search_inference": {
+        "unit_ids": [
+          2026,
+          2027,
+          2028
+        ],
+        "paired_differences_pp": [
+          0.428,
+          0.004,
+          0.356
+        ],
+        "n": 3,
+        "mean_pp": 0.26266666666666666,
+        "sample_sd_pp": 0.22688616822832838,
+        "df": 2,
+        "ci95_pp": [
+          -0.30094982009686894,
+          0.8262831534302022
+        ],
+        "cohens_dz": 1.157702422839326,
+        "t_statistic": 2.0051994164033,
+        "raw_p": 0.18279770383204244,
+        "holm_p": null,
+        "zero_observed_variance": false
+      }
+    }
+  ],
+  "baselines": [
+    {
+      "method": "Baseline",
+      "search_epochs": null,
+      "final_epochs": 20,
+      "search_blocks": [
+        {
+          "search_seed": null,
+          "strategy": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.2,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            89.14,
+            88.46000000000001,
+            89.2,
+            88.24,
+            88.53999999999999
+          ],
+          "mean_test_accuracy_pct": 88.716,
+          "seed_sample_sd_pp": 0.4292784644027717,
+          "test_loss": [
+            0.3231250772356987,
+            0.3289494964361191,
+            0.3210187166452408,
+            0.3436944461941719,
+            0.3253733823180199
+          ],
+          "mean_test_loss": 0.3284322237658501,
+          "matched_baseline": null,
+          "logical_training_seconds": 188.84139620000497,
+          "peak_gpu_bytes": 69935104
+        }
+      ],
+      "search_unit_n": 0,
+      "test_accuracy_pct": {
+        "mean": 88.716,
+        "sd": null,
+        "n": 1
+      },
+      "mean_test_loss": 0.3284322237658501,
+      "mean_within_search_seed_sd_pp": 0.4292784644027717,
+      "pooled_within_search_seed_sd_pp": 0.4292784644027717,
+      "matched_baseline_search_inference": null
+    },
+    {
+      "method": "Baseline",
+      "search_epochs": null,
+      "final_epochs": 40,
+      "search_blocks": [
+        {
+          "search_seed": null,
+          "strategy": {
+            "learning_rate": 0.001,
+            "hidden_dim": 128,
+            "dropout": 0.2,
+            "weight_decay": 0.0001,
+            "batch_size": 128,
+            "optimizer": "Adam"
+          },
+          "training_seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "test_accuracy_pct": [
+            88.74,
+            88.97,
+            88.88000000000001,
+            88.71,
+            88.67
+          ],
+          "mean_test_accuracy_pct": 88.794,
+          "seed_sample_sd_pp": 0.1262141038077782,
+          "test_loss": [
+            0.3478476593852043,
+            0.3466210260868072,
+            0.3497961924791336,
+            0.34862208311259746,
+            0.3506737940192223
+          ],
+          "mean_test_loss": 0.348712151016593,
+          "matched_baseline": null,
+          "logical_training_seconds": 363.95943580009043,
+          "peak_gpu_bytes": 69935104
+        }
+      ],
+      "search_unit_n": 0,
+      "test_accuracy_pct": {
+        "mean": 88.794,
+        "sd": null,
+        "n": 1
+      },
+      "mean_test_loss": 0.348712151016593,
+      "mean_within_search_seed_sd_pp": 0.1262141038077782,
+      "pooled_within_search_seed_sd_pp": 0.1262141038077782,
+      "matched_baseline_search_inference": null
+    }
+  ],
+  "effects": [
+    {
+      "name": "Budget interaction (D−C)−(B−A)",
+      "family": "primary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.25,
+        -0.428,
+        0.15
+      ],
+      "n": 3,
+      "mean_pp": -0.009333333333333332,
+      "sample_sd_pp": 0.36600728590197945,
+      "df": 2,
+      "ci95_pp": [
+        -0.9185458350065581,
+        0.8998791683398915
+      ],
+      "cohens_dz": -0.02550040311446941,
+      "t_statistic": -0.04416799380774865,
+      "raw_p": 0.9687837326212144,
+      "holm_p": 1.0,
+      "zero_observed_variance": false,
+      "within_search": null
+    },
+    {
+      "name": "Search epoch main effect",
+      "family": "auxiliary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.261,
+        -0.14,
+        -0.045
+      ],
+      "n": 3,
+      "mean_pp": 0.025333333333333333,
+      "sample_sd_pp": 0.2095479261012462,
+      "df": 2,
+      "ci95_pp": [
+        -0.4952125723073929,
+        0.5458792389740595
+      ],
+      "cohens_dz": 0.12089517565109738,
+      "t_statistic": 0.20939658661766447,
+      "raw_p": 0.853531101882621,
+      "holm_p": 1.0,
+      "zero_observed_variance": false,
+      "within_search": null
+    },
+    {
+      "name": "Final epoch main effect",
+      "family": "auxiliary",
+      "unit_ids": [
+        2026,
+        2027,
+        2028
+      ],
+      "paired_differences_pp": [
+        0.357,
+        0.262,
+        0.157
+      ],
+      "n": 3,
+      "mean_pp": 0.25866666666666666,
+      "sample_sd_pp": 0.10004165798972611,
+      "df": 2,
+      "ci95_pp": [
+        0.01014941131143901,
+        0.5071839220218943
+      ],
+      "cohens_dz": 2.5855895620325557,
+      "t_statistic": 4.478372488960147,
+      "raw_p": 0.04641676446413967,
+      "holm_p": 0.23208382232069835,
+      "zero_observed_variance": false,
+      "within_search": null
+    }
+  ]
+}

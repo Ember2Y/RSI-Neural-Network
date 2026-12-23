@@ -1,0 +1,148 @@
+{
+  "phase": 0,
+  "status": "completed_waiting_for_user_confirmation",
+  "formal_runs": 0,
+  "preflight_runs": 0,
+  "api_requests": 0,
+  "environment": {
+    "versions": {
+      "gepa": "0.1.4",
+      "torch": "2.6.0+cu124",
+      "torchvision": "0.21.0+cu124",
+      "openai": "3.72.0"
+    },
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "nominal_mib": 4096,
+    "torch_visible_bytes": 4294443008,
+    "free_disk_bytes": 130908934144,
+    "gateway_configured_offline": true,
+    "gateway_connectivity_tested": false
+  },
+  "historical_read_only_audit": {
+    "historical_json_hashes_match": 492,
+    "key_input_sha256": {
+      "results/formal_v2/summary/split.json": "fc6d679e8b488675fc843193335eaa8708c3e552521b86d9e991706a6a1c8988",
+      "results/formal_v2/summary/selected_strategy.json": "9bab220c3a254e2010a445d3b9608ac7ad6419ad473d6608c0985bab47eded79",
+      "results/formal_v3/search_20/candidate_001.json": "c81ed6fddad5e4a514363decb41d9a8450c1c5af05fe93c5302e2012b4502eb2",
+      "results/formal_v3/search_20/summary.json": "e9c76f0b6ed278085a62a577facff431ede0aaa6705e3872bb955d3dd8823e20",
+      "results/formal_v3/search_20/evaluations.json": "7282fb5fd92ae44467dbbbdae6ad5d5110f66c57529cb40f51f74664193a2e3f",
+      "results/formal_v3/review/20epoch/selection.json": "1605b1b96bce794cf37a9750c26d05ea4d5bdb7d4a8bfae5e6e2b0c233e385d4",
+      "results/formal_v3/final/frozen_protocol.json": "53640d4de4e341106d0bd2e834590ded5726d3d9c7373ebcf1b16b64e2bc3ea8",
+      "results/random_search/final_comparison/frozen_protocol.json": "89a878e0300a55d9fc2836b6c2ff7b86761ac8817f804b02348ba01baf66ff06",
+      "results/course_final/audit.json": "1d4255432d41a22110e247b2e156aaef87d24edfb626ec643871b3fe428a374b",
+      "results/confirmation/supplementary_split.json": "5ab2afe2f81d8f808f6b1cb7e2093306d0a951fa0f392b681fb01119ca38946a",
+      "results/formal_epoch_study/summary.json": "0dd33abee79c7341ded2116dbc3cc84efe48baa1c6a6b91d1801d8a9375ac959"
+    },
+    "official_train_index_coverage": 60000,
+    "search_overlap": 0,
+    "supplementary_overlap_train": 4823,
+    "supplementary_overlap_validation": 1177,
+    "no_fresh_confirmatory_partition_proven": true,
+    "epoch_study_metric_prefix_matches": {
+      "Baseline": {
+        "20": true,
+        "30": true,
+        "40": true
+      },
+      "RSI": {
+        "20": true,
+        "30": true,
+        "40": true
+      }
+    },
+    "v1_historical_full_diagnostic_random_no_selection": {
+      "epochs": 2,
+      "attempts_per_arm": 12,
+      "search_chat_calls": [
+        11,
+        11,
+        0,
+        11
+      ],
+      "note": "No Selection also changed deployment; its count excludes one preflight call."
+    },
+    "v2": {
+      "search_epochs": 10,
+      "tries_by_search": [
+        12,
+        12,
+        12
+      ],
+      "search_and_preflight_chat_calls": [
+        12,
+        12,
+        12
+      ],
+      "search_and_preflight_http": [
+        13,
+        13,
+        13
+      ],
+      "final_training_runs": 10
+    },
+    "v3_B_20_search": {
+      "search_seed": 2026,
+      "candidate_seed": 42,
+      "attempts": 12,
+      "api_counts": {
+        "http_requests": 11,
+        "model_list_requests": 0,
+        "chat_requests": 11,
+        "chat_calls": 11
+      },
+      "initial_candidate": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "deployed_candidate": {
+        "learning_rate": 0.0009,
+        "hidden_dim": 256,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      },
+      "reused_formally": false,
+      "exclusion_reason": "One seed only; historical search runner records lack immutable run-time trainer/package hashes and provider/model identity binding. V4 uses a different explicitly frozen proposal cap.",
+      "source": "results/formal_v3/search_20/candidate_001.json"
+    },
+    "random_control": {
+      "epochs": 20,
+      "attempts": 12,
+      "search_seed": 424242,
+      "api_requests": 0,
+      "frozen_candidate_used_as_phase1_input": {
+        "learning_rate": 0.001,
+        "hidden_dim": 128,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "optimizer": "Adam"
+      }
+    }
+  },
+  "gepa_interface": {
+    "version": "0.1.4",
+    "offline_mock_test": {
+      "real_trainings": 0,
+      "network_requests": 0,
+      "custom_proposer_called": true,
+      "candidate_selector_called": true,
+      "strictly_worse_candidate_visible_to_selector": false,
+      "native_rejection_and_acceptance_events_observed": true
+    }
+  },
+  "artifacts": {
+    "protocol": "results/formal_v4/protocol.json",
+    "audit": "results/formal_v4/phase0_audit.json",
+    "report": "report/v4_experimental_protocol.md"
+  },
+  "max_formal_training_runs": 454,
+  "max_formal_epoch_slots": 16650,
+  "approval_required_before": "preflight or any V4 training or new API request",
+  "protocol_sha256": "8374cea1afdfd510a62ad991edd3f71000d3f26aea6af5656f5806829c06c47f"
+}
